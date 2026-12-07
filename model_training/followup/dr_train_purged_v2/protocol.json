@@ -1,0 +1,151 @@
+{
+  "cache_file": "model_training\\followup\\dr_train_protocol_evidence\\dr_train_all_regions_passes.csv",
+  "cache_sha256_verified": "c18268f98c4afc68c2223ade506dfc306fa76bc80f8d0d352fbfe502367c15dc",
+  "cutoffs": {
+    "exploratory_32d": {
+      "train_pass_max": "2015-06-30",
+      "test_start": "2015-08-01",
+      "min_gap_days": 32,
+      "maintenance_scope": "global_all_dates (leaky for future Jul/Aug 2015 events)"
+    },
+    "purged_92d_asof": {
+      "train_pass_cutoff": "2015-05-01",
+      "actual_train_pass_max": "2014-12-11",
+      "train_maint_as_of_cutoff": "2015-05-01",
+      "pre_test_era_maint_cutoff": "2015-07-31",
+      "note_asof_equivalence": "train_maint_as_of <= 2015-05-01 and < 2015-08-01 produce identical labels/rows on dt <= 2015-05-01 because zero local passes occur between 2014-12-12 and 2015-05-01.",
+      "test_start": "2015-08-01",
+      "min_declared_gap_days": 92,
+      "actual_gap_days": 233
+    }
+  },
+  "reproduction_check_max_abs_ap_diff_vs_61ee0d2": 0.0,
+  "coverage_and_class_limits": {
+    "all_verified_work": {
+      "exploratory_train": {
+        "n": 651,
+        "pos": 435,
+        "regions": {
+          "2": 130,
+          "3": 106,
+          "5": 18,
+          "6": 109,
+          "7": 16,
+          "8": 56
+        }
+      },
+      "purged_92d_train": {
+        "n": 491,
+        "pos": 291,
+        "regions": {
+          "2": 90,
+          "3": 68,
+          "5": 18,
+          "6": 83,
+          "8": 32
+        }
+      },
+      "unchanged_test": {
+        "n": 541,
+        "pos": 197,
+        "by_region": {
+          "1": {
+            "size": 66,
+            "sum": 0
+          },
+          "2": {
+            "size": 134,
+            "sum": 48
+          },
+          "3": {
+            "size": 83,
+            "sum": 11
+          },
+          "5": {
+            "size": 102,
+            "sum": 38
+          },
+          "6": {
+            "size": 43,
+            "sum": 43
+          },
+          "7": {
+            "size": 70,
+            "sum": 14
+          },
+          "8": {
+            "size": 43,
+            "sum": 43
+          }
+        }
+      },
+      "single_class_test_regions": [
+        1,
+        6,
+        8
+      ]
+    },
+    "tamping_only": {
+      "exploratory_train": {
+        "n": 726,
+        "pos": 42,
+        "regions": {
+          "5": 18,
+          "8": 24
+        }
+      },
+      "purged_92d_train": {
+        "n": 566,
+        "pos": 18,
+        "regions": {
+          "5": 18
+        }
+      },
+      "unchanged_test": {
+        "n": 699,
+        "pos": 105,
+        "by_region": {
+          "1": {
+            "size": 66,
+            "sum": 0
+          },
+          "2": {
+            "size": 121,
+            "sum": 24
+          },
+          "3": {
+            "size": 131,
+            "sum": 0
+          },
+          "5": {
+            "size": 102,
+            "sum": 38
+          },
+          "6": {
+            "size": 117,
+            "sum": 0
+          },
+          "7": {
+            "size": 91,
+            "sum": 0
+          },
+          "8": {
+            "size": 71,
+            "sum": 43
+          }
+        }
+      },
+      "single_class_test_regions": [
+        1,
+        3,
+        6,
+        7
+      ]
+    }
+  },
+  "output_sha256": {
+    "purged_vs_exploratory_paired.csv": "6f2077299f19ae2b57dab1c9be5b91d3537ec1bdec6de52066cd5145b0a69e95",
+    "purged_vs_exploratory_slices.csv": "db537a8108c45cbcb326cfa9aa4aeadb7b6ca6b37ff668b404d35891db52a6d7",
+    "purged_vs_exploratory_summary.csv": "14747120fa1c5c1e4eecdb5ef61fe40746b88345f0eda3d8a323d9a61086aac2"
+  }
+}

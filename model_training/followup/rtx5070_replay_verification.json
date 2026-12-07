@@ -1,0 +1,101 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "torch": "2.12.0.dev20260408+cu128",
+  "base_commit": "72705ebc380c86e2c047b4fbcca51ec92418e46b",
+  "published_training_commit": "12f871b902f157155e1362ed1a607a0e996730a6",
+  "fixed_pass_verification": {
+    "matches_checked_in_summary_values": true,
+    "matches_checked_in_by_site_values": true,
+    "outcomes": 1890,
+    "site_summaries": 810
+  },
+  "robustness_bounded_verification": {
+    "matches_checked_in_summary_values": true,
+    "clean_archives": 9,
+    "stress_archives": 72,
+    "bounded_rescoring_rows": 162
+  },
+  "vision_bounded_verification": {
+    "rows": 90,
+    "vision_cache_fingerprint": "278cf8c9dd03df3b88ae",
+    "max_abs_diff_vs_12f871b_ap_brier_auc": 0.0,
+    "rf_weight_exact_match": true,
+    "threshold_diff_count_bounded_vs_archived_event_metrics": 11,
+    "summary_sha256": "96010271bff550c9ccebd5c52f64e5e3091b102efa10917744094f54a8de4770",
+    "bounded_results_sha256": "5c6d02b3d2ee62546ba866eddc344d2536c572ad7515fb9d32fa04e939b9b18d"
+  },
+  "rf_multisite_5070": {
+    "scorer": "bounded-chainage-v1",
+    "rule": {
+      "threshold": "false_alarm_budget",
+      "false_alarm_budget_per_km": 1.0,
+      "event_tolerance_m": 10.0,
+      "event_merge_gap_m": 5.0
+    },
+    "sklearn": "1.9.1",
+    "score": "Uncalibrated RF probabilities, identical for both arms on the locked outer test cohort.",
+    "reserved_calibration": "Among outer train data only, reserve two runs and two sites with the largest minimum class count per run-site stratum. Remove both runs and both sectors from all RF fitting and trim ten meters at each internal sector boundary for the train-derived rows.",
+    "inputs": [
+      {
+        "fold": 1,
+        "split_fingerprint": "c66b7fbb67e3fe83bdcfb4dd670dc161ef6ce3e222f15db24e29317953aebc56",
+        "extra_sites": [
+          5,
+          7
+        ],
+        "extra_runs": [
+          "AtoB_20_1",
+          "AtoB_20_2"
+        ],
+        "rows": {
+          "train": 3040,
+          "one_site": 127,
+          "three_sites": 687,
+          "test": 680
+        }
+      },
+      {
+        "fold": 2,
+        "split_fingerprint": "e65a6d0218225393649ec4e4e6df30dcb9b04204483f9e5e3b6c4d5c4c949d7c",
+        "extra_sites": [
+          1,
+          2
+        ],
+        "extra_runs": [
+          "AtoB_20_1",
+          "AtoB_20_2"
+        ],
+        "rows": {
+          "train": 1560,
+          "one_site": 465,
+          "three_sites": 975,
+          "test": 800
+        }
+      },
+      {
+        "fold": 3,
+        "split_fingerprint": "0753246cb9b162e1b58e83ea510a2042289bec5dacfebd01690761d7e191d4ec",
+        "extra_sites": [
+          1,
+          2
+        ],
+        "extra_runs": [
+          "AtoB_20_1",
+          "AtoB_20_2"
+        ],
+        "rows": {
+          "train": 991,
+          "one_site": 493,
+          "three_sites": 1003,
+          "test": 949
+        }
+      }
+    ],
+    "features_sha256": "a0e85f789c94f3f81bba6c74b4bfc0475d1b15dc7b521594a92647127824eb18",
+    "output_sha256": {
+      "runs.csv": "9d75eec8efc2d7c32cac2354fd8349976857891adb50f76c5b1ff86b3619a9ff",
+      "summary.csv": "feb1b67f41f8d663c06ad6368d6a993e7e5d4d0573a26696c3d38f5acc261190"
+    },
+    "interpretation": "Same detector per pair. Additional validation sites and distance change together; previously reviewed outer test sites remain exploratory."
+  }
+}

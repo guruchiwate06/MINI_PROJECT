@@ -18,7 +18,7 @@ track_ot_pp_fold2_full_s42,2,42,full,COMPLETED,9,4256.07,4316.58,0.478,True,arti
 track_ot_pp_fold2_generic_ot_s42,2,42,generic_ot,QUEUED,0,,,,False,artifacts\track_ot_ablations_multifold\track_ot_pp_fold2_generic_ot_s42,,,,,,,
 track_ot_pp_fold2_no_cross_run_s42,2,42,no_cross_run,QUEUED,0,,,,False,artifacts\track_ot_ablations_multifold\track_ot_pp_fold2_no_cross_run_s42,,,,,,,
 track_ot_pp_fold2_no_drift_s42,2,42,no_drift,QUEUED,0,,,,False,artifacts\track_ot_ablations_multifold\track_ot_pp_fold2_no_drift_s42,,,,,,,
-track_ot_pp_fold2_vibration_s42,2,42,vibration,IN_PROGRESS_RESUMABLE_EP2,2,337.69,346.56,0.427,True,artifacts\track_ot_ablations_multifold\track_ot_pp_fold2_vibration_s42,,,,,,,
+track_ot_pp_fold2_vibration_s42,2,42,vibration,COMPLETED,6,873.79,895.26,0.427,True,artifacts\track_ot_ablations_multifold\track_ot_pp_fold2_vibration_s42,0.17275220812963094,0.7277563957437175,0.19411042749933305,1.0000000000000002,0.0,0.0,0.0
 track_ot_pp_fold2_full_s43,2,43,full,COMPLETED,7,3267.4,3313.53,0.478,True,artifacts\track_ot_multifold\track_ot_pp_fold2_full_s43,0.36123308417499644,0.8253056373103917,0.26325420621713563,0.6012372391422595,0.0,0.0,0.0
 track_ot_pp_fold2_generic_ot_s43,2,43,generic_ot,QUEUED,0,,,,False,artifacts\track_ot_ablations_multifold\track_ot_pp_fold2_generic_ot_s43,,,,,,,
 track_ot_pp_fold2_no_cross_run_s43,2,43,no_cross_run,QUEUED,0,,,,False,artifacts\track_ot_ablations_multifold\track_ot_pp_fold2_no_cross_run_s43,,,,,,,

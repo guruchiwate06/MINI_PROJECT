@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T05:33:12.196842+00:00",
+  "updated": "2026-12-07T05:40:16.305756+00:00",
   "scorer": "bounded-chainage-v1",
   "operating_rule": {
     "threshold": "false_alarm_budget",
@@ -9,5 +9,5 @@
   },
   "source_fingerprint": "81c207bcaa8fae282dc82e950fa09d04d9fe4728f1f2e85c864dc99f788caaa3",
   "total_jobs": 45,
-  "completed_jobs": 13
+  "completed_jobs": 14
 }

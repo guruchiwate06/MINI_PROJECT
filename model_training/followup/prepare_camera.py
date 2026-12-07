@@ -102,7 +102,7 @@ def fetch(frame, output):
     return frame, digest(destination)
 
 
-def embed(frames, destination):
+def embed(frames, image_root, destination, device):
     import torch
     from torchvision.models import ResNet18_Weights, resnet18
 
@@ -110,11 +110,11 @@ def embed(frames, destination):
     weights = ResNet18_Weights.IMAGENET1K_V1
     model = resnet18(weights=weights)
     model.fc = torch.nn.Identity()
-    model.eval()
+    model.eval().to(device)
     transform = weights.transforms()
 
     def load(frame):
-        with Image.open(destination / "images" / frame) as original:
+        with Image.open(image_root / frame) as original:
             original.draft("RGB", (768, 432))
             image = original.convert("RGB")
         w, h = image.size
@@ -129,7 +129,7 @@ def embed(frames, destination):
         for start in range(0, len(frames), 24):
             pair = list(workers.map(load, frames[start:start + 24]))
             batch = torch.stack([tensor for images in pair for tensor in images])
-            result = model(batch).numpy()
+            result = model(batch.to(device)).cpu().numpy()
             full.extend(result[::2])
             lower.extend(result[1::2])
             if (start // 24) % 12 == 0:
@@ -145,13 +145,24 @@ def main():
     parser.add_argument("--artifacts", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--workers", type=int, default=10)
+    parser.add_argument("--images-root", type=Path, help="Use existing raw images organized by dataset run and frame path")
+    parser.add_argument("--device", choices=("cpu", "cuda"), default="cpu")
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
     assignments = select_frames(args.artifacts)
     assignments.to_csv(args.output / "frame_assignments.csv", index=False)
     frames = sorted(assignments.frame_id.unique())
     print(f"Selected {len(frames)} images for {len(assignments)} fold-window assignments", flush=True)
-    fetch_image = partial(fetch, output=args.output)
+    if args.images_root:
+        image_root = args.images_root
+        missing = [frame for frame in frames if not (image_root / frame).is_file()]
+        if missing:
+            parser.error(f"{len(missing)} selected frames are missing from --images-root; first missing: {missing[0]}")
+        def fetch_image(frame):
+            return frame, digest(image_root / frame)
+    else:
+        image_root = args.output / "images"
+        fetch_image = partial(fetch, output=args.output)
     with ThreadPoolExecutor(max_workers=args.workers) as workers:
         records = []
         for index, record in enumerate(workers.map(fetch_image, frames), 1):
@@ -159,11 +170,13 @@ def main():
             if index % 100 == 0:
                 print(f"Verified {index}/{len(frames)} images", flush=True)
     pd.DataFrame(records, columns=["frame_id", "sha256"]).to_csv(args.output / "image_hashes.csv", index=False)
-    checkpoint = embed(frames, args.output)
+    checkpoint = embed(frames, image_root, args.output, args.device)
     protocol = {
         "dataset_revision": REVISION,
         "weights": "torchvision ResNet18_Weights.IMAGENET1K_V1",
         "weights_sha256": checkpoint,
+        "image_source": "local media with recorded per-frame hashes" if args.images_root else "pinned dataset revision",
+        "inference_device": args.device,
         "selection": "Greedy set cover on each published nominal candidate bag, then closest selected candidate by absolute nominal offset",
         "crop": "normalized x=[0.18, 0.92], y=[0.48, 1.0]; fixed geometry, not an annotated rail mask",
         "images": len(frames),

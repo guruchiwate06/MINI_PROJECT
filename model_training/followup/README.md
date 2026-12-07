@@ -27,6 +27,19 @@ python "$f/vision_bounded_replay.py" --training-root model_training --scorer "$f
 
 The wrapper checks that AP, Brier score, and ROC AUC reproduce the archived study, then writes a bounded-scoring table and compressed input score trace. The training checkout needs the original cache fingerprint `278cf8c9dd03df3b88ae` under `artifacts/railvivid_v1/vision`. Avoid adding source images, embeddings, checkpoints, or unpublished manuscript files to the handoff branch.
 
+## Raw camera and multi-site calibration on the RTX 5070
+
+Supply the local Rail-VIVID root on the training machine. The root must contain the relative image paths recorded in the published manifests. Install the training environment's existing CUDA-enabled PyTorch and torchvision, plus Pillow and requests. The supervised visual head uses train-only fitting and validation-only calibration.
+
+```powershell
+$f = 'model_training/followup'
+python "$f/prepare_camera.py" --artifacts model_training/artifacts --images-root $RailVividImageRoot --device cuda --output followup_camera_cache
+python "$f/evaluate_camera.py" --scorer "$f/bounded_source" --artifacts model_training/artifacts --camera followup_camera_cache --output followup_camera_report
+python "$f/rf_multisite_calibration.py" --scorer "$f/bounded_source" --artifacts model_training/artifacts --output followup_multisite_report
+```
+
+The geometric lower-frame crop tests sensitivity to context and may retain cones. Label true cone removal only when independent training-side annotations and a held-out masking quality check support that label. The multi-site RF pilot holds the fitted forests and test cohort fixed between calibration arms. The extra sites and additional validation distance change together.
+
 ## Independent evaluation
 
 Before opening new labeled test outcomes, freeze the exact detector and code revision, one previously unused corridor, sensor-to-site mapping, one-to-one scoring rule, three referrals per covered route, and primary 5 m tolerance. Treat 10 m and other budgets as sensitivity analyses. Calibrate automatic alerts on separate runs with multiple sites and sufficient distance to resolve the chosen alert rate. Record a common-coverage manifest and report per-site outcomes with corridor-level uncertainty when enough independent corridors exist.

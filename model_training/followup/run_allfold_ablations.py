@@ -10,11 +10,13 @@ from __future__ import annotations
 import argparse
 import copy
 import json
+import os
 from pathlib import Path
 import sys
 import time
 
 import pandas as pd
+import torch
 
 FOLLOWUP = Path(__file__).resolve().parent
 TRAINING = FOLLOWUP.parent
@@ -180,8 +182,22 @@ def inspect_run_record(job_id: str, fold: int, seed: int, variant: str, folder: 
     return row
 
 
+def atomic_write_csv(df: pd.DataFrame, target: Path):
+    tmp = target.with_name(f"{target.name}.{os.getpid()}.tmp")
+    df.to_csv(tmp, index=False)
+    for _ in range(5):
+        try:
+            os.replace(tmp, target)
+            return
+        except PermissionError:
+            time.sleep(0.2)
+    os.replace(tmp, target)
+
+
 def write_ledger(jobs: list[dict]):
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
+    plan_file = PLAN_DIR / "plan.json"
+    all_jobs = read_json(plan_file)["jobs"] if plan_file.is_file() else jobs
     sites = pd.read_csv(TRAINING / "artifacts" / "railvivid_v1" / "sites.csv")
     rows = []
     # 1. Include all 9 published full runs
@@ -197,20 +213,20 @@ def write_ledger(jobs: list[dict]):
             f"track_ot_pp_fold1_{v}_s42", 1, 42, v,
             CORE_FOLD1_OUT_DIR / f"track_ot_pp_fold1_{v}_s42", sites
         ))
-    # 3. Include all new multifold ablation jobs
-    for job in jobs:
+    # 3. Include all new multifold ablation jobs from complete plan
+    for job in all_jobs:
         rows.append(inspect_run_record(
             job["id"], job["fold"], job["seed"], job["variant"],
             ABLATION_OUT_DIR / job["id"], sites
         ))
     df = pd.DataFrame(rows).sort_values(["fold", "seed", "variant"]).reset_index(drop=True)
-    df.to_csv(REPORT_DIR / "ablation_status_and_compute.csv", index=False)
+    atomic_write_csv(df, REPORT_DIR / "ablation_status_and_compute.csv")
     comp = df[df["status"] == "COMPLETED"]
     if not comp.empty:
         summary = comp.groupby("variant", as_index=False)[
             ["epochs_completed", "train_seconds", "total_epoch_seconds", "peak_cuda_gb", "test_ap", "test_roc_auc", "test_brier", "bounded_hits", "bounded_fa_per_km"]
         ].mean()
-        summary.to_csv(REPORT_DIR / "completed_summary.csv", index=False)
+        atomic_write_csv(summary, REPORT_DIR / "completed_summary.csv")
     write_json(REPORT_DIR / "protocol.json", {
         "updated": utc_now(),
         "scorer": EVENT_PROTOCOL,
@@ -226,12 +242,25 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--prepare-only", action="store_true")
     parser.add_argument("--ledger-only", action="store_true")
+    parser.add_argument("--no-rebuild-plan", action="store_true")
     parser.add_argument("--max-jobs", type=int, default=0, help="0 runs all queued jobs")
+    parser.add_argument("--torch-threads", type=int, default=4)
     parser.add_argument("--seeds", type=int, nargs="+", default=[42])
     parser.add_argument("--folds", type=int, nargs="+", default=[2, 3, 1])
+    parser.add_argument("--variants", nargs="+", default=list(VARIANTS))
     args = parser.parse_args()
 
-    jobs = build_jobs(folds=tuple(args.folds), seeds=tuple(args.seeds))
+    if args.torch_threads > 0:
+        os.environ["OMP_NUM_THREADS"] = str(args.torch_threads)
+        os.environ["MKL_NUM_THREADS"] = str(args.torch_threads)
+        torch.set_num_threads(args.torch_threads)
+
+    if args.no_rebuild_plan and (PLAN_DIR / "plan.json").is_file():
+        all_jobs = read_json(PLAN_DIR / "plan.json")["jobs"]
+        by_key = {(j["fold"], j["seed"], j["variant"]): j for j in all_jobs}
+        jobs = [by_key[(f, s, v)] for s in args.seeds for v in args.variants for f in args.folds if (f, s, v) in by_key]
+    else:
+        jobs = build_jobs(folds=tuple(args.folds), seeds=tuple(args.seeds))
     df = write_ledger(jobs)
     if args.prepare_only or args.ledger_only:
         print(df[["job_id", "status", "epochs_completed", "train_seconds", "test_ap"]].to_string(index=False))
@@ -245,6 +274,9 @@ def main():
         folder = run_path(c)
         done_file = folder / "DONE.json"
         eval_ready = folder / "evaluations" / "test_clean" / "READY.json"
+        if (folder / "ACTIVE.lock").is_file():
+            print(f"[{utc_now()}] Skipping {job['id']} (locked by another worker)", flush=True)
+            continue
         if done_file.is_file() and eval_ready.is_file():
             verify_run(folder)
             continue

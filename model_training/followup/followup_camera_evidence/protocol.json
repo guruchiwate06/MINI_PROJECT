@@ -1,0 +1,180 @@
+{
+  "scorer": "bounded-chainage-v1",
+  "validation": {
+    "threshold": "false_alarm_budget",
+    "false_alarm_budget_per_km": 1.0,
+    "event_tolerance_m": 10.0,
+    "event_merge_gap_m": 5.0
+  },
+  "rf_weights": [
+    1.0,
+    0.75,
+    0.5,
+    0.25,
+    0.0
+  ],
+  "selection": "Validation AP with ties favoring RF. Calibration and cutoff frozen during test reassignment.",
+  "camera": {
+    "dataset_revision": "5fbbc49ca795296c7fb3fd6ee55a3cae2bb01410",
+    "weights": "torchvision ResNet18_Weights.IMAGENET1K_V1",
+    "weights_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+    "image_source": "local media with recorded per-frame hashes",
+    "inference_device": "cuda",
+    "selection": "Greedy set cover on each published nominal candidate bag, then closest selected candidate by absolute nominal offset",
+    "crop": "normalized x=[0.18, 0.92], y=[0.48, 1.0]; fixed geometry, not an annotated rail mask",
+    "images": 6959,
+    "sha256": {
+      "frame_assignments.csv": "839eb473bf5c28f79e05736e7c5ebfe796175c21ec966ccbf68ed8af9563fc23",
+      "image_hashes.csv": "b491dbc5e42d8a2fc9293598d4e0e05feb5b9cdddd9caa691e73a8e4ea1bc8b3",
+      "embeddings.npz": "7fb0f7d1df7f1a7a8c19b7e900163d14ed90d6d8a3554ef653aeeb4b55e0d744"
+    }
+  },
+  "inputs": [
+    {
+      "path": "experiments/fold1_rf_s42",
+      "fold": 1,
+      "model": "rf",
+      "seed": 42,
+      "split_fingerprint": "c66b7fbb67e3fe83bdcfb4dd670dc161ef6ce3e222f15db24e29317953aebc56",
+      "validation_sha256": "210c6162dc47b9a4530a3e341981fa649d5f121991b57e4ac09513825af78809",
+      "test_published_sha256": "c6efa7d88894aea46f2310c2a19a49fef2a35385ba90373ead4b89cacaae8519"
+    },
+    {
+      "path": "experiments/fold1_rf_s43",
+      "fold": 1,
+      "model": "rf",
+      "seed": 43,
+      "split_fingerprint": "c66b7fbb67e3fe83bdcfb4dd670dc161ef6ce3e222f15db24e29317953aebc56",
+      "validation_sha256": "6e4b58ae7011b717a24be381b73f83777d73151ef9505561f86592fd9b2ce7e2",
+      "test_published_sha256": "fdfbf182e1af3c80ae4cf0015bb3142c3af629da50eb9a8736067c27e4c2bfb2"
+    },
+    {
+      "path": "experiments/fold1_rf_s44",
+      "fold": 1,
+      "model": "rf",
+      "seed": 44,
+      "split_fingerprint": "c66b7fbb67e3fe83bdcfb4dd670dc161ef6ce3e222f15db24e29317953aebc56",
+      "validation_sha256": "edd5fe3890397723021ac4294fd8c92569cf8858152cbf4430eaff9b6d0c4d27",
+      "test_published_sha256": "03868dff6ec7f0a8397b039b6ad9e2f38363f33fbb066cbc4d064576c37db6ad"
+    },
+    {
+      "path": "experiments/fold2_rf_s42",
+      "fold": 2,
+      "model": "rf",
+      "seed": 42,
+      "split_fingerprint": "e65a6d0218225393649ec4e4e6df30dcb9b04204483f9e5e3b6c4d5c4c949d7c",
+      "validation_sha256": "2c163876eabb5313caa54407a6aee79d8bc4ad4218901c8c63854f01d1ba5fba",
+      "test_published_sha256": "909c6dc7ba083aaeb9b59214a0d571a26e497645e4c8e14d8e55179a2d261ba4"
+    },
+    {
+      "path": "experiments/fold2_rf_s43",
+      "fold": 2,
+      "model": "rf",
+      "seed": 43,
+      "split_fingerprint": "e65a6d0218225393649ec4e4e6df30dcb9b04204483f9e5e3b6c4d5c4c949d7c",
+      "validation_sha256": "2dc8d304c6ba62d883c6d78fb87dec331a048637f7ba41a4080ba8864409eeb6",
+      "test_published_sha256": "0c575e95b57ffe3fbd41df3fa82d1683cd965ce4594c893277ca653c0684d3a8"
+    },
+    {
+      "path": "experiments/fold2_rf_s44",
+      "fold": 2,
+      "model": "rf",
+      "seed": 44,
+      "split_fingerprint": "e65a6d0218225393649ec4e4e6df30dcb9b04204483f9e5e3b6c4d5c4c949d7c",
+      "validation_sha256": "8ecf3a0f19c13f510803f5b364ee8d7faeb32b2973fc37830435f86a70499731",
+      "test_published_sha256": "dcb4b23a6b23c81ff2385fb16fc026b9e8e7d1ce9e10e80210cd67d17649179c"
+    },
+    {
+      "path": "experiments/fold3_rf_s42",
+      "fold": 3,
+      "model": "rf",
+      "seed": 42,
+      "split_fingerprint": "0753246cb9b162e1b58e83ea510a2042289bec5dacfebd01690761d7e191d4ec",
+      "validation_sha256": "e61aa10f7e6649d72e83aa38e9de56eb23a307d7b788a64fca36b4cf2adc8570",
+      "test_published_sha256": "0ed078c66e7181f70be158732f3cc5d1ea2d915cbbbd3f6ed629c39b6e3fb4fe"
+    },
+    {
+      "path": "experiments/fold3_rf_s43",
+      "fold": 3,
+      "model": "rf",
+      "seed": 43,
+      "split_fingerprint": "0753246cb9b162e1b58e83ea510a2042289bec5dacfebd01690761d7e191d4ec",
+      "validation_sha256": "12ba35965f8dcbae1aa60366d241808228172c18c1817afbc5b8847b0b111468",
+      "test_published_sha256": "6c3c2af06442114b86774c2440fd74c31889c16e1584f3190be0f4ae7523ecce"
+    },
+    {
+      "path": "experiments/fold3_rf_s44",
+      "fold": 3,
+      "model": "rf",
+      "seed": 44,
+      "split_fingerprint": "0753246cb9b162e1b58e83ea510a2042289bec5dacfebd01690761d7e191d4ec",
+      "validation_sha256": "b6c8834e41eff8ac599f4c976ba3a98ffb5609d49e21a1ae6e54cdeb89008f92",
+      "test_published_sha256": "2386a915951af92d472003345531ec0d42ddc9af7b6cb594a7f1afea3331f89a"
+    }
+  ],
+  "diagnostics": [
+    {
+      "fold": 1,
+      "test_rows": 680,
+      "unique_test_frames": 238,
+      "median_abs_camera_offset_m": 5.267662713795872,
+      "median_shuffle_displacement_m": 192.81716933240807
+    },
+    {
+      "fold": 1,
+      "camera": "full",
+      "temperature": 20.085436486823266,
+      "test_head_batch_s": 0.0009710000013001263,
+      "head_iterations": 294
+    },
+    {
+      "fold": 1,
+      "camera": "lower_track_crop",
+      "temperature": 20.085446580390784,
+      "test_head_batch_s": 0.0009219999774359167,
+      "head_iterations": 229
+    },
+    {
+      "fold": 2,
+      "test_rows": 800,
+      "unique_test_frames": 326,
+      "median_abs_camera_offset_m": 9.876910021223864,
+      "median_shuffle_displacement_m": 257.4856552791842
+    },
+    {
+      "fold": 2,
+      "camera": "full",
+      "temperature": 9.652997847196936,
+      "test_head_batch_s": 0.0011803999659605324,
+      "head_iterations": 242
+    },
+    {
+      "fold": 2,
+      "camera": "lower_track_crop",
+      "temperature": 4.9303944820555055,
+      "test_head_batch_s": 0.0011797999613918364,
+      "head_iterations": 251
+    },
+    {
+      "fold": 3,
+      "test_rows": 949,
+      "unique_test_frames": 362,
+      "median_abs_camera_offset_m": 9.961571702766378,
+      "median_shuffle_displacement_m": 297.680960015706
+    },
+    {
+      "fold": 3,
+      "camera": "full",
+      "temperature": 2.3578745981369202,
+      "test_head_batch_s": 0.0013407000224106014,
+      "head_iterations": 274
+    },
+    {
+      "fold": 3,
+      "camera": "lower_track_crop",
+      "temperature": 3.739267116844165,
+      "test_head_batch_s": 0.0013337000273168087,
+      "head_iterations": 237
+    }
+  ]
+}

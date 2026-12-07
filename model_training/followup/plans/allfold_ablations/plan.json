@@ -1,0 +1,262 @@
+{
+  "created": "2026-12-07T05:33:10.877773+00:00",
+  "source_fingerprint": "81c207bcaa8fae282dc82e950fa09d04d9fe4728f1f2e85c864dc99f788caaa3",
+  "jobs": [
+    {
+      "id": "track_ot_pp_fold2_vibration_s42",
+      "fold": 2,
+      "seed": 42,
+      "variant": "vibration",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold2_vibration_s42.json",
+      "config_sha256": "1aa96dcdca3b00478808221a3f7e1e79d0e78a8121de8251ec4891168211c8ae"
+    },
+    {
+      "id": "track_ot_pp_fold3_vibration_s42",
+      "fold": 3,
+      "seed": 42,
+      "variant": "vibration",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold3_vibration_s42.json",
+      "config_sha256": "ffa40a29a31032627522dc21ab28c0d909f249c02f08c9932c69cd54b8cf1614"
+    },
+    {
+      "id": "track_ot_pp_fold2_no_cross_run_s42",
+      "fold": 2,
+      "seed": 42,
+      "variant": "no_cross_run",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold2_no_cross_run_s42.json",
+      "config_sha256": "44ae46a43d1e21aac17c166fd896bf40bc81e103646ec06c534fa785f213aca0"
+    },
+    {
+      "id": "track_ot_pp_fold3_no_cross_run_s42",
+      "fold": 3,
+      "seed": 42,
+      "variant": "no_cross_run",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold3_no_cross_run_s42.json",
+      "config_sha256": "c9501c79e448c93a2b58aa43825fe7f7878d74cca1ab6d7720df59953a09bafe"
+    },
+    {
+      "id": "track_ot_pp_fold2_generic_ot_s42",
+      "fold": 2,
+      "seed": 42,
+      "variant": "generic_ot",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold2_generic_ot_s42.json",
+      "config_sha256": "d5b634ff3e9d3c5d30aa63171fd17ddf7eb3475e569d1db0c10efc3f7990eb18"
+    },
+    {
+      "id": "track_ot_pp_fold3_generic_ot_s42",
+      "fold": 3,
+      "seed": 42,
+      "variant": "generic_ot",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold3_generic_ot_s42.json",
+      "config_sha256": "72bbb537d53d3d6398ec341fafb891b8b893fd34c2f8905dbe8e71d25e85a57d"
+    },
+    {
+      "id": "track_ot_pp_fold2_no_drift_s42",
+      "fold": 2,
+      "seed": 42,
+      "variant": "no_drift",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold2_no_drift_s42.json",
+      "config_sha256": "0482698397f20229ca5f1dbacb18abc2ceb9a763312e0285afdb2c018b322682"
+    },
+    {
+      "id": "track_ot_pp_fold3_no_drift_s42",
+      "fold": 3,
+      "seed": 42,
+      "variant": "no_drift",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold3_no_drift_s42.json",
+      "config_sha256": "dcecb236a68d1575084f14ad5659ce8b65b750dad7254acbc8d999c74a6cb1d0"
+    },
+    {
+      "id": "track_ot_pp_fold2_vibration_s43",
+      "fold": 2,
+      "seed": 43,
+      "variant": "vibration",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold2_vibration_s43.json",
+      "config_sha256": "9aa8915a73481fe8a6c5abd26b530ee30d8762ce732e654b8a80845982e7db4c"
+    },
+    {
+      "id": "track_ot_pp_fold3_vibration_s43",
+      "fold": 3,
+      "seed": 43,
+      "variant": "vibration",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold3_vibration_s43.json",
+      "config_sha256": "1f8e0ce56185a10e0baeaa7bc9d596d0d3c4df54b752a77c3a02f3ac3061d1f1"
+    },
+    {
+      "id": "track_ot_pp_fold1_vibration_s43",
+      "fold": 1,
+      "seed": 43,
+      "variant": "vibration",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold1_vibration_s43.json",
+      "config_sha256": "0e5f95d0119970ae17f303b60cde4f14fa3c61944596f8f95dd903751026d32e"
+    },
+    {
+      "id": "track_ot_pp_fold2_no_cross_run_s43",
+      "fold": 2,
+      "seed": 43,
+      "variant": "no_cross_run",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold2_no_cross_run_s43.json",
+      "config_sha256": "bc4451619a18034f44a5c5319888dfe808dfde3cf15cea2f369402a4581c0dd2"
+    },
+    {
+      "id": "track_ot_pp_fold3_no_cross_run_s43",
+      "fold": 3,
+      "seed": 43,
+      "variant": "no_cross_run",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold3_no_cross_run_s43.json",
+      "config_sha256": "c426077cfd9579f9a2253ddc6b6c61f658258a527a1fa2c3999c25a7980c1494"
+    },
+    {
+      "id": "track_ot_pp_fold1_no_cross_run_s43",
+      "fold": 1,
+      "seed": 43,
+      "variant": "no_cross_run",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold1_no_cross_run_s43.json",
+      "config_sha256": "8257d2f70aef76b5dbcf86fefd00d0e1bc8199833043496684c5936e7328353b"
+    },
+    {
+      "id": "track_ot_pp_fold2_generic_ot_s43",
+      "fold": 2,
+      "seed": 43,
+      "variant": "generic_ot",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold2_generic_ot_s43.json",
+      "config_sha256": "2f26ccb8a7801520e2b8e10ff1fc792d64c3a7d512202fdd0c99924405c09f27"
+    },
+    {
+      "id": "track_ot_pp_fold3_generic_ot_s43",
+      "fold": 3,
+      "seed": 43,
+      "variant": "generic_ot",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold3_generic_ot_s43.json",
+      "config_sha256": "0b9b6d15dcb408dc07ae300456694eed38d1abf2c8e7a208bd4fd151b0e8f8aa"
+    },
+    {
+      "id": "track_ot_pp_fold1_generic_ot_s43",
+      "fold": 1,
+      "seed": 43,
+      "variant": "generic_ot",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold1_generic_ot_s43.json",
+      "config_sha256": "2033bc272af8cd1fb59d0f9fe5ab404032d00c9d23583f0573cba9be8a4d44fc"
+    },
+    {
+      "id": "track_ot_pp_fold2_no_drift_s43",
+      "fold": 2,
+      "seed": 43,
+      "variant": "no_drift",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold2_no_drift_s43.json",
+      "config_sha256": "9dbb22d0bdfce65479fc4734426e1ce5e8691b7dffeb5ab2ce0c39dbd21ebcc9"
+    },
+    {
+      "id": "track_ot_pp_fold3_no_drift_s43",
+      "fold": 3,
+      "seed": 43,
+      "variant": "no_drift",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold3_no_drift_s43.json",
+      "config_sha256": "cd7692c662deedf16e3ce470aeba12db0e4200545cc47ffdfefb3ec5cc8c4358"
+    },
+    {
+      "id": "track_ot_pp_fold1_no_drift_s43",
+      "fold": 1,
+      "seed": 43,
+      "variant": "no_drift",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold1_no_drift_s43.json",
+      "config_sha256": "79f71c434e36a4a06b91f99098ac2a02fd8b82e220f665631b40bc1413f977d7"
+    },
+    {
+      "id": "track_ot_pp_fold2_vibration_s44",
+      "fold": 2,
+      "seed": 44,
+      "variant": "vibration",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold2_vibration_s44.json",
+      "config_sha256": "46993f52ae304ff1aeb4581376d201ee73debd7cdcde67132cbc4d86960ea35b"
+    },
+    {
+      "id": "track_ot_pp_fold3_vibration_s44",
+      "fold": 3,
+      "seed": 44,
+      "variant": "vibration",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold3_vibration_s44.json",
+      "config_sha256": "ff0f60110687b7cd9807f472a9bb7cd451a3af4d1dfdd3462008b01e7f2556c0"
+    },
+    {
+      "id": "track_ot_pp_fold1_vibration_s44",
+      "fold": 1,
+      "seed": 44,
+      "variant": "vibration",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold1_vibration_s44.json",
+      "config_sha256": "b3c5fa0d44034f2314c03a80c1d1be12b447fc8739f33318cd650dfe29211bd7"
+    },
+    {
+      "id": "track_ot_pp_fold2_no_cross_run_s44",
+      "fold": 2,
+      "seed": 44,
+      "variant": "no_cross_run",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold2_no_cross_run_s44.json",
+      "config_sha256": "a3d87ce15e80ebb7e94e7a6dbe55a5ab7b64905c1a74f26424a23d1f87c2e1a8"
+    },
+    {
+      "id": "track_ot_pp_fold3_no_cross_run_s44",
+      "fold": 3,
+      "seed": 44,
+      "variant": "no_cross_run",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold3_no_cross_run_s44.json",
+      "config_sha256": "9272813f8d5927118ea1b30c2eb8d9189397f61231f27600b7c5decf3430e4b6"
+    },
+    {
+      "id": "track_ot_pp_fold1_no_cross_run_s44",
+      "fold": 1,
+      "seed": 44,
+      "variant": "no_cross_run",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold1_no_cross_run_s44.json",
+      "config_sha256": "1e31d21f62968397b5d5290e787eb3b4d963a73d9940cc2fdba07ffe023dd7df"
+    },
+    {
+      "id": "track_ot_pp_fold2_generic_ot_s44",
+      "fold": 2,
+      "seed": 44,
+      "variant": "generic_ot",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold2_generic_ot_s44.json",
+      "config_sha256": "a02777119d54cde6a80177c3828537b35e342babf7e190fc1ea133ced5d3ccc5"
+    },
+    {
+      "id": "track_ot_pp_fold3_generic_ot_s44",
+      "fold": 3,
+      "seed": 44,
+      "variant": "generic_ot",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold3_generic_ot_s44.json",
+      "config_sha256": "47a5728d1e6c125fc4df5542946d2ab5c7a30ab1a08a7da99762ea2e5731151a"
+    },
+    {
+      "id": "track_ot_pp_fold1_generic_ot_s44",
+      "fold": 1,
+      "seed": 44,
+      "variant": "generic_ot",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold1_generic_ot_s44.json",
+      "config_sha256": "3d1dc2cd0f3fd309393d317e7a005a48bb3ceb5590116ab9baf083d2fc40dec8"
+    },
+    {
+      "id": "track_ot_pp_fold2_no_drift_s44",
+      "fold": 2,
+      "seed": 44,
+      "variant": "no_drift",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold2_no_drift_s44.json",
+      "config_sha256": "f112c2ceeabc909ec09ebd0fa999aed340ce85ddcddf1283f266f54325dfcf45"
+    },
+    {
+      "id": "track_ot_pp_fold3_no_drift_s44",
+      "fold": 3,
+      "seed": 44,
+      "variant": "no_drift",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold3_no_drift_s44.json",
+      "config_sha256": "15699c498a4a84eabca1227cc11fbc7421ecf04b386b291244412b5290d0cd10"
+    },
+    {
+      "id": "track_ot_pp_fold1_no_drift_s44",
+      "fold": 1,
+      "seed": 44,
+      "variant": "no_drift",
+      "config": "C:\\Users\\Thrill3r\\Downloads\\MINI_PROJECT\\model_training\\followup\\plans\\allfold_ablations\\configs\\track_ot_pp_fold1_no_drift_s44.json",
+      "config_sha256": "1672e9c7c3bea5241480b44045c51b8a1a5b8a06da1fafb7767d36424457301f"
+    }
+  ]
+}

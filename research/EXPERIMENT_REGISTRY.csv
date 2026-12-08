@@ -6,7 +6,7 @@ E04,Speed and direction generalization,pending,Matched held-out speed and direct
 E05,Cone masking,blocked,Independent training masks and held-out mask quality evaluation
 E06,Landmark alignment,blocked,Independent landmark positions and paired error estimates
 E07,Reliability-aware fusion,pilot_complete,Fixed deterministic gate and baseline comparisons
-E08,Reliability gate ablation,pilot_complete,Availability-only comparator
+E08,Reliability gate ablation,v01_complete,Availability constant-weight and block-permutation controls
 E09,Budget and tolerance sensitivity,partial_pilot_complete,Budgets 1 2 3 5 10 and tolerances 5 m and 10 m
 E10,Sequential pass acquisition,pending,Prefix-only policy with predeclared common route coverage
 E11,Missing-sensor robustness,partial_pilot_complete,Camera removal replay and RF fallback check

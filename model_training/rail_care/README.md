@@ -19,3 +19,21 @@ python model_training/rail_care/run_fusion.py --controls --output "$env:TEMP/rai
 ```
 
 The runner checks all original v0 arms at this endpoint before writing the new results. The controls add development and test mean-weight records and one result for each fixed permutation seed.
+
+## Unified inspection benchmark
+
+The [analysis protocol](../../research/INSPECTION_BENCHMARK_PROTOCOL.md) freezes the existing primary workload, spatial-control settings and matched-test DR-Train comparison. Run the score-only spatial study in the existing Python environment.
+
+```powershell
+python model_training/rail_care/run_spatial_benchmark.py --output "$env:TEMP/rail-vivid-spatial"
+```
+
+For DR-Train, begin with the publisher ZIP directory and reconstruct a provenance manifest from the local files. With the complete official ZIP available, add `--archive` to check the publisher's full size and MD5. Give each command a fresh output path.
+
+```powershell
+python model_training/rail_care/dr_train_canonical_inventory.py --output "$env:TEMP/dr-train-publisher.json"
+python model_training/rail_care/dr_train_reconstruct.py E:/DR_Train --output "$env:TEMP/dr-train-provenance"
+python model_training/rail_care/dr_train_validate_manifest.py E:/DR_Train --input "$env:TEMP/dr-train-provenance" --output "$env:TEMP/dr-train-waveform-qc"
+```
+
+The reconstruction keeps the local file registry and traversal paths on the training machine. The numeric QC stage checks selected MAT waveforms, GPS shape, coordinates and time order. External benchmark eligibility also requires a validated maintenance crosswalk and the frozen traversal-group split.

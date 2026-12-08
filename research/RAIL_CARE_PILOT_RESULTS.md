@@ -20,3 +20,14 @@ The results support a fallback and robustness finding against equal fusion. A co
 ## DR-Train inventory
 
 The published DR-Train study used channels 1–5 on both vehicles. The canonical description specifies five channels for LRV4306 and eight for LRV4313, with different mounting layouts. Reproducing the published baseline calls for preserving its five-channel configuration. Future sensor studies should declare vehicle-specific channel maps and account for absent channels. The [inventory utility](../model_training/rail_care/dr_train_inventory.py) reports local availability by vehicle and region and can compare that inventory to a locally available canonical ZIP without extracting it. The manifest compares filenames and should not be used as evidence of valid MAT contents. [Canonical dataset description](https://zenodo.org/records/5816232)
+
+## Independent validation candidates
+
+| Dataset | What it can evaluate | Evidence needed for full confirmation |
+| --- | --- | --- |
+| DR-Train | Vibration-based maintenance-region prioritization under purged section-and-time splits | Synchronized imagery and independently surveyed point targets. [Publisher record](https://zenodo.org/records/5816232) |
+| AIRCAT | Feature and sensor-ingestion feasibility for a separate 40 Hz onboard sensor stream | The release describes a CSV of inertial, environmental and GPS measurements. Paired imagery and surveyed defect outcomes are undocumented in the release. [Publisher record](https://zenodo.org/records/17607068) |
+| OSDaR23 | Camera-to-LiDAR and infrastructure-landmark controls using synchronized sensors | Its 20 annotated object classes support railway perception. A compatible survey of physical defect sites and vibration channels is still needed for the inspection endpoint. [Dataset authors](https://arxiv.org/abs/2305.03001) · [Publisher record](https://digitale-schiene-deutschland.de/en/projects/DataFactory) |
+| Railway track surface faults | External visual fault-recognition controls | The release describes a labeled image dataset. The paired vibration and repeated route support needed for fixed-budget inspection are undocumented. [Data paper](https://pubmed.ncbi.nlm.nih.gov/38299101/) |
+
+The surveyed-defect inspection endpoint still needs a compatible external cohort. Record the sensor placement, time synchronization, chainage support, repeat traversals and independent ground-truth survey before reserving the test labels.

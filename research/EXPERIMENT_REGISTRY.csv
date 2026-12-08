@@ -1,0 +1,16 @@
+id,experiment,status,deliverable
+E01,Reproduce published tables,archived_and_comparator_check_implemented,Published follow-up tables and pilot comparator check
+E02,Integrate all 45 ablations,archived,Claim and evidence matrix and original ablation ledger
+E03,Physics-aware vibration features,pending,Speed source audit and distance-domain feature baseline
+E04,Speed and direction generalization,pending,Matched held-out speed and direction outcomes
+E05,Cone masking,blocked,Independent training masks and held-out mask quality evaluation
+E06,Landmark alignment,blocked,Independent landmark positions and paired error estimates
+E07,Reliability-aware fusion,implemented_pending_replay,Fixed deterministic gate and baseline comparisons
+E08,Reliability gate ablation,implemented_pending_replay,Availability-only comparator
+E09,Budget and tolerance sensitivity,partial_pending_replay,Budgets 1 2 3 5 10 and tolerances 5 m and 10 m
+E10,Sequential pass acquisition,pending,Prefix-only policy with predeclared common route coverage
+E11,Missing-sensor robustness,partial_pending_replay,Camera removal replay and RF fallback check
+E12,Alignment stress,partial_pending_replay,Archived signed 10 m camera shifts
+E13,Independent validation,blocked,Untouched synchronized corridor with surveyed targets
+E14,Cluster-level outcomes,partial_pending_replay,Site-level descriptive outcomes and future corridor-level analysis
+E15,Inference and acquisition cost,pending,Matched compute and traversal-distance report

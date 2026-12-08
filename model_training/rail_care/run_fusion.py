@@ -21,6 +21,8 @@ from railvivid.repeated import segment_table
 from railvivid.spatial_consensus import REFERRAL_EXCLUSION_M, fixed_referrals, score_passes
 from rf_complementarity_replay import RF_WEIGHTS, _load_verified_predictions
 
+from reliability_controls import BLOCK_M, PERMUTATION_SEEDS, score_controls
+
 REFERENCE = "20c58f2be351b9f48cdad1021fc06bcb21c71dee"
 FULL = "track_ot_multifold"
 SIMPLE = ("tcn", "track_ot_generic_ot", "track_ot_no_drift")
@@ -38,6 +40,14 @@ def auxiliary_quality(available, mass, spread):
     quality = np.zeros_like(spread, dtype=float)
     quality[valid] = np.exp(-spread[valid] / SEGMENT_M)
     return quality
+
+
+def quality_from_predictions(frame):
+    return auxiliary_quality(
+        frame.vision_available.eq(True).to_numpy(),
+        frame.match_mass.to_numpy(dtype=float),
+        frame.correspondence_std_m.to_numpy(dtype=float),
+    )
 
 
 def adaptive_scores(rf, auxiliary, quality):
@@ -68,7 +78,7 @@ def channel_snapshot(artifacts, provenance, clean, condition):
     return stressed, ready["predictions.csv"]
 
 
-def run(artifacts, output):
+def run(artifacts, output, *, controls=False):
     if output.exists():
         raise FileExistsError(f"Choose a new output directory: {output}")
     baseline_dir = FOLLOWUP / "fixed_referral_complementarity_evidence"
@@ -90,6 +100,9 @@ def run(artifacts, output):
     sites = pd.read_csv(sites_path)
     refs, inputs, stress_inputs = {}, [], []
     results, per_site = [], []
+    weights, permutations = [], []
+    budgets = (3,) if controls else BUDGETS
+    tolerances = (5.0,) if controls else TOLERANCES_M
     for fold, seed in product(replay.FOLDS, replay.SEEDS):
         fitted = {}
         for model in ("rf", FULL, *SIMPLE):
@@ -117,6 +130,8 @@ def run(artifacts, output):
             simple_arms[f"rf_{model}_validation"] = w * p_rf + (1 - w) * p
         full_val, full_clean = fitted[FULL]
         full_w = validation_weight(rf_val, full_val)
+        if controls:
+            development_quality = quality_from_predictions(full_val)
 
         for condition in CONDITIONS:
             if condition == "clean":
@@ -124,17 +139,23 @@ def run(artifacts, output):
             else:
                 full, digest = channel_snapshot(artifacts, expected[(fold, seed, FULL)], full_clean, condition)
                 stress_inputs.append(dict(fold=fold, seed=seed, condition=condition, prediction_sha256=digest))
-            quality = auxiliary_quality(
-                full.vision_available.eq(True).to_numpy(),
-                full.match_mass.to_numpy(dtype=float),
-                full.correspondence_std_m.to_numpy(dtype=float),
-            )
+            quality = quality_from_predictions(full)
             p_full = full.probability.to_numpy()
             arms = {**simple_arms, "rf_local_mean": p_rf,
                     "full": p_full, "rf_full_equal": 0.5 * (p_rf + p_full),
                     "rf_full_validation": full_w * p_rf + (1 - full_w) * p_full,
                     "availability_only": adaptive_scores(p_rf, p_full, (quality > 0).astype(float)),
                     "rail_care": adaptive_scores(p_rf, p_full, quality)}
+            if controls:
+                extra_arms, calibration, movement = score_controls(
+                    p_rf, p_full, development_quality, quality,
+                    rf_test.run_id.to_numpy(), rf_test.chainage_m.to_numpy(),
+                )
+                arms.update(extra_arms)
+                arms["rf_tcn_validation_local_mean"] = simple_arms["rf_tcn_validation"]
+                context = dict(fold=fold, seed=seed, scenario=condition)
+                weights.append(dict(**context, validation_selected_auxiliary_weight=1 - full_w, **calibration))
+                permutations.extend(dict(**context, **item) for item in movement)
             for arm, probability in arms.items():
                 segments = segment_table(rf_test.assign(probability=probability), sites, SEGMENT_M, 6.0, 18.0)
                 runs = sorted(segments.run_id.unique())
@@ -142,12 +163,13 @@ def run(artifacts, output):
                     raise ValueError(f"Expected three held-out traversals, fold {fold}")
                 # The fixed-workload comparison knows the route coverage. A sequential
                 # policy must use a support mask known before acquisition instead.
-                aggregation = "local_mean" if arm == "rf_local_mean" else "mean"
+                local_arms = ("rf_local_mean", "rf_tcn_validation_local_mean")
+                aggregation = "local_mean" if arm in local_arms else "mean"
                 for run_id in runs:
                     scores = score_passes(segments, [run_id], aggregation)
-                    for budget in BUDGETS:
+                    for budget in budgets:
                         referrals = fixed_referrals(scores, budget)
-                        for tolerance in TOLERANCES_M:
+                        for tolerance in tolerances:
                             metrics, details = EventScorer(referrals, sites, tolerance_m=tolerance).score(1.0, details=True)
                             hits = int(metrics["true_positive_events"])
                             count = hits + int(metrics["false_positive_events"])
@@ -201,15 +223,48 @@ def run(artifacts, output):
     if not reference.equals(fallback):
         raise ValueError("RF fallback differs with image input removed")
 
+    tables = dict(by_list=rows, site_outcomes=outcomes, summary=summary, by_site=sites_summary)
+    control_protocol = {}
+    if controls:
+        v0 = FOLLOWUP.parent / "rail_care" / "evidence"
+        v0_protocol = read_json(v0 / "protocol.json")
+        replay.verify_text_artifact(v0 / "summary.csv", v0_protocol["outputs"]["summary.csv"])
+        v0_summary = pd.read_csv(v0 / "summary.csv")
+        matched = v0_summary.merge(summary, on=endpoints, suffixes=("_v0", "_v01"), validate="one_to_one")
+        if len(matched) != 16 * len(CONDITIONS) or not matched.matches_v0.equals(matched.matches_v01):
+            raise ValueError("Original v0 primary-setting results did not reproduce")
+
+        calibration = pd.DataFrame(weights)
+        movement = pd.DataFrame(permutations)
+        perm_totals = summary.loc[summary.arm.str.startswith("block_permuted_"), ["scenario", "arm", "matches"]].copy()
+        perm_totals["permutation_seed"] = perm_totals.arm.str.rsplit("_", n=1).str[-1].astype(int)
+        observed = summary.loc[summary.arm.eq("rail_care")].set_index("scenario").matches
+        perm_totals["adaptive_matches"] = perm_totals.scenario.map(observed)
+        perm_totals["adaptive_minus_permuted"] = perm_totals.adaptive_matches - perm_totals.matches
+        moved_totals = movement.groupby(["scenario", "permutation_seed"], as_index=False).moved_windows.sum()
+        perm_totals = perm_totals.merge(moved_totals, on=["scenario", "permutation_seed"], validate="one_to_one")
+        perm_totals["available_windows"] = perm_totals.scenario.map(
+            calibration.groupby("scenario").test_available_windows.sum()
+        )
+        tables.update(calibration=calibration, permutation_outcomes=perm_totals.drop(columns="arm"))
+        control_protocol = dict(
+            block_width_m=BLOCK_M, permutation_seeds=PERMUTATION_SEEDS,
+            permutation_rule="Within each traversal and scenario, shuffle weights in same-size 20 m blocks of eligible windows.",
+            constant_dev_weight_rule="Per-fit mean auxiliary weight over all development windows including zeros.",
+            constant_validation_weight_rule="Existing validation-only average-precision grid, ties favor RF.",
+            test_matched_diagnostics="Post-hoc mean weights with and without availability masking, computed without test labels.",
+            reference_v0_summary_sha256=v0_protocol["outputs"]["summary.csv"],
+            control_source_sha256=file_hash(Path(__file__).with_name("reliability_controls.py")),
+        )
+
     output.mkdir(parents=True)
-    for name, table in (("by_list", rows), ("site_outcomes", outcomes),
-                        ("summary", summary), ("by_site", sites_summary)):
+    for name, table in tables.items():
         write_csv(output / f"{name}.csv", table)
     write_json(output / "protocol.json", dict(
         archived_reference=REFERENCE, scorer=EVENT_PROTOCOL, segment_m=SEGMENT_M,
         exclusion_m=REFERRAL_EXCLUSION_M, quality_formula="exp(-correspondence_std_m/5) if valid",
         primary=dict(passes=1, tolerance_m=5.0, budget=3, scenario="clean"),
-        budgets=BUDGETS, tolerances_m=TOLERANCES_M, scenarios=CONDITIONS,
+        budgets=budgets, tolerances_m=tolerances, scenarios=CONDITIONS, **control_protocol,
         inputs=inputs, stress_inputs=stress_inputs, sites_sha256=archived_protocol["sites_sha256"],
         runner_sha256=file_hash(Path(__file__)),
         outputs={path.name: file_hash(path) for path in sorted(output.glob("*.csv"))},
@@ -221,5 +276,6 @@ if __name__ == "__main__":
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--artifacts", type=Path, default=TRAINING / "artifacts")
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--controls", action="store_true", help="Run the v0.1 controls at the primary workload.")
     args = parser.parse_args()
-    run(args.artifacts, args.output)
+    run(args.artifacts, args.output, controls=args.controls)

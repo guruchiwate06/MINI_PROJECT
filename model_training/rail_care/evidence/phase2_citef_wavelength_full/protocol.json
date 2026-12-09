@@ -1,0 +1,74 @@
+{
+  "record": "https://zenodo.org/records/16569018",
+  "reference": "https://www.mdpi.com/2227-7390/13/17/2815#sec2dot2",
+  "input_qc": {
+    "Run_40kmh_E2toE1.mat": {
+      "bytes": 192214254,
+      "publisher_md5": "27c5cd89475dd9d6ff66a628a417439b",
+      "samples_per_channel": 972340,
+      "median_sample_rate_hz": 4000.0,
+      "first_chainage_m": 3798.0,
+      "last_chainage_m": 6301.48,
+      "eligible_metres": 2503,
+      "speed_samples": 972340
+    },
+    "Run_50kmh_E1toE2.mat": {
+      "bytes": 156289955,
+      "publisher_md5": "86cdd904803e4f75edbf34b2f5bd4d04",
+      "samples_per_channel": 781880,
+      "median_sample_rate_hz": 4000.0,
+      "first_chainage_m": 3798.0,
+      "last_chainage_m": 6297.259,
+      "eligible_metres": 2499,
+      "speed_samples": 781880
+    },
+    "Run_60kmh_E2toE1.mat": {
+      "bytes": 140679993,
+      "publisher_md5": "7c4c5333e19431e7f04faa5989994f7d",
+      "samples_per_channel": 700400,
+      "median_sample_rate_hz": 4000.0,
+      "first_chainage_m": 3798.0,
+      "last_chainage_m": 6297.977,
+      "eligible_metres": 2500,
+      "speed_samples": 700400
+    },
+    "Run_75kmh_E1toE2.mat": {
+      "bytes": 117871208,
+      "publisher_md5": "44fec52ba397cc5197a31ab22d48c481",
+      "samples_per_channel": 579740,
+      "median_sample_rate_hz": 4000.0,
+      "first_chainage_m": 3798.0,
+      "last_chainage_m": 6303.421,
+      "eligible_metres": 2505,
+      "speed_samples": 579740
+    }
+  },
+  "grid_m": 0.004,
+  "source_gap_limit_m": 0.01,
+  "bands_mm": {
+    "corrugation_24_34_mm": [
+      24,
+      34
+    ],
+    "comparison_40_60_mm": [
+      40,
+      60
+    ]
+  },
+  "reference_m": {
+    "A": [
+      4855,
+      4914
+    ],
+    "B": [
+      5239,
+      5326
+    ]
+  },
+  "guard_m": 10,
+  "runner_sha256": "03ce4d67f85d0603ac7b44b3fa1b2ac500025271a9136aa5c230fe251651eb88",
+  "statistic": "Mean across channels of sqrt(Hann-tapered band bin power sum); arbitrary amplitude units.",
+  "outputs": {
+    "spatial_contrasts.csv": "c2e5e291d12f4b2bc45d26e9e3b231eb1903e704107ffd689c95ca4641741449"
+  }
+}

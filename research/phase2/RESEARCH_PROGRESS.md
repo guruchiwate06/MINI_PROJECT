@@ -9,3 +9,5 @@
 [Git evidence and code](https://github.com/guruchiwate06/MINI_PROJECT/tree/research/rail-bench-phase2) · [Verified external result](EXTERNAL_VALIDATION_RESULTS.md)
 
 - **About 19:00 IST.** All four CITEF MAT records verified and both laptop continuations published. The broadband run produced eight validated cells and the measured-chainage run produced 16. The earlier cells replay exactly. Phase II confirms a scoped independent physical contrast, with DR-Train transfer and verified maintenance labels still outstanding.
+
+- **21:39–21:41 IST.** The DR-Train transfer completed and the RTX 5070 confirmed exact size and zero active writers. Whole-archive checksum and canonical cohort audit remain in progress. [Canonical verification](DR_TRAIN_CANONICAL_VERIFICATION.md)

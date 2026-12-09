@@ -1,0 +1,76 @@
+{
+  "derived_from": "model_training/rail_care/evidence/referral_optimization/per_list.csv (kept local)",
+  "source_per_list_sha256": "315ddf9b80d54a9388290dcf609e2e45e588b44ed946d036167a27f6d786aeae",
+  "source_total_rows": 26649,
+  "matched_paired_rows": 8883,
+  "pairing_keys": [
+    "fold",
+    "segment_m",
+    "origin_m",
+    "separation_m",
+    "seed",
+    "model",
+    "passes",
+    "pass_subset",
+    "budget",
+    "tolerance_m"
+  ],
+  "underfilled_definition": "referrals < budget",
+  "underfilled_by_policy": {
+    "coverage_greedy": {
+      "underfilled_rows": 0,
+      "total_rows": 8883,
+      "exact_fill_rows": 8883
+    },
+    "exact_additive": {
+      "underfilled_rows": 0,
+      "total_rows": 8883,
+      "exact_fill_rows": 8883
+    },
+    "greedy": {
+      "underfilled_rows": 0,
+      "total_rows": 8883,
+      "exact_fill_rows": 8883
+    }
+  },
+  "pairwise_hit_comparison_all_rows": {
+    "exact_additive_vs_greedy": {
+      "paired_rows": 8883,
+      "wins": 382,
+      "ties": 8283,
+      "losses": 218,
+      "total_hit_delta": 166,
+      "alt_total_hits": 13107,
+      "greedy_total_hits": 12941
+    },
+    "coverage_greedy_vs_greedy": {
+      "paired_rows": 8883,
+      "wins": 1116,
+      "ties": 4802,
+      "losses": 2965,
+      "total_hit_delta": -2274,
+      "alt_total_hits": 10667,
+      "greedy_total_hits": 12941
+    }
+  },
+  "pairwise_hit_comparison_primary_5m_orig0_sep20_1pass_K3_5m": {
+    "exact_additive_vs_greedy": {
+      "paired_rows": 189,
+      "wins": 7,
+      "ties": 182,
+      "losses": 0,
+      "total_hit_delta": 7,
+      "alt_total_hits": 215,
+      "greedy_total_hits": 208
+    },
+    "coverage_greedy_vs_greedy": {
+      "paired_rows": 189,
+      "wins": 18,
+      "ties": 81,
+      "losses": 90,
+      "total_hit_delta": -87,
+      "alt_total_hits": 121,
+      "greedy_total_hits": 208
+    }
+  }
+}

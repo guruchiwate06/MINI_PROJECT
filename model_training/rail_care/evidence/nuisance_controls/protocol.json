@@ -1,0 +1,187 @@
+{
+  "role": "Retrospective train-only nuisance controls on the guarded Rail-VIVID cohorts",
+  "fold_inputs": {
+    "1": {
+      "pin": {
+        "path": "experiments/fold1_rf_s42",
+        "fold": 1,
+        "model": "rf",
+        "seed": 42,
+        "split_fingerprint": "c66b7fbb67e3fe83bdcfb4dd670dc161ef6ce3e222f15db24e29317953aebc56",
+        "cohort_fingerprint": "abbec2fb73608f2443351acd90c9f8b880875d627072755325186cc80166817a",
+        "manifest_sha256": "5122dae9f74cf08e5f560cece6e50dca33afc1e42c21e39e52db9978b9a1a598",
+        "validation_sha256": "210c6162dc47b9a4530a3e341981fa649d5f121991b57e4ac09513825af78809",
+        "test_published_sha256": "c6efa7d88894aea46f2310c2a19a49fef2a35385ba90373ead4b89cacaae8519",
+        "metrics_published_sha256": "e542f4054dd60c951b5e00a906f128096354cd8f0726f80af81e33c062bdc362"
+      },
+      "eligible_binary_train_windows": 6972
+    },
+    "2": {
+      "pin": {
+        "path": "experiments/fold2_rf_s42",
+        "fold": 2,
+        "model": "rf",
+        "seed": 42,
+        "split_fingerprint": "e65a6d0218225393649ec4e4e6df30dcb9b04204483f9e5e3b6c4d5c4c949d7c",
+        "cohort_fingerprint": "fea3ef9b846885f60459c385cd4596781f83c875d3bd28edb00a553fda74b44a",
+        "manifest_sha256": "d8953aaf1396995efeab4a3f79bdf314a681145c8db23883ceef0c8c7ff859e7",
+        "validation_sha256": "2c163876eabb5313caa54407a6aee79d8bc4ad4218901c8c63854f01d1ba5fba",
+        "test_published_sha256": "909c6dc7ba083aaeb9b59214a0d571a26e497645e4c8e14d8e55179a2d261ba4",
+        "metrics_published_sha256": "f008ee1a4a9af58d81398853ef9c2fac6a238c441a992b8164f89e2c40d3d513"
+      },
+      "eligible_binary_train_windows": 4486
+    },
+    "3": {
+      "pin": {
+        "path": "experiments/fold3_rf_s42",
+        "fold": 3,
+        "model": "rf",
+        "seed": 42,
+        "split_fingerprint": "0753246cb9b162e1b58e83ea510a2042289bec5dacfebd01690761d7e191d4ec",
+        "cohort_fingerprint": "2707228ca4c4f1fab714f65ad7ce3e8f607abfdd932cece985035241836ded52",
+        "manifest_sha256": "8f88ca0f4c1446a277210e36546b735efd3d9328bd4f955a573c693bd85b6692",
+        "validation_sha256": "e61aa10f7e6649d72e83aa38e9de56eb23a307d7b788a64fca36b4cf2adc8570",
+        "test_published_sha256": "0ed078c66e7181f70be158732f3cc5d1ea2d915cbbbd3f6ed629c39b6e3fb4fe",
+        "metrics_published_sha256": "1c3b94db2af1e5716258de3464383357a7010aa43d169ea09210fa47b392b982"
+      },
+      "eligible_binary_train_windows": 3993
+    }
+  },
+  "archive_protocol_sha256": "ed55d1bfe743640892f99bc11ff507a151656a79432f1c1ae2e5cdba5a34be1e",
+  "sites_sha256": "c7e079898333d7952a9eddfa9133081031da691dd20cd7ccd578f4b0f1ef7242",
+  "feature_ready_sha256": "87ae6ba6471b5811739d87382d12f2e24b1394065aaad5303cd4f22806191598",
+  "features_sha256": "a0e85f789c94f3f81bba6c74b4bfc0475d1b15dc7b521594a92647127824eb18",
+  "runner_sha256": "9a5682f35ea1e1b440468f79ee83f438d9e274a2b2e3a33a99b9d827d4e2a0d3",
+  "rf_reference_output_hashes": {
+    "by_site.csv": "1d2a9c476719d60ea200abe6735d7972af38e7c940a98676e74ca4a5fefe521d",
+    "summary.csv": "9a8c5c33d42a29db75fafd52104743ef60f58b4e67a0bce96c68a7fca80111cd",
+    "window_ap.csv": "7dbacc6e37452ada8e449d45a2f98bc0fc04d3f4e5a65647feec60c654196bce"
+  },
+  "features_by_arm": {
+    "logit_geometry": [
+      "chainage_m",
+      "latitude",
+      "longitude"
+    ],
+    "logit_condition": [
+      "target_speed_kmh",
+      "direction_binary"
+    ],
+    "logit_geometry_condition": [
+      "chainage_m",
+      "latitude",
+      "longitude",
+      "target_speed_kmh",
+      "direction_binary"
+    ],
+    "logit_axle_22_features": [
+      "Channel2_mean",
+      "Channel2_std",
+      "Channel2_rms",
+      "Channel2_peak_to_peak",
+      "Channel2_skewness",
+      "Channel2_kurtosis",
+      "Channel2_crest_factor",
+      "Channel2_band_energy_low",
+      "Channel2_band_energy_mid",
+      "Channel2_band_energy_high",
+      "Channel2_spectral_centroid",
+      "Channel4_mean",
+      "Channel4_std",
+      "Channel4_rms",
+      "Channel4_peak_to_peak",
+      "Channel4_skewness",
+      "Channel4_kurtosis",
+      "Channel4_crest_factor",
+      "Channel4_band_energy_low",
+      "Channel4_band_energy_mid",
+      "Channel4_band_energy_high",
+      "Channel4_spectral_centroid"
+    ],
+    "logit_bogie_22_features": [
+      "Channel1_mean",
+      "Channel1_std",
+      "Channel1_rms",
+      "Channel1_peak_to_peak",
+      "Channel1_skewness",
+      "Channel1_kurtosis",
+      "Channel1_crest_factor",
+      "Channel1_band_energy_low",
+      "Channel1_band_energy_mid",
+      "Channel1_band_energy_high",
+      "Channel1_spectral_centroid",
+      "Channel3_mean",
+      "Channel3_std",
+      "Channel3_rms",
+      "Channel3_peak_to_peak",
+      "Channel3_skewness",
+      "Channel3_kurtosis",
+      "Channel3_crest_factor",
+      "Channel3_band_energy_low",
+      "Channel3_band_energy_mid",
+      "Channel3_band_energy_high",
+      "Channel3_spectral_centroid"
+    ],
+    "logit_body_22_features": [
+      "Channel5_mean",
+      "Channel5_std",
+      "Channel5_rms",
+      "Channel5_peak_to_peak",
+      "Channel5_skewness",
+      "Channel5_kurtosis",
+      "Channel5_crest_factor",
+      "Channel5_band_energy_low",
+      "Channel5_band_energy_mid",
+      "Channel5_band_energy_high",
+      "Channel5_spectral_centroid",
+      "Channel6_mean",
+      "Channel6_std",
+      "Channel6_rms",
+      "Channel6_peak_to_peak",
+      "Channel6_skewness",
+      "Channel6_kurtosis",
+      "Channel6_crest_factor",
+      "Channel6_band_energy_low",
+      "Channel6_band_energy_mid",
+      "Channel6_band_energy_high",
+      "Channel6_spectral_centroid"
+    ]
+  },
+  "mount_channels": {
+    "axle": [
+      2,
+      4
+    ],
+    "bogie": [
+      1,
+      3
+    ],
+    "body": [
+      5,
+      6
+    ]
+  },
+  "direction_encoding": {
+    "AtoB": 0,
+    "BtoA": 1
+  },
+  "fit": "Eligible binary train windows, train-only standardization, balanced logistic C=1, one fit per fold",
+  "ap": "Binary held-out window AP. Aggregate is an equal-weight mean of three fold AP values.",
+  "score_inputs": "No site coordinates, IDs, timestamps or run IDs are input features. Target coordinates enter the evaluator.",
+  "selection": "Greedy, score ties favor lower chainage. Common support from all three held-out passes as in archived evaluation.",
+  "passes": 1,
+  "segment_m": 5.0,
+  "origin_m": 0.0,
+  "separation_m": 20.0,
+  "budget": 3,
+  "tolerances_m": [
+    5.0,
+    10.0,
+    15.0
+  ],
+  "rf_seed": 42,
+  "outputs": {
+    "by_fold.csv": "3f4fa64f18f415b48e07a50c5b2bbc805fdcddddcb9ab1018bbc6e547a063a92",
+    "summary.csv": "d579d82befc69486611ad24b7de52397a043c031ebf432d64e79d7469cdd4f6a"
+  }
+}

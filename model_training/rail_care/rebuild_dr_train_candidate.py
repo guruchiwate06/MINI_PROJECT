@@ -18,6 +18,8 @@ def sha256(payload):
 
 
 def replacement(local, publisher, window_start, expected_start, expected_end):
+    if len(local) != len(publisher):
+        raise ValueError("The two windows have different lengths")
     differences = (i for i, pair in enumerate(zip(local, publisher, strict=True)) if pair[0] != pair[1])
     first = next(differences, None)
     if first is None:
@@ -43,7 +45,8 @@ def copy_through(source, target, to_offset, input_md5, output_md5):
 
 
 def rebuild(source, target, report, window_start, window_size, local_sha256, publisher_sha256, start, end):
-    if target.exists() or report.exists() or source.resolve() == target.resolve():
+    destinations = {path.resolve() for path in (source, target, report)}
+    if target.exists() or report.exists() or len(destinations) != 3:
         raise FileExistsError("Source, candidate and report require separate paths. Candidate and report must be new.")
     before = source.stat()
     if (before.st_size != ARCHIVE_BYTES or not 0 < window_size <= MAX_RANGE

@@ -19,3 +19,16 @@ The existing numeric QC records trace 46 previous decode or integrity flags to c
 Maintenance prioritization requires historically verified work-to-track linkage and eligible negative follow-up independently of the archive digest.
 
 [Publisher release and checksum](https://zenodo.org/records/5816232) · [Canonical cohort audit](../../model_training/rail_care/audit_dr_train_publisher_cohort.py) · [Targeted waveform recheck](../../model_training/rail_care/recheck_dr_train_channel_eight.py) · [Maintenance gate](DR_TRAIN_FINAL_BENCHMARK.md)
+
+### Targeted comparisons on the RTX 5070
+
+Twelve of thirteen windows matched the publisher bytes. The mismatched 8 MiB window crosses resume byte 89,447,334,404. Differences lie in the half-open span [89,445,466,628, 89,447,334,404), covering 1,867,776 bytes. All 1,862,401 differing local bytes were zero. The sampled window around the 103.8 GB drive incident and the ZIP64 tail both matched. These results identify an actual affected span and do not establish the state of unsampled ranges.
+
+| Compared 8 MiB window | SHA-256 |
+| --- | --- |
+| Local | `026b5b33a882d0f10ad7b23efdacd25ca09a7771d002bc601d61aca469584391` |
+| Publisher | `8cd928bd9b841af5c49c5adefa852ab023d51a11229afd766cb9c5d298a0dde8` |
+
+The laptop started a read-only whole-archive scan using the 49,242 entries in the local central directory. It records failed member regions and computes the original MD5 in the same pass. If it finds failures only within the diagnosed region, the staged repair copies the original into a separate file and substitutes the publisher's verified bytes at the affected span. The candidate must pass the publisher MD5 during assembly and again from the persisted file before any downstream work.
+
+[Staged copy reconstruction](../../model_training/rail_care/rebuild_dr_train_candidate.py)

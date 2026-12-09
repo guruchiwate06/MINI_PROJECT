@@ -45,7 +45,7 @@
 "D04","D","High","No leave-one-site-out influence analysis","VERIFIED_COMPLETE","Leave-one-site-out influence","STATISTICAL_ANALYSIS.md"
 "D05","D","High","No complete fold-level result table","VERIFIED_COMPLETE","Report all held-out site blocks","STATISTICAL_ANALYSIS.md"
 "D06","D","High","No rank stability analysis across workloads","VERIFIED_COMPLETE","Archive rank reversals and workload sensitivity","STATISTICAL_ANALYSIS.md"
-"D07","D","Medium","Twenty permutations provide limited resolution","IN_PROGRESS","20 historical weight permutations with MC precision; spatial sampling uses another null","STATISTICAL_ANALYSIS.md"
+"D07","D","Medium","Twenty permutations provide limited resolution","VERIFIED_COMPLETE","1000 clean shuffles reproduce the original 20 draws and refine Monte Carlo precision. Stress checks retain 20.","STATISTICAL_ANALYSIS.md"
 "D08","D","High","Multiple experimental settings create selection-bias risk","VERIFIED_COMPLETE","Retain historical endpoint and retrospective factor grid","STATISTICAL_ANALYSIS.md"
 "D09","D","High","No formal analysis of AP versus physical-site recovery","VERIFIED_COMPLETE","AP example and matched rankings","STATISTICAL_ANALYSIS.md"
 "D10","D","Medium","No prospective power or sample-size justification for future field validation","VERIFIED_COMPLETE","Illustrative planning calculations and a corridor-clustered design; actual field sizing depends on pilot","EXTERNAL_VALIDATION_REPORT.md"

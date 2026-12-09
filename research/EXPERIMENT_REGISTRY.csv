@@ -28,3 +28,7 @@ E26,Controlled guard and scorer verification,VERIFIED_COMPLETE,Synthetic oracle 
 E27,Prior contaminated DR-Train external result,FAILED_INTEGRITY_CHECK,Retired external-efficacy inference,DATASET_PROVENANCE_REPORT.md
 E28,Measured crew travel and practical operating costs,BLOCKED_DATA,Field dispatch effort and route lengths needed,WORKLOAD_RECOVERY_RESULTS.md
 E29,Nuisance and mounting groups control,VERIFIED_COMPLETE,Six guarded train-only metadata and sensor subset fits per fold,PHYSICS_AWARE_RESULTS.md
+E30,Clean reliability shuffle precision,VERIFIED_COMPLETE,Reproduced all 20 historical clean draws and extended to 1000,../model_training/rail_care/evidence/clean_block_permutations/protocol.json
+E31,CITEF independent vibration interval component,IN_PROGRESS,Four pinned MAT files acquiring on the RTX 5070,CITEF_INTERVAL_PROTOCOL.md
+E32,Prospective independent corridor protocol,VERIFIED_COMPLETE,Primary comparison and admission requirements prespecified,PROSPECTIVE_PROTOCOL.md
+E33,Dated DR-Train station anchor audit,VERIFIED_COMPLETE,Three checksum-pinned PRT feeds verified on the RTX 5070,DR_TRAIN_HISTORICAL_GTFS.md

@@ -93,7 +93,7 @@ The archival analysis swaps alignment reliability weights only among eligible eq
 | Shift −10 m | 25 | 25.65 | 23–28 | 1.23 | 0.27 | 3/6/11 |
 | Shift +10 m | 29 | 29.00 | 27–32 | 1.52 | 0.34 | 7/5/8 |
 
-Removing vision yields a degenerate control because no eligible weights remain. The clean gate is close to the shuffled average and below the frozen development mean-weight control (29). Extending this diagnostic to a prespecified 1,000 draws on the RTX 5070 would reduce Monte Carlo variability and leave the physical sample size unchanged. The current evidence supports a descriptive conclusion about the implemented gate and this archive. [Control results](RAIL_CARE_CONTROL_RESULTS.md)
+Removing vision yields a degenerate control because no eligible weights remain. The clean gate is close to the shuffled average and below the frozen development mean-weight control (29). The clean-condition 1,000-draw follow-up below reduces Monte Carlo variability using the same physical sites. The current evidence supports a descriptive conclusion about the implemented gate and this archive. [Control results](RAIL_CARE_CONTROL_RESULTS.md)
 
 ## Interpretation and independent validation
 
@@ -106,3 +106,7 @@ One planning illustration uses a two-sided 5% error rate, 80% power, a 10-point 
 ## Reproduce this audit
 
 Run `python model_training/rail_care/audit_published_evidence.py` with Python 3.10 or newer. It verifies published SHA-256 hashes and reconciles 1,728 per-site rows with 192 aggregate rows before reporting the derived statistics, including individual deletions. It uses committed aggregates and public split metadata. The verification ran without a training or inference job. [Audit code](../model_training/rail_care/audit_published_evidence.py)
+
+## Clean reliability sensitivity with 1,000 draws
+
+The RTX 5070 replay checked all 20 historical clean draws against their saved match counts and moved-window totals. With 1,000 deterministic within-traversal block shuffles, the clean gate recovered 28/81 and the shuffled mean was 28.229 (range 25–33, Monte Carlo SE 0.043). There were 303 outcomes below the gate, 307 ties and 390 above it. The mean uses the same nine physical sites and improves simulation precision for this diagnostic. It supplies no independent sample or p-value. The prior camera removal and signed-shift experiments retain 20 draws each. [Protocol and output checksum](../model_training/rail_care/evidence/clean_block_permutations/protocol.json) · [All clean draws](../model_training/rail_care/evidence/clean_block_permutations/clean_draws.csv)

@@ -9,3 +9,5 @@
 - **S7. Reproduction.** [Commands, environment and scope](REPRODUCIBILITY_REPORT.md) · [Historical experiments](HISTORICAL_EXPERIMENT_REGISTRY.csv)
 
 - **S8. Additional figures.** [Acquisition tradeoff](figures/acquisition_tradeoff.png) · [Window AP versus site recovery](figures/ap_vs_site_recovery.png) · [Figure generator](figures/build_figures.py)
+
+- **S9. Review follow-up.** [Current evidence and blockers](REVIEW_FOLLOWUP.md) · [Prospective protocol](PROSPECTIVE_PROTOCOL.md) · [CITEF interval pilot protocol](CITEF_INTERVAL_PROTOCOL.md) · [Historical station feeds](DR_TRAIN_HISTORICAL_GTFS.md)

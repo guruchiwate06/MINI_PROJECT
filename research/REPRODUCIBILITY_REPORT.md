@@ -26,3 +26,11 @@ Strict all-arm rerun requires locally recovering the missing ablation per-window
 The working manuscript and author metadata are supplied locally in Word and Markdown. The public evidence branch provides the report, figures, and the table-verifying builder. [Builder](manuscript/build_manuscript.py) requires python-docx and the retained author template `Rail_VIVID_IEEE_Followup.docx` with SHA-256 `c749c1dcae41d1d4da611ff5a48529b9c3b6c5553fbe95a5d7ef2746c146b4c7`. The manuscript and supplementary figures use the publicly tracked aggregate data and image generation script. The local Word file uses editable paragraphs, tables and OMML equations, with the prior author layout. The official-looking format implies no venue approval. The venue, page limit, blinded submission rules and disclosure requirements are decision dependencies.
 
 The [release smoke check](../model_training/rail_care/check_benchmark_release.py) verifies the published aggregate file digests, row counts and the paired selector report's trace hash. [GitHub Actions configuration](../.github/workflows/railvivid-replay-smoke.yml) runs the metadata audit and synthetic tests on the research branch without training. The nuisance replay runs with `python model_training/rail_care/run_nuisance_controls.py --output results_nuisance`. The 5070 laptop independently verified the nuisance score artifacts at `ca2bf678fb80e7ad829fafbbd38245440985c792` and the wider available panel at `a25481ab6631c95058b75742882fd4b784dec844`.
+
+The review follow-up adds the clean 1,000-draw RAIL-CARE replay and the prospective validation protocol. The replay checks the first 20 historical draws before extending them. The historical station-anchor and external-vibration runners require separately checksum-verified publisher files. [Review response](REVIEW_FOLLOWUP.md) · [Prospective validation](PROSPECTIVE_PROTOCOL.md)
+
+```powershell
+python model_training/rail_care/run_clean_block_permutations.py --output results_clean_shuffles
+python model_training/rail_care/run_dr_train_station_anchor_audit.py --data <pinned-gtfs-zips> --output results_historical_anchors
+python model_training/rail_care/run_citef_interval_pilot.py --data <pinned-mat-files> --output results_citef
+```

@@ -1,6 +1,6 @@
 # Hostile peer review
 
-**Does the paper show detection of physical defects?** Rail-VIVID's principal targets are documented joints and turnouts. The principal benchmark shows recovery of those known track features. CITEF adds a corrugation response observation with selected positive intervals, no exhaustive survey and two checked traversals of the same line. External detector sensitivity remains open.
+**Does the paper show detection of physical defects?** Rail-VIVID's principal targets are documented joints and turnouts. The principal benchmark shows recovery of those known track features. CITEF adds a corrugation response observation with selected positive intervals, no exhaustive survey and four checked traversals of the same line. External detector sensitivity remains open.
 
 **Is the experimental sample size inflated?** The original 81 outcomes and the Phase II 27 outcomes reuse nine locations on one corridor. Correlation among passes, seeds and lists rules out treating those counts as sample sizes for generalization. The evidence uses site-level comparisons and documents fold, operating-point and origin dependence.
 

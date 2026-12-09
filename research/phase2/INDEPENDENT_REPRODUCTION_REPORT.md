@@ -5,7 +5,7 @@ At the preserved parent, the published-evidence audit passes and regenerates cor
 - Parent evidence freeze: `6aa0317999dbce3411c469cca811c91c83d2ef7f`.
 - Development-run freeze: `092b0c8f893dac88a431874915cb4dcae957a402`.
 - Bounded RTX execution evidence: `9d38e15bebba51fce659c85ed3a6ce694f5fa0ba`.
-- The exact CITEF first-two-file component output was published at c6a2a1e827b68d814fbe947c51788f9a81b6443c and repeats the first-file checkpoint (19b9f85b40e18c70aec11507767948cae69e2777) exactly. The camera packet staging audit was published at 34d4d5a. Frozen files link to their exact publisher bytes.
+- The exact CITEF first-two-file component output was published at c6a2a1e827b68d814fbe947c51788f9a81b6443c and repeats the first-file checkpoint (19b9f85b40e18c70aec11507767948cae69e2777) exactly. The complete broadband and wavelength runs were published at 343747dcea4457fae3abeda071cf66ce1447ff3b and 01033fcd52d114767b724f2c4c4d0a581f60eb5c. The verifier confirms exact prefix equality and recomputes all 24 CITEF ratios. The camera packet staging audit was published at 34d4d5a. Frozen files link to their exact publisher bytes.
 
 Canonical runtime was Windows Python 3.11.17, NumPy 2.4.6, SciPy 1.17.1, pandas 3.1.1 and scikit-learn 1.9.1, with h5py 3.14.0 for CITEF. The release's CI smoke dependencies are pinned separately in YAML. The H01 runner verifies test AP for the two historical reference arms at absolute tolerance 1e−12 and verifies all 15 discrete referral summaries per reference arm exactly. Synthetic matching fixtures independently check cardinality against the archived dynamic program. The resulting artifacts do not prove deep-model reproduction.
 

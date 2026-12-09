@@ -7,3 +7,5 @@
 - **Later check.** The two-file CITEF checkpoint published four complete-support cells. Its first two cells equal the previously released result row for row. The stage-gates and papers retain the same limits. At 18:50 IST the 60 km/h CITEF file held 48,737,348 / 140,679,993 bytes, the 75 km/h file was queued, and DR-Train held 103,842,246,044 / 138,788,359,897 bytes. The 5070 staged 26 blinded images for the camera pilot and published only the aggregate source audit.
 
 [Git evidence and code](https://github.com/guruchiwate06/MINI_PROJECT/tree/research/rail-bench-phase2) · [Verified external result](EXTERNAL_VALIDATION_RESULTS.md)
+
+- **About 19:00 IST.** All four CITEF MAT records verified and both laptop continuations published. The broadband run produced eight validated cells and the measured-chainage run produced 16. The earlier cells replay exactly. Phase II confirms a scoped independent physical contrast, with DR-Train transfer and verified maintenance labels still outstanding.

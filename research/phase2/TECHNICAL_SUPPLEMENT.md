@@ -7,7 +7,7 @@ rajguru.chiwate@universalai.in, sanket.deka@universalai.in, shaunak.rane@univers
 
 ### Abstract
 
-A limited inspection list measures a different outcome from ranking overlapping vibration windows. This supplement extends the Rail-VIVID retrospective benchmark with a matched training-objective comparison, a synthetic location-error analysis, an acquisition and visit sensitivity table, and an independent vibration measurements at two CITEF corrugation intervals. The primary training-objective comparison yielded identical site recovery at three referrals and 5 m even though average precision varied. Synthetic coverage had configuration-dependent effects. The external measurements concern two preselected corrugation intervals. The measured 24–34 mm band gave larger interval-to-flank contrast than broadband RMS in all four checked cells. A full survey is needed to estimate field accuracy.
+A limited inspection list measures a different outcome from ranking overlapping vibration windows. This supplement extends the Rail-VIVID retrospective benchmark with a matched training-objective comparison, a synthetic location-error analysis, an acquisition and visit sensitivity table, and an independent vibration measurements at two CITEF corrugation intervals. The primary training-objective comparison yielded identical site recovery at three referrals and 5 m even though average precision varied. Synthetic coverage had configuration-dependent effects. The external measurements concern two preselected corrugation intervals. The measured 24–34 mm band gave larger interval-to-flank contrast than broadband RMS in all eight checked cells. A full survey is needed to estimate field accuracy.
 
 ### 1. Benchmark definition and prior results
 
@@ -33,11 +33,11 @@ Exhaustive enumeration supplies exact solutions for its finite candidate sets. A
 
 ### 4. Independent CITEF corrugation response
 
-The CITEF dataset records onboard axle-box acceleration and Doppler positioning on a different field corridor. The frozen component analysis averages the two vertical channels' within-metre dynamic RMS and takes the median across the target interval or its flanks. It compares each target median to the geometric mean of nearby equal-length flank medians, separated by a 10 m buffer. The two severe intervals were selected after conspicuous noise and then physically inspected. The two checked acquisitions vary both travel direction and speed. Their comparison flanks are unlabeled.
+The CITEF dataset records onboard axle-box acceleration and Doppler positioning on a different field corridor. The frozen component analysis averages the two vertical channels' within-metre dynamic RMS and takes the median across the target interval or its flanks. It compares each target median to the geometric mean of nearby equal-length flank medians, separated by a 10 m buffer. The two severe intervals were selected after conspicuous noise and then physically inspected. The four completed traversals use two directions and four nominal speeds. Their comparison flanks are unlabeled.
 
 <!-- generated: CITEF table -->
 
-The spectral check resamples measured distance onto a 4 mm grid, applies a Hann taper within each metre and sums Fourier band power. The 24–34 mm band brackets the published photo-based estimate near 28.5 mm. It gave stronger contrast than broadband RMS in each checked cell. The 40–60 mm comparator had smaller contrasts. File checks and coverage apply to each result. The component test measures a physical response at selected intervals. It supports neither route-wide accuracy nor an external comparison of the Rail-VIVID referral policies. The two unique intervals belong to one external line. DR-Train, with a maintenance work-order endpoint, is reported separately and remains blocked on canonical integrity and a historically verified location/episode linkage.
+The spectral check resamples measured distance onto a 4 mm grid, applies a Hann taper within each metre and sums Fourier band power. The 24–34 mm band brackets the published photo-based estimate near 28.5 mm. It gave stronger contrast than broadband RMS in all eight pass–interval cells. The narrow-band ratio exceeded one in eight cells, broadband in six and the comparison band in one. All source checks and coverage criteria passed. The component test measures a physical response at selected intervals. It supports neither route-wide accuracy nor an external comparison of the Rail-VIVID referral policies. The two unique intervals belong to one external line. DR-Train, with a maintenance work-order endpoint, is reported separately and remains blocked on canonical integrity and a historically verified location/episode linkage.
 
 ### 5. Reproduction, limitations and publication scope
 
@@ -53,8 +53,8 @@ A focused benchmark and retrospective case study can be submitted on its observe
 4. Krause et al. Robust Submodular Observation Selection. https://www.jmlr.org/papers/v9/krause08b.html
 5. Elmachtoub and Grigas. Smart “Predict, then Optimize”. https://doi.org/10.1287/mnsc.2020.3922
 6. Development experiments, source and published evidence. https://github.com/guruchiwate06/MINI_PROJECT/commit/9d38e15bebba51fce659c85ed3a6ce694f5fa0ba
-7. Independent two-file component checkpoint. https://github.com/guruchiwate06/MINI_PROJECT/tree/c6a2a1e827b68d814fbe947c51788f9a81b6443c/model_training/rail_care/evidence/phase2_citef_prefix
+7. Complete CITEF broadband evidence. https://github.com/guruchiwate06/MINI_PROJECT/commit/343747dcea4457fae3abeda071cf66ce1447ff3b
 
-8. Spatial-wavelength component evidence. https://github.com/guruchiwate06/MINI_PROJECT/commit/e863c4b3186ede53057a7b5a12dafb678594ac4e
+8. Complete spatial-wavelength evidence. https://github.com/guruchiwate06/MINI_PROJECT/commit/01033fcd52d114767b724f2c4c4d0a581f60eb5c
 
 AI assistance supported code authoring, evidence organization and drafting. The research authors should verify the results, disclosure, interpretation and contribution statements before submission.

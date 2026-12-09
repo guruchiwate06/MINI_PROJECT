@@ -1,16 +1,14 @@
-# Independent CITEF component result
+# Independent four-traversal CITEF component result
 
-**COMPLETE_POSITIVE_RESULT** for the two completed traversals. The first two publisher-ordered files passed their published byte counts and MD5s. The four observed interval-to-flank contrasts passed the complete-support requirement. The 40 km/h results reproduced the first-file checkpoint exactly.
+**VERIFIED_COMPLETE** for the frozen broadband pilot and **COMPLETE_POSITIVE_RESULT** for the scoped wavelength contrast. All four publisher files matched their expected sizes and MD5s. The eight broadband and 16 spectral cells passed complete-support checks. Full outputs reproduce the first-file and two-file checkpoints on their common rows.
 
-| Traversal | A, [4855, 4914) m, 59 m | B, [5239, 5326) m, 87 m |
+| Nominal speed and direction | Interval A | Interval B |
 | --- | ---: | ---: |
-| 40 km/h, E2-to-E1 | 1.8923 | 3.7286 |
-| 50 km/h, E1-to-E2 | 1.1654 | 1.0664 |
+| 40 km/h E2-to-E1 | 1.8923 | 3.7286 |
+| 50 km/h E1-to-E2 | 1.1654 | 1.0664 |
+| 60 km/h E2-to-E1 | 0.8992 | 1.1423 |
+| 75 km/h E1-to-E2 | 0.8588 | 1.2483 |
 
-These are ratios of target median dynamic RMS to the geometric mean of two equal-length flank medians. Both registered corrugation intervals showed higher responses on both completed traversals. The contrasts were much smaller on the second traversal. The two passes change direction and speed together, so this comparison cannot isolate a speed effect. The release describes symptom-selected intervals that were subsequently inspected, and the flank labels are unknown. These results support independent sensor response at two physical intervals. They cannot estimate route-wide recall, specificity or deployment performance.
+Broadband target median dynamic RMS exceeded the geometric mean of matched flank medians in six of eight cases. Interval A was below one on the 60 and 75 km/h passes. The measured-chainage 24–34 mm band exceeded both flank reference and broadband contrast in all eight cases. Both outcomes use the same two selected physical intervals and unknown-label flanks. Speeds and directions reflect the acquisition design. These are descriptive sensor responses that do not measure specificity, route-wide sensitivity, or Rail-VIVID policy transfer.
 
-The 60 and 75 km/h files are still subject to the publisher integrity gate. The unchanged all-file runner is scheduled on the RTX 5070, and its eight cells supersede the four-cell checkpoint after verification.
-
-[Four verified cells](../../model_training/rail_care/evidence/phase2_citef_prefix/contrasts.csv) · [Source hashes and QC](../../model_training/rail_care/evidence/phase2_citef_prefix/protocol.json) · [Publisher study](https://www.mdpi.com/2227-7390/13/17/2815#sec2dot2)
-
-The measured-chainage wavelength analysis returned stronger 24–34 mm contrasts in all four cells. [Spatial wavelength comparison](CITEF_WAVELENGTH_RESULTS.md)
+[Complete eight-cell broadband output](../../model_training/rail_care/evidence/citef_interval_pilot/contrasts.csv) · [Publisher verification and measured support](../../model_training/rail_care/evidence/citef_interval_pilot/protocol.json) · [Full wavelength comparison](CITEF_WAVELENGTH_RESULTS.md)

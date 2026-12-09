@@ -6,4 +6,4 @@ CITEF tests a fixed local axle response statistic at two selected corrugation in
 
 [Rail-VIVID physical controls](../PHYSICS_AWARE_RESULTS.md) · [External pilot results](EXTERNAL_VALIDATION_RESULTS.md) · [Speed-aware vehicle–track transfer and sensing](https://doi.org/10.17863/CAM.112699)
 
-The fixed 24–34 mm spatial response was stronger relative to the flanks than broadband RMS in all four observed pass–interval cells. This is a component comparison within one independent line. [Wavelength evidence](CITEF_WAVELENGTH_RESULTS.md)
+The fixed 24–34 mm spatial response was stronger relative to the flanks than broadband RMS in all eight observed pass–interval cells. This is a component comparison within one independent line. [Wavelength evidence](CITEF_WAVELENGTH_RESULTS.md)

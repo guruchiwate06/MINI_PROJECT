@@ -192,7 +192,7 @@ def render(output, figures):
             story.append(KeepTogether([caption, table(["Training objective", "Matches / opportunities", "Window AP"],
                                                      site_rows(), [172, 142, 84]), Spacer(1, 7)]))
         elif block == "<!-- generated: CITEF table -->":
-            caption = Paragraph("Table 2. CITEF target-to-flank amplitude ratios. Dashes indicate an unavailable result.",
+            caption = Paragraph("Table 2. CITEF target-to-flank amplitude ratios at both documented intervals.",
                                 styles["SmallWork"])
             story.append(KeepTogether([caption, table(["Speed", "Interval", "Broadband RMS", "24-34 mm", "40-60 mm"],
                                                      field_rows(), [71, 62, 95, 87, 87]), Spacer(1, 7)]))
@@ -217,7 +217,10 @@ def render(output, figures):
                     style = "BodyWork"
                 line = line.replace("−", "-").replace("–", "-").replace("“", '"').replace("”", '"')
                 line = escape(line).replace("\n", "<br/>")
-                line = re.sub(r'(https?://[^\s<>]+)', r'<link href="\1" color="#285f7b">\1</link>', line)
+                line = re.sub(r'(https://github\.com/[^\s<>]+/commit/([a-f0-9]{7})[a-f0-9]*)',
+                              r'<link href="\1" color="#285f7b">GitHub commit \2</link>', line)
+                line = re.sub(r'(?<!href=")(https?://[^\s<>]+)',
+                              r'<link href="\1" color="#285f7b">\1</link>', line)
                 story.append(Paragraph(line, styles[style]))
 
     def footer(canvas, _):

@@ -80,7 +80,7 @@ def run(artifacts, output):
         manifest_path = prepared / "splits" / pin["split_fingerprint"][:20] / "manifest.csv"
         replay.verify_text_artifact(manifest_path, pin["manifest_sha256"])
         manifest = pd.read_csv(manifest_path, float_precision="round_trip")
-        prediction_path = artifacts / pin["path"] / "test_predictions.csv"
+        prediction_path = artifacts / pin["path"] / "evaluations" / "test_clean" / "predictions.csv"
         replay.verify_text_artifact(prediction_path, pin["test_published_sha256"])
         archive = replay.read_predictions(prediction_path, "test")
         joined = manifest.merge(features, on="window_id", how="left", validate="one_to_one")

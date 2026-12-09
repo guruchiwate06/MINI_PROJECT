@@ -32,3 +32,11 @@ Twelve of thirteen windows matched the publisher bytes. The mismatched 8 MiB win
 The laptop started a read-only whole-archive scan using the 49,242 entries in the local central directory. It records failed member regions and computes the original MD5 in the same pass. If it finds failures only within the diagnosed region, the staged repair copies the original into a separate file and substitutes the publisher's verified bytes at the affected span. The candidate must pass the publisher MD5 during assembly and again from the persisted file before any downstream work.
 
 [Staged copy reconstruction](../../model_training/rail_care/rebuild_dr_train_candidate.py)
+
+### Recovery outcome on 10 December 2026
+
+The archive scan checked 49,242 ZIP entries. One member failed CRC-32 and its byte range contained the previously diagnosed zero-filled span. The laptop rebuilt a separate archive, then independently verified its full on-disk size and publisher MD5. The original remains available as diagnosed evidence. The canonical inventory found 6,318 eligible entries grouped as distinct candidate traversals out of 6,873. Membership eligibility does not imply waveform quality.
+
+All 46 previously flagged LRV4313 channel-8 waveforms were present but had fewer than 256 samples in the checksum-verified publisher archive. The narrow failure is present in the release bytes, independently of the original local corruption. The original numeric subset of 1,334 remains documented.
+
+[Published recovery and canonical evidence](../../model_training/rail_care/evidence/dr_train_phase2_archive/) · [Full-cohort numeric protocol](DR_TRAIN_CANONICAL_NUMERIC_QC.md)

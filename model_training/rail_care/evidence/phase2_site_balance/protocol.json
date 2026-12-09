@@ -1,0 +1,81 @@
+{
+  "purpose": "Retrospective site-balanced loss proxy. No tuning and no external confirmation.",
+  "primary": {
+    "passes": 1,
+    "budget": 3,
+    "tolerance_m": 5,
+    "eligible_sites": 9,
+    "site_pass_opportunities": 27
+  },
+  "controls": {
+    "budgets": [
+      1,
+      2,
+      3,
+      5,
+      10
+    ],
+    "tolerances_m": [
+      5.0,
+      10.0,
+      15.0
+    ],
+    "segment_m": 5.0,
+    "exclusion_m": 20
+  },
+  "objective": {
+    "unweighted": "equal windows",
+    "class_balanced": "equal total mass per class",
+    "site_balanced": "equal class mass and equal positive site mass",
+    "model": "standardized 66 features, logistic C=1, lbfgs, max_iter=2000"
+  },
+  "inputs": {
+    "1": {
+      "manifest_sha256": "5122dae9f74cf08e5f560cece6e50dca33afc1e42c21e39e52db9978b9a1a598",
+      "rf_test_sha256": "c6efa7d88894aea46f2310c2a19a49fef2a35385ba90373ead4b89cacaae8519",
+      "eligible_train_windows": 6972,
+      "positive_train_sites": {
+        "9": 99,
+        "5": 90,
+        "6": 90,
+        "7": 88,
+        "8": 87
+      }
+    },
+    "2": {
+      "manifest_sha256": "d8953aaf1396995efeab4a3f79bdf314a681145c8db23883ceef0c8c7ff859e7",
+      "rf_test_sha256": "909c6dc7ba083aaeb9b59214a0d571a26e497645e4c8e14d8e55179a2d261ba4",
+      "eligible_train_windows": 4486,
+      "positive_train_sites": {
+        "9": 99,
+        "2": 90,
+        "1": 89,
+        "3": 89,
+        "8": 87
+      }
+    },
+    "3": {
+      "manifest_sha256": "8f88ca0f4c1446a277210e36546b735efd3d9328bd4f955a573c693bd85b6692",
+      "rf_test_sha256": "0ed078c66e7181f70be158732f3cc5d1ea2d915cbbbd3f6ed629c39b6e3fb4fe",
+      "eligible_train_windows": 3993,
+      "positive_train_sites": {
+        "4": 91,
+        "2": 90,
+        "5": 90,
+        "1": 89,
+        "3": 89
+      }
+    }
+  },
+  "sites_sha256": "c7e079898333d7952a9eddfa9133081031da691dd20cd7ccd578f4b0f1ef7242",
+  "features_sha256": "a0e85f789c94f3f81bba6c74b4bfc0475d1b15dc7b521594a92647127824eb18",
+  "archive_protocol_sha256": "ed55d1bfe743640892f99bc11ff507a151656a79432f1c1ae2e5cdba5a34be1e",
+  "archived_physics_protocol_sha256": "0d08c96c7a070176a7ae261e8f0265d15a6ea348d732b06c0912972263129b3b",
+  "runner_sha256": "eb434adc6f738839e654168f1def10a9f56ba53110cac83c02bd2c7eb11c1c73",
+  "outputs": {
+    "by_list.csv": "1d2cd54b9182fb76d7753543021fd2800be878dd474f86220a07c0c7bf59c6ff",
+    "by_site.csv": "be5c16647c1cd63f2d61151bba366875263e96937909dea0d4aa8c61438da59d",
+    "summary.csv": "f9a76b8b94fe5b5f872a2347a424697c0b970f29a3149d4e51cbb5c175819c86",
+    "window_ap.csv": "0b3306efb642537d9eb6c768714a02b14aac676ac566fa5f463ffce8e50ea616"
+  }
+}

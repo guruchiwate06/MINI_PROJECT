@@ -91,19 +91,52 @@ def save_figures(output):
     figure.savefig(output / "resource_frontier.pdf")
     plt.close(figure)
 
+    broad, bands = field_data()
+    speeds = tuple(dict.fromkeys(row["run"] for row in broad))
+    score_table = {(row["run"], row["interval"]): row["target_to_flank_ratio"] for row in broad}
+    figure, panels = plt.subplots(1, 2, figsize=(6.25, 3.0), sharey=True, layout="constrained")
+    for panel, interval in zip(panels, ("A", "B"), strict=True):
+        series = [
+            [score_table[run, interval] for run in speeds],
+            *[[bands.get((run, interval, band)) for run in speeds] for band in BAND_KEYS],
+        ]
+        panel.axhline(1, color="#8794a5", linestyle="--", linewidth=0.95)
+        for index, (values, label) in enumerate(zip(series, ("Broadband RMS", "24-34 mm", "40-60 mm"), strict=True)):
+            offset = (index - 1) * 0.15
+            locations = [place + offset for place in range(len(speeds))]
+            panel.scatter(locations, [float(value) if value else float("nan") for value in values],
+                          color=PALETTE[2 * index], label=label, marker=("o", "D", "^")[index], s=23)
+        panel.set_xticks(range(len(speeds)), [run.split("_")[1].removesuffix("kmh") for run in speeds])
+        panel.set_title(f"Interval {interval}", loc="left", fontweight="bold")
+        panel.set_xlabel("Nominal speed (km/h)")
+        panel.grid(axis="y", alpha=0.75)
+        panel.set_xlim(-0.4, len(speeds) - 0.6)
+    panels[0].set_ylabel("Target-to-flank amplitude ratio")
+    panels[-1].legend(loc="upper right", frameon=False, fontsize=8)
+    figure.savefig(output / "citef_interval_contrast.pdf")
+    plt.close(figure)
 
-def field_rows():
+
+def field_data():
     complete = EVIDENCE / "citef_interval_pilot/contrasts.csv"
     prefix = EVIDENCE / "phase2_citef_prefix/contrasts.csv"
     path = complete if complete.is_file() else prefix
     spectral = EVIDENCE / "phase2_citef_wavelength_prefix/spatial_contrasts.csv"
+    full_spectral = EVIDENCE / "phase2_citef_wavelength_full/spatial_contrasts.csv"
+    if full_spectral.is_file():
+        spectral = full_spectral
     bands = {(r["run"], r["interval"], r["band"]): r["target_to_flank_ratio"] for r in read_csv(spectral)}
+    return read_csv(path), bands
+
+
+def field_rows():
+    broadband, bands = field_data()
 
     def ratio(value):
         return f"{float(value):.3f}×" if value else "—"
 
     cells = []
-    for row in read_csv(path):
+    for row in broadband:
         run, interval = row["run"], row["interval"]
         cells.append([run.split("_")[1].replace("kmh", " km/h"), interval,
                       ratio(row["target_to_flank_ratio"]),

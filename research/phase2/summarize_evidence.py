@@ -74,26 +74,34 @@ def audit_citef():
 
 
 def audit_citef_wavelength():
-    folder = EVIDENCE / "phase2_citef_wavelength_prefix"
-    if not folder.exists():
-        return 0
-    protocol = read_json(folder / "protocol.json")
-    path = folder / "spatial_contrasts.csv"
-    verify(path, protocol["outputs"][path.name])
-    verify(EVIDENCE.parent / "run_phase2_citef_wavelength.py", protocol["runner_sha256"])
-    source = read_json(EVIDENCE / "phase2_citef_prefix/protocol.json")["input_qc"]
-    if protocol["input_qc"] != source:
-        raise ValueError("CITEF broadband and spectral provenance differ")
-    rows = read_csv(path)
-    expected = set(product((name.removesuffix(".mat") for name in source), protocol["reference_m"], protocol["bands_mm"]))
-    if len(rows) != len(expected) or {(r["run"], r["interval"], r["band"]) for r in rows} != expected:
-        raise ValueError("Incomplete CITEF wavelength comparison")
-    for row in rows:
-        if row["status"] == "verified":
-            target, left, right = [float(row[key]) for key in ("target_amplitude", "flank_left_amplitude", "flank_right_amplitude")]
-            if not math.isclose(target / math.sqrt(left * right), float(row["target_to_flank_ratio"])):
-                raise ValueError("Invalid CITEF wavelength ratio")
-    return len(rows)
+    previous = []
+    archives = (("phase2_citef_wavelength_prefix", "phase2_citef_prefix"),
+                ("phase2_citef_wavelength_full", "citef_interval_pilot"))
+    for spectral, broadband in archives:
+        folder = EVIDENCE / spectral
+        if not folder.is_dir():
+            continue
+        protocol = read_json(folder / "protocol.json")
+        path = folder / "spatial_contrasts.csv"
+        verify(path, protocol["outputs"][path.name])
+        verify(EVIDENCE.parent / "run_phase2_citef_wavelength.py", protocol["runner_sha256"])
+        source = read_json(EVIDENCE / broadband / "protocol.json")["input_qc"]
+        if protocol["input_qc"] != source:
+            raise ValueError("CITEF broadband and spectral provenance differ")
+        rows = read_csv(path)
+        expected = set(product((name.removesuffix(".mat") for name in source),
+                               protocol["reference_m"], protocol["bands_mm"]))
+        observed = {(r["run"], r["interval"], r["band"]) for r in rows}
+        if len(rows) != len(expected) or observed != expected or rows[:len(previous)] != previous:
+            raise ValueError("Incomplete or inconsistent CITEF wavelength comparison")
+        for row in rows:
+            if row["status"] == "verified":
+                fields = ("target_amplitude", "flank_left_amplitude", "flank_right_amplitude")
+                target, left, right = [float(row[key]) for key in fields]
+                if not math.isclose(target / math.sqrt(left * right), float(row["target_to_flank_ratio"])):
+                    raise ValueError("Invalid CITEF wavelength ratio")
+        previous = rows
+    return len(previous)
 
 
 def audit():

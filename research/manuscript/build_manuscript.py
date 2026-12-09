@@ -47,6 +47,9 @@ def build(reference, source, output, evidence):
         raise ValueError("Use the retained and verified author template")
     lines = source.read_text(encoding="utf-8").splitlines()
     doc = Document(reference)
+    # Narrow columns exaggerate interword spacing when fully justified.
+    for style in ("Body Text", "Abstract", "Keywords", "figure caption"):
+        doc.styles[style].paragraph_format.alignment = WD_ALIGN_PARAGRAPH.LEFT
     original = list(doc.paragraphs)
     title, _, _, abstract, keywords = original[:5]
     table_caption = next(p for p in original if p.text.startswith("TABLE IX. "))

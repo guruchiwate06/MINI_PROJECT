@@ -1,0 +1,9 @@
+# CITEF independent vibration feasibility study
+
+This prespecification uses the public CITEF corrugation release to check a physical signal on data acquired outside Rail-VIVID. The recorded cases are two visually inspected severe corrugation intervals identified after prominent onboard noise. The sample is therefore enriched for positive cases. The archive gives four traversals of the same line and lacks an exhaustive survey of the comparison flanks. [Dataset and CC BY 4.0 terms](https://zenodo.org/records/16569018) · [Case definitions](https://www.mdpi.com/2227-7390/13/17/2815#sec2dot2)
+
+Use the original checksum-pinned 40, 50, 60 and 75 km/h publisher records. The two front-bogie vertical channels are analyzed together on a spatial grid of one metre. Calculate the within-bin standard deviation of each channel in its native stored unit, then take their mean. This is RMS after centering within each bin and uses no trained model. Exclude partially supported bins according to the frozen numeric rules.
+
+The fixed reference intervals are A [4855, 4914) m and B [5239, 5326) m. Each interval receives two equal-length flanks, one on either side, with a 10 m exclusion buffer. Use the median eligible bin RMS for each interval and flank. The response contrast divides the target median by the geometric mean of the two flank medians. Report all eight pass–interval cells, including any QC failure. Treat speeds and directions descriptively and the two physical intervals as reused targets. Source waveform values may remain local.
+
+This is a component-level transfer test. The outcome concerns the vibration response in selected surveyed intervals relative to nearby unlabeled measurements. It supplies no route-wide false-alarm, defect prevalence, discrete referral-recovery, camera, or independent policy efficacy estimate. The same-endpoint comparison requires complete independent surveyed route coverage. [Prospective field protocol](PROSPECTIVE_PROTOCOL.md)

@@ -7,3 +7,5 @@ The existing numeric QC records identified all 46 previous decode or integrity f
 Full archive integrity permits reproducible waveform reconstruction. The maintenance benchmark still requires a date-effective work-to-track join and eligible negative follow-up. Preserve the previous label and split gates.
 
 [Publisher release and checksum](https://zenodo.org/records/5816232) · [Canonical cohort audit](../../model_training/rail_care/audit_dr_train_publisher_cohort.py) · [Targeted waveform recheck](../../model_training/rail_care/recheck_dr_train_channel_eight.py) · [Maintenance gate](DR_TRAIN_FINAL_BENCHMARK.md)
+
+The initial scheduled process exited with an interrupted status. The laptop confirmed that process had stopped, then started a single replacement verifier. It measured roughly 120 MiB/s at startup. The existing verifier reads the file once for the recorded MD5 and again while generating the canonical inventory. The replacement task chains the canonical membership inventory, channel-eight recheck and maintenance-metadata audit after a matching checksum and stages only the resulting aggregates for GitHub.

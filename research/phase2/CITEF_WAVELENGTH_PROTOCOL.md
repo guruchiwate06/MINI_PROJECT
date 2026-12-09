@@ -1,0 +1,7 @@
+# G04. Spatial wavelength measurement
+
+The publisher estimated approximately 28.5 mm wavelength from photographs at a selected case and noted consistent estimates across inspected curves. Test the fixed 24–34 mm band centered near that reference and report a fixed 40–60 mm comparator band. The band choice uses publisher prior information. This is an exploratory acceleration analysis on the published cohort after viewing broadband amplitude results and before opening spectral features. It is not an independent test of the publisher's chosen wavelength range.
+
+Use the native Doppler-based distance, not nominal speed, to interpolate vertical acceleration onto a 4 mm coordinate grid within each fixed metre. Average exact duplicated coordinates. Require bracketed support and no native gap above 10 mm. Remove each channel's mean, apply a Hann taper and separately sum the FFT power bins for each band. Average channel square-root energies and apply the original flanked interval statistic. Report complete coverage and missing support, every band, both intervals and all available publisher-ordered traversals. The initial prefix is 40 and 50 km/h, selected by verified completion. The full scope is four passes after all hashes pass. Compare consistent color, gain and selection. Do not estimate raw rail roughness amplitude, label the flanks healthy, attribute speed effects when direction also changes, or promote this measure to route-wide detection.
+
+[Publisher wavelength estimation and field method](https://www.mdpi.com/2227-7390/13/17/2815#sec2dot2)

@@ -21,6 +21,11 @@ FEEDS = (
     ("1603", "gtfs_1603_20160329_hastusclever.zip", 6305958, "14fa6900-9c53-44cd-b545-f9b304c4bde5",
      "2016-03-27", "2016-06-19"),
 )
+SHA256 = {
+    "1311": "9c27f2ddf0139d58ba215da6f357356694fec65cd677e365b2de63851cde39a4",
+    "1506": "c8f66cdfbedbf2edf892cdd31434da54e4b468c86f195dda4cccb3d64b7ef8a8",
+    "1603": "3d3e8815ba855890cce3218962fbf7d8ea7cb2c847cc176d24bd2d72f4319a42",
+}
 ANCHORS = {"99974": "Dawn", "99973": "Dawn", "99970": "Dormont Junction", "99969": "Dormont Junction"}
 WEEKDAYS = ("monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday")
 
@@ -95,14 +100,14 @@ def run(data, output):
     rows, sources = [], {}
     for pick, filename, size, resource, start, end in FEEDS:
         path = data / filename
-        if path.stat().st_size != size:
-            raise ValueError(f"Publisher size mismatch for {pick}")
+        if path.stat().st_size != size or digest(path) != SHA256[pick]:
+            raise ValueError(f"Publisher resource size or pinned SHA-256 mismatch for {pick}")
         with ZipFile(path) as package:
             if package.testzip() is not None:
                 raise ValueError(f"Invalid input ZIP for {pick}")
             rows.extend(audit(package, pick, date.fromisoformat(start), date.fromisoformat(end)))
         sources[pick] = dict(official_url=f"{ARCHIVE}/{resource}/download/{filename}",
-                             file_sha256=digest(path), bytes=size, period=[start, end])
+                             file_sha256=SHA256[pick], bytes=size, period=[start, end])
     output.mkdir(parents=True)
     csv_path = output / "dated_station_anchors.csv"
     with csv_path.open("w", encoding="utf-8", newline="") as stream:

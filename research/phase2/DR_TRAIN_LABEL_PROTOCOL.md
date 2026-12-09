@@ -7,3 +7,5 @@ Validate date-effective work-to-section linkage against the historical reference
 Extract waveform/GPS features and covariates available at each prediction time. Match units, channel mount and calibration, sample rate, position eligibility and successful observation support. Test a prevalence baseline, a maintenance-history-only policy where available, an amplitude or spectral rule, logistic, RF and TCN under the same forward-time and region rules.
 
 [Publisher descriptor](https://www.nature.com/articles/s41597-019-0148-9) · [Source provenance](../DATASET_PROVENANCE_REPORT.md)
+
+The canonical maintenance CSV contains scheduled work. Link and verify actual execution against separate records before using it as completed-work ground truth. The archive audit eliminated confirmed executed-work labels from the admissible cohort while retaining text and dated station matches as candidates. [Verification results](DR_TRAIN_MAINTENANCE_VERIFICATION.md)

@@ -8,4 +8,4 @@ Extract waveform/GPS features and covariates available at each prediction time. 
 
 [Publisher descriptor](https://www.nature.com/articles/s41597-019-0148-9) · [Source provenance](../DATASET_PROVENANCE_REPORT.md)
 
-The canonical maintenance CSV contains scheduled work. Link and verify actual execution against separate records before using it as completed-work ground truth. The archive audit eliminated confirmed executed-work labels from the admissible cohort while retaining text and dated station matches as candidates. [Verification results](DR_TRAIN_MAINTENANCE_VERIFICATION.md)
+The canonical maintenance CSV contains scheduled work. Link and verify actual execution against separate records before using it as completed-work ground truth. The archive audit verified no executed-work labels. Text and dated station matches remain candidates. [Verification results](DR_TRAIN_MAINTENANCE_VERIFICATION.md)

@@ -1,0 +1,69 @@
+{
+  "record": "https://zenodo.org/records/16569018",
+  "reference": "https://www.mdpi.com/2227-7390/13/17/2815#sec2dot2",
+  "source_readme_md5": "49cce2731fa3405336d16806e555412f",
+  "publisher_license": "CC BY 4.0",
+  "source_protocol_sha256": "90e3b04132c05b9685c5279d7127d7f470f7197dbd5d2a2945032df7a55a0afc",
+  "endpoint": "Target median dynamic RMS / geometric mean of paired flank medians",
+  "fixed_intervals_m": {
+    "A": [
+      4855,
+      4914
+    ],
+    "B": [
+      5239,
+      5326
+    ]
+  },
+  "flank_guard_m": 10,
+  "bin_width_m": 1,
+  "minimum_bin_samples": 20,
+  "minimum_bin_sample_span_m": 0.9,
+  "maximum_bin_inter_sample_gap_m": 0.1,
+  "input_qc": {
+    "Run_40kmh_E2toE1.mat": {
+      "bytes": 192214254,
+      "publisher_md5": "27c5cd89475dd9d6ff66a628a417439b",
+      "samples_per_channel": 972340,
+      "median_sample_rate_hz": 4000.0,
+      "first_chainage_m": 3798.0,
+      "last_chainage_m": 6301.48,
+      "eligible_metres": 2503,
+      "speed_samples": 972340
+    },
+    "Run_50kmh_E1toE2.mat": {
+      "bytes": 156289955,
+      "publisher_md5": "86cdd904803e4f75edbf34b2f5bd4d04",
+      "samples_per_channel": 781880,
+      "median_sample_rate_hz": 4000.0,
+      "first_chainage_m": 3798.0,
+      "last_chainage_m": 6297.259,
+      "eligible_metres": 2499,
+      "speed_samples": 781880
+    },
+    "Run_60kmh_E2toE1.mat": {
+      "bytes": 140679993,
+      "publisher_md5": "7c4c5333e19431e7f04faa5989994f7d",
+      "samples_per_channel": 700400,
+      "median_sample_rate_hz": 4000.0,
+      "first_chainage_m": 3798.0,
+      "last_chainage_m": 6297.977,
+      "eligible_metres": 2500,
+      "speed_samples": 700400
+    },
+    "Run_75kmh_E1toE2.mat": {
+      "bytes": 117871208,
+      "publisher_md5": "44fec52ba397cc5197a31ab22d48c481",
+      "samples_per_channel": 579740,
+      "median_sample_rate_hz": 4000.0,
+      "first_chainage_m": 3798.0,
+      "last_chainage_m": 6303.421,
+      "eligible_metres": 2505,
+      "speed_samples": 579740
+    }
+  },
+  "outputs": {
+    "contrasts.csv": "179c92e6a64a909504ff951f69b96f450f12ce936dc58ad80d2bda81c3a0f4db"
+  },
+  "interpretation": "Descriptive positive-interval response contrast. Comparison flanks are unlabeled. Two selected locations on one independent route, each measured four times."
+}

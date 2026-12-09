@@ -15,6 +15,38 @@ from run_spatial_benchmark import (
 from rf_complementarity_replay import PARTNERS
 
 CAMERA_MODELS = ("vision_only_dinov2", "late_fusion_50_50", "late_fusion_val_selected")
+FITS = tuple(product(replay.FOLDS, replay.SEEDS))
+
+
+def available_partners(artifacts, pinned, available_panel):
+    missing = {}
+    for model in ("rf", *PARTNERS):
+        incomplete = []
+        for fold, seed in FITS:
+            identity = pinned[fold, seed, model]
+            run = artifacts / identity["path"]
+            evaluation = run / "evaluations" / "test_clean"
+            manifest = artifacts / "railvivid_v1" / "splits" / identity["split_fingerprint"][:20]
+            required = (
+                run / "validation_predictions.csv",
+                evaluation / "READY.json",
+                evaluation / "predictions.csv",
+                evaluation / "provenance.json",
+                evaluation / "metrics.json",
+                manifest / "READY.json",
+                manifest / "manifest.csv",
+            )
+            absent = [p.relative_to(artifacts).as_posix() for p in required if not p.is_file()]
+            if absent:
+                incomplete.append(dict(fold=fold, seed=seed, missing_files=absent))
+        if incomplete:
+            missing[model] = incomplete
+    if missing and ("rf" in missing or not available_panel):
+        failed = "rf" if "rf" in missing else next(iter(missing))
+        example = missing[failed][0]["missing_files"][0]
+        details = ", ".join(f"{model}: {len(fits)}/9 incomplete fits" for model, fits in missing.items())
+        raise FileNotFoundError(f"Archived input preflight failed ({details}). Example: {example}")
+    return tuple(model for model in PARTNERS if model not in missing), missing
 
 
 def camera_test_scores(trace, archive, expected, fold, seed):
@@ -32,25 +64,32 @@ def camera_test_scores(trace, archive, expected, fold, seed):
     return scores
 
 
-def verify_history(summary, gold_path):
+def verify_history(summary, gold_path, partners=PARTNERS):
+    retained = ("rf", *partners)
     baseline = pd.read_csv(gold_path)
-    current = summary.loc[summary.budget.eq(3) & summary.tolerance_m.isin([5.0, 10.0])]
+    baseline = baseline.loc[baseline.partner.isin(retained)]
+    current = summary.loc[summary.partner.isin(retained) & summary.budget.eq(3) & summary.tolerance_m.isin([5.0, 10.0])]
     keys = ["partner", "arm", "passes", "tolerance_m"]
     paired = baseline.merge(current, on=keys, validate="one_to_one")
-    if (len(paired) != len(baseline) or len(paired) != 150
+    if (len(paired) != len(baseline) or len(paired) != 6 * (1 + 3 * len(partners))
             or not np.allclose(paired.matches_mean, paired.mean_matches, rtol=0, atol=1e-12)
             or not np.allclose(paired.segment_ap_mean, paired.segment_average_precision, rtol=0, atol=1e-12)
             or not paired.covered_sites.div(paired.lists).eq(3).all()
             or not paired.referrals.div(paired.lists).eq(3).all()):
-        raise ValueError("The new replay did not reproduce all 150 historical workload and segment AP cells")
+        raise ValueError(f"The replay did not reproduce all {len(baseline)} retained historical workload and segment AP cells")
+    return len(paired)
 
 
-def run(artifacts, output, camera_trace=None):
+def run(artifacts, output, camera_trace=None, available_panel=False):
     if output.exists():
         raise FileExistsError(f"Choose a new output directory: {output}")
     archived = FOLLOWUP / "fixed_referral_complementarity_evidence"
     protocol = read_json(archived / "protocol.json")
     pinned = {(p["fold"], p["seed"], p["model"]): p for p in protocol["prediction_inputs"]}
+    partners, excluded = available_partners(artifacts, pinned, available_panel)
+    print(f"Preflight retained complete model families: rf, {', '.join(partners)}", flush=True)
+    for model, incomplete in excluded.items():
+        print(f"Excluded {model}: {len(incomplete)}/9 incomplete fits", flush=True)
     gold_path = archived / "summary.csv"
     replay.verify_text_artifact(gold_path, protocol["output_sha256"]["summary.csv"])
     weights_path = FOLLOWUP / "rf_complementarity_evidence" / "weight_selection.csv"
@@ -65,12 +104,12 @@ def run(artifacts, output, camera_trace=None):
         camera = pd.read_csv(FOLLOWUP / "vision_bounded_evidence" / "bounded_results.csv")
         camera = camera.loc[camera.evaluation_mode.eq("clean")].set_index(["fold", "seed", "model"], verify_integrity=True)
     refs, inputs, outcomes = {}, [], []
-    for fold, seed in product(replay.FOLDS, replay.SEEDS):
+    for fold, seed in FITS:
         rf_val, rf_test = load_fit(artifacts, pinned, refs, fold, seed, "rf")
         inputs.append(pinned[fold, seed, "rf"])
         rf = rf_test.probability.to_numpy(dtype=float)
         arms = [("rf", "rf_standalone", rf)]
-        for partner in PARTNERS:
+        for partner in partners:
             partner_val, partner_test = load_fit(artifacts, pinned, refs, fold, seed, partner)
             inputs.append(pinned[fold, seed, partner])
             weight = validation_weight(rf_val, partner_val)
@@ -109,7 +148,7 @@ def run(artifacts, output, camera_trace=None):
                             ))
         print(f"Verified workload fits for fold {fold}, seed {seed}", flush=True)
     results = pd.DataFrame(outcomes)
-    if len(inputs) != 81 or not results.groupby("fold").route_km.nunique().eq(1).all():
+    if len(inputs) != len(FITS) * (1 + len(partners)) or not results.groupby("fold").route_km.nunique().eq(1).all():
         raise ValueError("Archived input count or matched coverage changed")
     dimensions = ["partner", "arm", "passes", "budget", "tolerance_m"]
     summary = results.groupby(dimensions, as_index=False).agg(
@@ -119,7 +158,7 @@ def run(artifacts, output, camera_trace=None):
         mean_acquired_support_km=("proxy_acquired_km", "mean"),
         total_localization_error_m=("localization_total_error_m", "sum"),
     )
-    verify_history(summary, gold_path)
+    reference_cells = verify_history(summary, gold_path, partners)
     output.mkdir(parents=True)
     write_csv(output / "summary.csv", summary)
     write_csv(output / "per_list.csv", results)
@@ -128,7 +167,11 @@ def run(artifacts, output, camera_trace=None):
         weighting="Draws per fit are equal within pass count. The score is a mean over the selected passes.",
         primary=dict(passes=1, budget=3, tolerance_m=5),
         budgets=BUDGETS, tolerances_m=TOLERANCES, passes=(1, 2, 3),
-        reference_cells_reproduced=150, inputs=inputs,
+        reference_cells_reproduced=reference_cells, inputs=inputs,
+        panel_mode="available_panel" if available_panel else "strict_full_panel",
+        retained_models=("rf", *partners), retained_detector_and_rf_fusion_arms=1 + 3 * len(partners),
+        expected_detector_and_rf_fusion_arms=1 + 3 * len(PARTNERS),
+        excluded_incomplete_families=excluded,
         camera_trace_status=("three clean camera arms verified against matching archived window traces"
                              if camera_trace is not None else
                              "camera fixed-list arms omitted; public evidence lacks window-level traces"),
@@ -143,5 +186,7 @@ if __name__ == "__main__":
     parser.add_argument("--artifacts", type=Path, default=TRAINING / "artifacts")
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--camera-trace", type=Path, help="Optional same-cohort bounded_input_scores.csv.gz")
+    parser.add_argument("--available-panel", action="store_true",
+                        help="Replay only model families with all nine archived fits. RF is required.")
     args = parser.parse_args()
-    run(args.artifacts, args.output, args.camera_trace)
+    run(args.artifacts, args.output, args.camera_trace, args.available_panel)

@@ -1,0 +1,21 @@
+{
+  "publisher_record": "https://zenodo.org/records/5816232",
+  "expected_bytes": 138788359897,
+  "expected_md5": "4162d8050b97c3b0a9618676d87e2e6e",
+  "original_md5": "18e6642d2e30e8d73406a409e105a65e",
+  "candidate_stream_md5": "4162d8050b97c3b0a9618676d87e2e6e",
+  "candidate_bytes": 138788359897,
+  "candidate_stream_matches": true,
+  "publisher_window": {
+    "offset": 89443140100,
+    "length": 8388608,
+    "sha256": "8cd928bd9b841af5c49c5adefa852ab023d51a11229afd766cb9c5d298a0dde8"
+  },
+  "original_window_sha256": "026b5b33a882d0f10ad7b23efdacd25ca09a7771d002bc601d61aca469584391",
+  "replacement": {
+    "start_inclusive": 89445466628,
+    "end_exclusive": 89447334404,
+    "sha256": "e3e1ee075b29b6bf3699b59faf0ca9c1d3cd38e42b0b9d4e5b8b8ed28b7364f4"
+  },
+  "status": "stream_verified_pending_disk_readback"
+}

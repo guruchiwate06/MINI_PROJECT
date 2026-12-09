@@ -7,7 +7,7 @@ import unittest
 from referral_selection import (
     FeasibleSubsets, exact_additive, greedy, marginal_coverage, ordered_match, uniform_spatial,
 )
-from run_referral_optimization import EventScorer, fixed_referrals, pd, target_positions
+from run_referral_optimization import EventScorer, fixed_referrals, pd, score_passes, segment_table, target_positions
 
 
 def brute_match(referrals, targets, tolerance):
@@ -103,6 +103,28 @@ class IndependentMetricTests(unittest.TestCase):
         self.assertEqual(empty_targets["false_positive_events"], 2)
         empty_observations, _ = EventScorer(observations.iloc[:0], sites).score(1)
         self.assertIsNone(empty_observations["event_recall"])
+
+    def test_site_labels_do_not_change_aggregated_scores_or_referrals(self):
+        raw = route([(2.5, 0.8), (7.5, 0.2), (12.5, 0.6), (17.5, 0.3), (22.5, 0.1)])
+        raw["support_min_m"] = raw.chainage_m - 2.5
+        raw["support_max_m"] = raw.chainage_m + 2.5
+        raw = pd.concat([raw, raw.assign(run_id="pass2", probability=raw.probability * 0.75)])
+        targets_a = pd.DataFrame({"id": [1], "chainage_m": [7.5]})
+        targets_b = pd.DataFrame({"id": [17], "chainage_m": [22.5]})
+        segments_a = segment_table(raw, targets_a, 5, 6, 18)
+        segments_b = segment_table(raw, targets_b, 5, 6, 18)
+        self.assertFalse(segments_a.label.equals(segments_b.label))
+        for mode in ("mean", "local_mean"):
+            scored_a = score_passes(segments_a, ["pass", "pass2"], mode)
+            scored_b = score_passes(segments_b, ["pass", "pass2"], mode)
+            pd.testing.assert_series_equal(scored_a.probability, scored_b.probability)
+            pd.testing.assert_series_equal(
+                fixed_referrals(scored_a, 2).probability, fixed_referrals(scored_b, 2).probability,
+            )
+            self.assertEqual(
+                exact_additive(tuple(scored_a.chainage_m), tuple(scored_a.probability), 2, 20),
+                exact_additive(tuple(scored_b.chainage_m), tuple(scored_b.probability), 2, 20),
+            )
 
     def test_tolerance_and_nested_budget_cardinality(self):
         positions = (1, 4, 6, 14)

@@ -1,0 +1,9 @@
+# Independent dataset discovery
+
+This focused search screened 19 named resources, including Rail-VIVID as the comparison source. It checked academic publishers and institutional repositories, Zenodo, Mendeley Data, IEEE DataPort indexed results, public railway and FRA sources, and dataset-host documentation. Query families included onboard axle-box acceleration with surveyed rail defects, aligned measured roughness, repeated bogie vibration with track-recording vehicle reference, rail vibration with GPS or chainage and cameras, public railway maintenance data, and independent position reference. Consulted operator and archival sources included PRT historical GTFS. Some indexes or underlying data could not be inspected without access.
+
+No reviewed independent release is verified to meet the full same-endpoint requirements. Iron Ore Line is the strongest point-target holder request. HavenZuG is the strongest potentially synchronized paired request. Dublin–Belfast contributes a strong distinct geometry comparison candidate after rights and raw alignment are verified. CITEF supplies an executable physical response check and OnboardEU supplies bounded selected-site data. The Czechia record is an annual aggregate and cannot support a matched location study. The Indonesia record adds high-rate body acceleration but no verified surveyed event universe.
+
+The compatibility matrix records access, rights, measurement, repetition, reference and use by candidate. Reports can establish that a study collected signals without granting access to the data. Unknown fields require verification rather than inference. This screen does not establish exhaustive coverage of proprietary campaigns or unpublished archives.
+
+[Compatibility matrix](DATASET_COMPATIBILITY_MATRIX.csv) · [Admission details](../EXTERNAL_VALIDATION_REPORT.md)

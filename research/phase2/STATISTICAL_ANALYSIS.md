@@ -1,0 +1,7 @@
+# Phase II paired statistical analysis
+
+H01 uses one deterministic fit per arm and fold, on nine physical sites across a single corridor. Results pair lists on the identical test runs and eligible site observations. Twenty-seven are measured site-pass opportunities. For site-balanced versus class-balanced, primary relative and absolute changes are both zero. Every site has the same count, so a drop-one-site count sensitivity remains zero. For site-balanced versus unweighted, site 1 is +1 and site 5 −1. Deleting one site leaves a total difference between −1 and +1 among 24 opportunities. The mean-fold AP change versus class-balanced is −0.00083. Treat the remaining budget/tolerance combinations as prespecified descriptive sensitivity cells without a multiple-comparisons superiority claim.
+
+The uncertainty simulator's statistical unit is a generated layout conditional on its layout class and simulator. Within a seeded layout, worlds are reused across methods. Derive differences from paired seed-level outputs. Synthetic variability describes the included scenario distribution. CITEF repeats the same two selected cases on one line; its eight full-pilot cells would not be eight independent physical cases. DR-Train endpoints need verified distinct work episodes grouped by time and region. This study has no independent-corridor estimate of generalization uncertainty.
+
+[Paired physical-site output](site_balance_primary_by_site.csv) · [Historic influence, origin and rank checks](../STATISTICAL_ANALYSIS.md)

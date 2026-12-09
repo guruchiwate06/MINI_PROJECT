@@ -11,3 +11,5 @@
 - **About 19:00 IST.** All four CITEF MAT records verified and both laptop continuations published. The broadband run produced eight validated cells and the measured-chainage run produced 16. The earlier cells replay exactly. Phase II confirms a scoped independent physical contrast, with DR-Train transfer and verified maintenance labels still outstanding.
 
 - **21:39–21:41 IST.** The DR-Train transfer completed and the RTX 5070 confirmed exact size and zero active writers. Whole-archive checksum and canonical cohort audit remain in progress. [Canonical verification](DR_TRAIN_CANONICAL_VERIFICATION.md)
+
+- **22:13 IST.** The full DR-Train archive read failed publisher MD5 at the expected byte count. Canonical waveform and cohort gates remain closed. [Verification and recovery status](DR_TRAIN_CANONICAL_VERIFICATION.md)

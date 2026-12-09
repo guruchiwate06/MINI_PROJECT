@@ -20,3 +20,4 @@
 "P01","P","Technical supplement","VERIFIED_COMPLETE","Independent scoped result and negative tests documented","TECHNICAL_SUPPLEMENT.md"
 "P02","P","Venue-specific conference manuscript","BLOCKED_DATA","Venue and author verification pending","FINAL_PUBLICATION_VERDICT.md"
 "G04","G","Measured-chainage corrugation band comparison","COMPLETE_POSITIVE_RESULT","24–34 mm contrasts exceed broadband in all eight checked cells; unknown flank labels","CITEF_WAVELENGTH_RESULTS.md"
+"C00","C","Canonical archive integrity","FAILED_INTEGRITY_CHECK","Download reached publisher length; full publisher MD5 comparison failed","DR_TRAIN_CANONICAL_VERIFICATION.md"

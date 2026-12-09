@@ -1,0 +1,13 @@
+# Frozen Phase II development tests
+
+## H01. Site-balanced loss proxy
+
+Compare the same standardized, L2-regularized logistic model on all 66 frozen vibration features with uniform window weight, equal class weight and equal positive site weight with equal class mass. For the site-weighted arm, each positive site's weights sum to half the total weight divided by the number of training sites. Each negative window has equal weight and negatives retain half the total. Train preprocessing is the same across all learned arms. Site identifiers affect training weights only. No fitting on validation or test data and no hyperparameter search.
+
+Use the three published guarded folds, the three archived seed-42 RF test traversals per fold, matched support, the frozen segment selector and one-to-one event matching. The primary outcome is hits at one pass, K=3, 5 m tolerance across nine lists and 27 site-pass opportunities. Report secondary budgets 1, 2, 3, 5, 10, tolerances 5, 10, 15 m, held-out AP, by-site and by-list hits, and the unchanged archived RF comparator. Verify class-balanced and RF AP plus referral counts against the archived physical controls before publishing. This tests a weighting proxy on previously studied data. Equal site weighting does not optimize the list utility directly. Report any null or trade-off without changing the endpoint.
+
+## I01/L01. Exhaustive synthetic uncertainty comparison
+
+Use 21 equally spaced candidate positions, three referrals, separation strictly greater than 20 m and an inclusive 8 m matching radius. Compare uniform spatial, greedy additive, exact additive, expected coverage and worst-shift coverage. Give the two coverage arms the same modeled joint target worlds spanning common shifts of −12, 0 and +12 m. Maximize the worst group mean for the robust rule, breaking ties by expected coverage before lexicographic position. Score all five arms on identical held-out jitters, at zero shift, across the modeled shifts, and at out-of-model shifts of ±24 m. Report all 60 seeds for each of two layouts and each fixed condition. The coverage arms have additional information compared with the additive arms. Compare the two coverage arms to isolate the objective; comparisons against other arms conflate objective and input information. These are synthetic checks. No external accuracy, field tolerance or guarantee follows.
+
+The runners encode exact numerical settings. These are Phase II development experiments, written before viewing their outputs and after the historical Rail-VIVID analysis. Use the RTX 5070 laptop for the canonical runs. Hardware can use CPU for these tests. Preserve source hashes, archive digests and all CSV outputs on the Phase II branch.

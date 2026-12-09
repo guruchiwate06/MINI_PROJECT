@@ -2,7 +2,7 @@ name: Rail-VIVID replay smoke
 
 on:
   push:
-    branches: [research/rail-bench]
+    branches: [research/rail-bench, research/rail-bench-phase2]
     paths:
       - '.github/workflows/railvivid-replay-smoke.yml'
       - 'model_training/rail_care/**'

@@ -1,0 +1,291 @@
+{
+  "inputs": {
+    "rebuilt_zip_bytes": 138788359897,
+    "track_logs_csv_sha256": "78456483bc01e1ae4301acb04c6639fae6a893221015a84d0efd2899df42eb75",
+    "prior_crosswalk_dir": "E:/DR_Train/audit_results (aggregate metrics referenced only)",
+    "gtfs_picks_verified": {
+      "1311": {
+        "period": [
+          "2013-11-24",
+          "2014-03-16"
+        ],
+        "sha256": "9c27f2ddf0139d58ba215da6f357356694fec65cd677e365b2de63851cde39a4",
+        "rail_route_names": [
+          "BLLB",
+          "BLSV",
+          "RED",
+          "SL"
+        ],
+        "active_rail_stop_records": 101,
+        "unique_station_names_in_region4_box": 10,
+        "region4_station_names": [
+          "BROADWAY AVE AT BELASCO",
+          "BROADWAY AVE AT HAMPSHIRE",
+          "BROADWAY AVE AT SHIRAS",
+          "DORMONT JUNCTION",
+          "FALLOWFIELD STATION",
+          "MOUNT LEBANON STATION",
+          "POPLAR",
+          "POTOMAC STATION",
+          "STEVENSON",
+          "WESTFIELD"
+        ]
+      },
+      "1506": {
+        "period": [
+          "2015-06-14",
+          "2015-09-06"
+        ],
+        "sha256": "c8f66cdfbedbf2edf892cdd31434da54e4b468c86f195dda4cccb3d64b7ef8a8",
+        "rail_route_names": [
+          "BLLB",
+          "BLSV",
+          "RED"
+        ],
+        "active_rail_stop_records": 101,
+        "unique_station_names_in_region4_box": 10,
+        "region4_station_names": [
+          "BROADWAY AVE AT BELASCO",
+          "BROADWAY AVE AT HAMPSHIRE",
+          "BROADWAY AVE AT SHIRAS",
+          "DORMONT JUNCTION",
+          "FALLOWFIELD STATION",
+          "MOUNT LEBANON STATION",
+          "POPLAR",
+          "POTOMAC STATION",
+          "STEVENSON",
+          "WESTFIELD"
+        ]
+      },
+      "1603": {
+        "period": [
+          "2016-03-27",
+          "2016-06-19"
+        ],
+        "sha256": "3d3e8815ba855890cce3218962fbf7d8ea7cb2c847cc176d24bd2d72f4319a42",
+        "rail_route_names": [
+          "BLLB",
+          "BLSV",
+          "RED",
+          "SPCL"
+        ],
+        "active_rail_stop_records": 95,
+        "unique_station_names_in_region4_box": 6,
+        "region4_station_names": [
+          "DORMONT JUNCTION",
+          "FALLOWFIELD STATION",
+          "MOUNT LEBANON STATION",
+          "POPLAR",
+          "POTOMAC STATION",
+          "WESTFIELD"
+        ]
+      }
+    },
+    "regions_fig_summary": {
+      "regions_fig_sha256": "5c452cdce5437ba22947af42c80aac76a74e304a349bd13ef3ce3ca5e2a62813",
+      "region_boxes_count": 8,
+      "region_4_bounding_box": {
+        "lon_min": -80.069,
+        "lat_min": 40.372,
+        "lon_max": -80.017,
+        "lat_max": 40.415
+      },
+      "gps_trace_series_count": 11,
+      "total_trace_points_plotted": 358216
+    },
+    "layout_gps_verification": {
+      "layout_file_count": 14,
+      "missing_regions": [
+        4
+      ],
+      "col0_unit_conclusion": "metres (geodesic_m / col0_span ~ 1.0, contrary to README 'Foot-by-foot')",
+      "ratio_min": 0.9928,
+      "ratio_max": 1.0223,
+      "files": [
+        {
+          "member": "ground_truth_rail_layout_GPS/region1_inbound.csv",
+          "points": 3264,
+          "col0_start": 0.0,
+          "col0_end": 1041.5,
+          "geodesic_m": 1034.0,
+          "geodesic_over_col0_ratio": 0.9928
+        },
+        {
+          "member": "ground_truth_rail_layout_GPS/region1_outbound.csv",
+          "points": 3264,
+          "col0_start": 0.0,
+          "col0_end": 1041.5,
+          "geodesic_m": 1034.0,
+          "geodesic_over_col0_ratio": 0.9928
+        },
+        {
+          "member": "ground_truth_rail_layout_GPS/region2_inbound.csv",
+          "points": 8370,
+          "col0_start": 0.0,
+          "col0_end": 2869.08,
+          "geodesic_m": 2852.1,
+          "geodesic_over_col0_ratio": 0.9941
+        },
+        {
+          "member": "ground_truth_rail_layout_GPS/region2_outbound.csv",
+          "points": 8330,
+          "col0_start": 0.0,
+          "col0_end": 2889.5,
+          "geodesic_m": 2953.8,
+          "geodesic_over_col0_ratio": 1.0223
+        },
+        {
+          "member": "ground_truth_rail_layout_GPS/region3_inbound.csv",
+          "points": 2041,
+          "col0_start": 0.0,
+          "col0_end": 723.59,
+          "geodesic_m": 720.6,
+          "geodesic_over_col0_ratio": 0.9958
+        },
+        {
+          "member": "ground_truth_rail_layout_GPS/region3_outbound.csv",
+          "points": 2137,
+          "col0_start": 0.0,
+          "col0_end": 735.18,
+          "geodesic_m": 735.3,
+          "geodesic_over_col0_ratio": 1.0001
+        },
+        {
+          "member": "ground_truth_rail_layout_GPS/region5_inbound.csv",
+          "points": 18600,
+          "col0_start": 0.0,
+          "col0_end": 5669.57,
+          "geodesic_m": 5670.8,
+          "geodesic_over_col0_ratio": 1.0002
+        },
+        {
+          "member": "ground_truth_rail_layout_GPS/region5_outbound.csv",
+          "points": 18604,
+          "col0_start": 0.0,
+          "col0_end": 5670.18,
+          "geodesic_m": 5669.5,
+          "geodesic_over_col0_ratio": 0.9999
+        },
+        {
+          "member": "ground_truth_rail_layout_GPS/region6_inbound.csv",
+          "points": 2981,
+          "col0_start": 0.0,
+          "col0_end": 908.3,
+          "geodesic_m": 909.7,
+          "geodesic_over_col0_ratio": 1.0015
+        },
+        {
+          "member": "ground_truth_rail_layout_GPS/region6_outbound.csv",
+          "points": 2980,
+          "col0_start": 0.0,
+          "col0_end": 908.0,
+          "geodesic_m": 908.7,
+          "geodesic_over_col0_ratio": 1.0008
+        },
+        {
+          "member": "ground_truth_rail_layout_GPS/region7_inbound.csv",
+          "points": 6099,
+          "col0_start": 0.0,
+          "col0_end": 1872.08,
+          "geodesic_m": 1872.1,
+          "geodesic_over_col0_ratio": 1.0
+        },
+        {
+          "member": "ground_truth_rail_layout_GPS/region7_outbound.csv",
+          "points": 6157,
+          "col0_start": 0.0,
+          "col0_end": 1878.17,
+          "geodesic_m": 1871.2,
+          "geodesic_over_col0_ratio": 0.9963
+        },
+        {
+          "member": "ground_truth_rail_layout_GPS/region8_inbound.csv",
+          "points": 22130,
+          "col0_start": 0.0,
+          "col0_end": 6752.83,
+          "geodesic_m": 6799.2,
+          "geodesic_over_col0_ratio": 1.0069
+        },
+        {
+          "member": "ground_truth_rail_layout_GPS/region8_outbound.csv",
+          "points": 18159,
+          "col0_start": 0.0,
+          "col0_end": 5534.54,
+          "geodesic_m": 5535.2,
+          "geodesic_over_col0_ratio": 1.0001
+        }
+      ]
+    }
+  },
+  "tally_reconciliation": {
+    "raw_csv_rows": 298,
+    "exact_stripped_unique_rows": 180,
+    "casefold_unique_rows": 179,
+    "casefold_difference_count": 1,
+    "unique_stripped_locations": 75,
+    "duplicate_multiplicity_histogram": {
+      "1": 99,
+      "2": 55,
+      "3": 17,
+      "4": 7,
+      "5": 2
+    },
+    "duplicate_semantics": "Exact 7-field repetitions from multi-day weekly scheduling bulletins plus 1 Lrv/LRV case variant on 2015-09-21.",
+    "prior_crosswalk_counts": {
+      "suitable_locations_of_75": 56,
+      "unresolved_locations_of_75": 19,
+      "suitable_unique_rows_of_180": 134,
+      "tamping_unique_rows": 52,
+      "tamping_accel_covered_in_old_inventory": 20
+    }
+  },
+  "date_time_and_field_semantics": {
+    "start_date_parseable_count": 298,
+    "end_date_parseable_count": 298,
+    "both_times_parseable_count": 292,
+    "end_before_start_count": 0,
+    "ten_year_2024_end_date_typos": 2,
+    "track_or_lane_raw_counts": {
+      "Outbound": 133,
+      "Inbound": 122,
+      "Inbound & Outbound": 41,
+      "<EMPTY>": 2
+    },
+    "track_vs_work_text_contradictions_raw": 1,
+    "same_date_location_multi_track_conflicts": 2,
+    "postponed_raw_rows": 1,
+    "tentative_raw_rows": 4,
+    "unscheduled_call_ahead_raw_rows": 3
+  },
+  "location_identifier_families_of_75": {
+    "segment_crossover_or_eol_pair": 32,
+    "segment_station_street_or_landmark_pair": 19,
+    "numbered_switch_or_drive": 12,
+    "corridor_tunnel_ramp_or_line": 4,
+    "yard_turnback_or_system": 5,
+    "single_station_junction_or_landmark": 2,
+    "non_rail_busway_facility": 1
+  },
+  "linkage_classification": {
+    "explicit_historically_verified_work_linkage_rows": 0,
+    "reason_zero_explicit": "track_logs.csv supplies planning/pilot-request notices with text locations and directions, zero GPS/chainage metres, zero asset switch coordinate tables, zero rail side, and zero as-built execution signoff.",
+    "unique_180_breakdown": {
+      "clean_textual_or_station_candidates_non_reg4": 122,
+      "region4_red_line_omitted_layout_candidates": 24,
+      "conflicting_bad_date_tentative_or_unscheduled": 14,
+      "unresolvable_yard_system_or_non_rail_busway": 20
+    },
+    "raw_298_highlights": {
+      "region4_keyword_raw_rows": 43,
+      "non_rail_east_busway_raw_rows": 1,
+      "yard_or_system_raw_rows": 13
+    }
+  },
+  "corroboration_and_hard_blockers": [
+    "Official 2013-2016 PRT GTFS picks (1311, 1506, 1603) verify period rail routes (RED, BLLB, BLSV, plus 1603 SPCL Castle Shannon-Potomac Shuttle) and confirm 20 -> 12 active rail stops inside regions.fig Region 4 box (-80.069..-80.017, 40.372..40.415).",
+    "Historical transit records corroborate Brown Line closure since 2011 and periodic use as a detour when Mt. Washington Transit Tunnel closes, plus 2016 Beechview/Broadway Red Line shuttle reconstruction (1603 SPCL).",
+    "Hard blocker: No public PRT/PAAC dated switch-coordinate catalog or as-built work-completion signoff exists for numbered switches (e.g. 1B, 3A/3B, 5A/5B, 7A, 8A-11B, 13A/13B, 153-189) or rail side.",
+    "Hard blocker: ground_truth_rail_layout_GPS omits Region 4 CSVs despite regions.fig plotting Region 4 and the rebuilt canonical archive containing 526 LRV4306 and 67 LRV4313 eligible Region 4 passes."
+  ],
+  "source_script_sha256": "1682cff706ffbebcc08b625af8f630ea1a01956abfd0a3b63cd3c9b2ffb8c823"
+}

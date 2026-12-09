@@ -1,0 +1,3 @@
+# Fixed two-file CITEF checkpoint
+
+The device recovered after the storage interruption. Only the first two files in the original publisher order are complete. Use those exact files and both registered intervals with the unchanged processing and support checks. Report all four cells and test exact value equality with the previously published first two cells. Selection uses transfer completeness and original order before the second file is evaluated. Speed and direction change together, so differences cannot be attributed to either. The original all-file pilot remains the primary component analysis when all file checks pass.

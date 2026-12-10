@@ -169,13 +169,14 @@ def figures(output, stages, label):
     if not comparisons:
         return
     names = list(comparisons[0][1]["methods"])
-    variants = list(comparisons[0][1]["methods"][names[0]]["variants"])
+    variants = ["short_windows", "resampled", "noise", "missing_rear"]
     fig, axes = plt.subplots(1, len(comparisons), squeeze=False, layout="constrained", figsize=(8.3, 3.2))
     for ax, (vehicle, entry) in zip(axes[0], comparisons):
         grid = np.array([[entry["methods"].get(name, {}).get("variants", {}).get(variant, {}).get(
             "spearman", np.nan) for variant in variants] for name in names], dtype=float)
         picture = ax.imshow(grid, cmap="viridis", interpolation="nearest", vmin=-1, vmax=1, aspect="auto")
-        ax.set(xticks=range(len(variants)), xticklabels=[v.replace("_", " ") for v in variants],
+        ax.set(xticks=range(len(variants)),
+               xticklabels=["short PSD window", "resampled PSD", "noise", "missing rear"],
                yticks=range(len(names)), yticklabels=[n.replace("_", " ") for n in names],
                title=f"{vehicle} · {entry['test_traversals']:,} held-out passes")
         ax.tick_params(axis="x", labelrotation=35, labelsize=8)

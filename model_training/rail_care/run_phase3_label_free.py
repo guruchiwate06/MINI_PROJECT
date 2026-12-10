@@ -24,6 +24,7 @@ BOOTSTRAPS = 299
 MARGIN = timedelta(days=7)
 BAND_NAMES = tuple(f"band_{i}" for i in range(5))
 VARIANTS = ("short_windows", "resampled", "noise", "missing_rear")
+SPECTRUM_ONLY = {"short_windows", "resampled"}
 
 
 def feature_vector(row, variant=None):
@@ -172,6 +173,10 @@ def split_result(x, variants, dates, train, test, speed, has_amplitude=True):
     for variant, array in variants.items():
         alt_scores = scorer(array[test])
         for method, values in scores.items():
+            if method == "robust_amplitude" and variant in SPECTRUM_ONLY:
+                # These variants replace spectral descriptors only. Agreement on
+                # unchanged amplitude would be a property of the test setup.
+                continue
             shifted = alt_scores[method]
             reports[method]["variants"][variant] = {
                 **rank_agreement(values, shifted),

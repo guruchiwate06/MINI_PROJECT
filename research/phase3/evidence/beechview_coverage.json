@@ -1,0 +1,49 @@
+{
+  "closure_service_boundary": "20160327",
+  "counts": [
+    {
+      "after_reopening": 0,
+      "before": 4688,
+      "closed": 279,
+      "scope": "all_regions",
+      "vehicle": "LRV4306"
+    },
+    {
+      "after_reopening": 0,
+      "before": 515,
+      "closed": 9,
+      "scope": "region4",
+      "vehicle": "LRV4306"
+    },
+    {
+      "after_reopening": 0,
+      "before": 906,
+      "closed": 367,
+      "scope": "all_regions",
+      "vehicle": "LRV4313"
+    },
+    {
+      "after_reopening": 0,
+      "before": 58,
+      "closed": 5,
+      "scope": "region4",
+      "vehicle": "LRV4313"
+    }
+  ],
+  "level1_eligible": 6240,
+  "level3_eligible": 0,
+  "numeric_qc_batches": 64,
+  "numeric_qc_checkpoint_tree_sha256": "475c63a7215a1e76ff750d510fe5a072e627d793fbcd0ca85fc287ece3bb1b60",
+  "numeric_review": 78,
+  "phase2_candidates": 6873,
+  "published_date_max": "20160519",
+  "published_date_min": "20131121",
+  "publisher_archive_bytes": 138788359897,
+  "publisher_archive_md5": "4162d8050b97c3b0a9618676d87e2e6e",
+  "publisher_manifest_sha256": "d0eee890b4b88711bedbbf2f51b15ea57551fe5ba0b019a85aabe706f83b176a",
+  "region4_level1": 587,
+  "reopening_service_boundary": "20160925",
+  "scope": "Date availability only. Region and date do not establish observed project-track exposure.",
+  "source_phase2_commit": "b64f0de7080cd267a5e036ad8dd28330a365a0e1",
+  "structural_exclusions": 555
+}

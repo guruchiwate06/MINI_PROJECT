@@ -43,6 +43,17 @@ def verify(root):
         "possible_directional_geometry": expected - region4,
     }
     check(sum(by_vehicle.values()) == expected, "Phase II vehicle counts")
+    schedule_path = root / "schedule_register.json"
+    if schedule_path.is_file():
+        schedule = read(schedule_path)
+        reference = audit["tally_reconciliation"]
+        check(schedule["raw_rows"] == reference["raw_csv_rows"]
+              and schedule["distinct_schedule_records"] == reference["exact_stripped_unique_rows"]
+              and sum(schedule["status_counts"].values()) == schedule["distinct_schedule_records"],
+              "Schedule dispositions")
+        check(schedule["source_sha256"] == audit["inputs"]["track_logs_csv_sha256"]
+              and schedule["eligible_completed_work_rows"] == schedule["eligible_negative_windows"] == 0,
+              "Schedule provenance and outcome gate")
     coverage_path = root / "beechview_coverage.json"
     if coverage_path.is_file():
         coverage = read(coverage_path)

@@ -1,6 +1,6 @@
 # Maintenance evidence register
 
-The [schedule screen](../../model_training/rail_care/run_phase3_schedule_register.py) assigns each distinct seven-field row a stable SHA-256 and preserves its source data-row ordinals and specific review flags. The record-level matrix stays private. Its aggregate separates record ambiguity from the shared execution, linkage and follow-up gaps.
+The [schedule screen](../../model_training/rail_care/run_phase3_schedule_register.py) assigns each distinct seven-field row a stable SHA-256 and preserves its source data-row ordinals and specific review flags. The record-level matrix stays private. Of 180 distinct schedule records, 47 have at least one additional ambiguity or scope flag and 133 have only the common unverifiable-outcome status. Every record lacks independently verified execution, linkage and follow-up. For comparison, Phase II assigned each row to the first applicable crosswalk category. [Per-record screen aggregate](evidence/schedule_register.json)
 
 | Source | Disposition | Verified evidence | Unresolved requirement |
 | --- | --- | --- | --- |

@@ -1,0 +1,9 @@
+asset,source,caption,uncertainty
+Fig1,build_figures.py synthetic illustration,"Referral evaluation on an illustrative corridor. Window scores are reduced to a chainage grid. Three referrals then undergo one-to-one matching.","Illustrative geometry; no measurements"
+Fig2,tables/ap_recovery_arms.csv,"Window average precision versus mean recovered sites per list for 25 archived arms at one pass three referrals and 5 m tolerance. Highest AP ranks tenth for recovery.","Arms share test units and predictions"
+Fig3,tables/primary_workload.csv,"Greedy and exact selection counts on six rules at the primary workload.","81 repeated opportunities from nine sites"
+Fig4,tables/budget_tolerance.csv | tables/origin_sensitivity.csv,"Sensitivity at fixed 5 m candidate spacing and at ten alternate offsets; budgets and matching tolerance as marked.","Paired reused sites; descriptive"
+Fig5,tables/citef_paired.csv,"Broadband and 24–34 mm target-to-flank ratios within CITEF runs and selected intervals.","Paired observations; flank labels unknown"
+Fig6,tables/dr_train_cohort.csv,"Canonical archive eligibility and spatial support.","Enumeration counts"
+Fig7,tables/duplicate_split_crossings.csv,"Known duplicate pairs crossing partitions. Diamonds indicate means and lines the 5th–95th percentiles over 500 draws.","Simulation distributions of a fixed known set"
+Fig8,evidence/FINAL_EVIDENCE_MANIFEST.json,"Rail-VIVID site recovery; CITEF selected interval contrast; DR-Train archive and ranking audit.","Study-level scope rather than confidence intervals"

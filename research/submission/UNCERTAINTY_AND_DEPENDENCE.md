@@ -1,0 +1,7 @@
+# Uncertainty and dependence
+
+Each site contributes nine fit/traversal opportunities. Sites share one corridor, test traversal IDs repeat across different spatial sectors, model fits share training data and prediction inputs, and sites may be spatially dependent. A retrospective site-deletion range is an observed-sample influence result. It is not a confidence interval. The one-corridor sample has no identified between-corridor variance and no defensible external effect precision.
+
+The CITEF eight paired contrasts reuse two selected intervals and four traversals on one line. Report paired values and the scope of selection. DR-Train date-block intervals describe conditional variation among observed dates and models. The duplicate split study's percentile bars describe variation over seeded partitions of fixed records. They do not quantify physical acquisition uncertainty. The 1,000-shuffle mean describes an archived control and uses the same physical sites. Simulated layouts test mathematical and scoring assumptions.
+
+For a prospective study, choose the primary estimand as an equal-corridor average of matched paired recovery differences at fixed effort, register effect size and recruitment before labels are unsealed, and use an independent corridor sampling unit. A pilot corridor can test feasibility, interval matching and survey completeness. It cannot estimate the between-corridor distribution. [Prospective specification](../phase4/INDEPENDENT_BENCHMARK_PROTOCOL.md)

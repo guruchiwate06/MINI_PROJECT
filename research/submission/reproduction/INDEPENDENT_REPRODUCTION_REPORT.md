@@ -1,0 +1,9 @@
+# Independent reproduction challenge
+
+**Archived prediction replay passed on the RTX 5070.** A detached clean tree at the Phase IV pin loaded 27/27 scoped archived validation/test pairs and verified the frozen split and prediction fingerprints before scoring. The 68.236 s CPU run regenerated the 192-row spatial summary, 1,728-row per-site table and 24-row speed-direction table byte for byte. There were zero string or numerical differences. Python 3.11.17, NumPy 2.4.6, pandas 3.1.1 and SciPy 1.17.1 ran with one thread for OMP, OpenBLAS and MKL. [Replay evidence and hashes](../evidence/RTX_ARCHIVED_PREDICTION_REPLAY.json)
+
+The regenerated protocol JSON differed in runner fingerprint and byte-level line endings. The historical runner SHA equals the source at Git LF. The replay runner SHA equals the same source with CRLF in the Windows tree. Both were independently recomputed. Input fingerprint fields and scientific protocol values agreed. No models were retrained; inputs and detailed work directories stayed on the execution host.
+
+**Public replay.** The stand-alone clean clone test summary documents the commit, checked outputs, timing and version information. The publication tests recompute manuscript tables and independently enumerate selection and matching, regenerate figures and verify native editable equations and table structure. [Test summary](test_summary.json) · [Commands](REPRODUCTION_COMMANDS.md)
+
+**Prior raw measurements.** The Phase IV duplicate check reopened 420 pinned MAT members, including all 175 paired channels and all GPS comparisons. CITEF physical checks belong to their earlier measured wavelength run. Phase V recomputes all paired CITEF contrasts from the archived aggregates. Original camera attribution and complete raw-to-prediction reproduction remain constrained by 32 missing legacy prediction bundles and unverified camera lineage. [Reproduction levels](REPRODUCTION_LIMITATIONS.md)

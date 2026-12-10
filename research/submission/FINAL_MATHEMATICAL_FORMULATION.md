@@ -1,0 +1,11 @@
+# Mathematical formulation
+
+Let c index a directional corridor and t an observed traversal. Chainage x is in metres. Let xᵢ = o+iΔ be a point on the fixed grid, S the intersection of valid observed support for the comparison, and T the set of distinct documented targets admitted in S. For window w, a frozen score function f(w,t) is aggregated within common support and then transformed by a fixed rule to sᵢ. The historical local adjustment and moving average use identical eligible sites. Nominal Δ=5 m and o=0.
+
+For candidate selection choose zᵢ∈{0,1}. Constrain Σzᵢ≤K and zᵢ+zⱼ≤1 whenever |xᵢ−xⱼ|≤d. Exact additive selection maximizes lexicographically (Σzᵢ, Σsᵢzᵢ) and prefers the earliest ordered index tuple in case of a tie at equal objective. Greedy ranks by decreasing score and then increasing chainage. Its realized size can be smaller than the feasible maximum.
+
+For evaluation with frozen referrals R, define E={(r,t)∈R×T: |r−t|≤τ}. Optimize binary matching variables mᵣₜ only on E with degree ≤1 at both ends. Maximize (Σmᵣₜ, −Σ|r−t|mᵣₜ) lexicographically. Then H=Σmᵣₜ, recovery H/|T| and efficiency H/|R|. Mean localization error is defined among matched pairs as Σ|r−t|mᵣₜ/H. Ratios are undefined when their denominators are zero. The fixed-workload comparison reports the eligible route, K, realized list size and H. Unmatched targets and unmatched referrals are distinct counts. Unknown noninventoried locations cannot be inferred as negative by absence.
+
+An outcome-informed upper bound maximizes H over feasible R on the same observed grid, then computes matching with T. It can be useful for checking whether geometry limits attainable recovery. It uses T before selecting locations and is a nondeployable oracle. For measured tolerance bounds u, conservative admissible edges satisfy |r−t|+uᵣ+uₜ≤τ and possible edges satisfy max(0,|r−t|−uᵣ−uₜ)≤τ. Their maximum cardinalities bound the realized recovery under the stated coordinate uncertainty.
+
+The historical primary uses one traversal, K=3, d=20 m and τ=5 m. The independent masked corridor scorer is a prospective protocol with documented survey coverage. The mathematics reuses location matching and interval scheduling. [Algorithm and tests](ALGORITHM_SPECIFICATION.md) · [Original code](../../model_training/rail_care/referral_selection.py)

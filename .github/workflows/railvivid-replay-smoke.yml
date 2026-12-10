@@ -2,7 +2,7 @@ name: Rail-VIVID replay smoke
 
 on:
   push:
-    branches: [research/rail-bench, research/rail-bench-phase2, research/rail-bench-phase3, research/rail-bench-phase4]
+    branches: [research/rail-bench, research/rail-bench-phase2, research/rail-bench-phase3, research/rail-bench-phase4, research/rail-bench-submission]
     paths:
       - '.github/workflows/railvivid-replay-smoke.yml'
       - 'model_training/rail_care/**'
@@ -11,6 +11,7 @@ on:
       - 'research/phase2/**'
       - 'research/phase3/**'
       - 'research/phase4/**'
+      - 'research/submission/**'
   workflow_dispatch:
 
 permissions:
@@ -24,6 +25,7 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
+          fetch-depth: ${{ github.ref_name == 'research/rail-bench-submission' && '0' || '1' }}
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065b
         with:
           python-version: '3.11'
@@ -37,12 +39,12 @@ jobs:
       - name: Check synthetic scorer and selectors
         run: python -m unittest discover -s model_training/rail_care -p test_referral_selection.py
       - name: Verify Phase II publication artifacts
-        if: github.ref_name == 'research/rail-bench-phase2' || github.ref_name == 'research/rail-bench-phase4'
+        if: contains(fromJSON('["research/rail-bench-phase2","research/rail-bench-phase4","research/rail-bench-submission"]'), github.ref_name)
         run: |
           python research/phase2/summarize_evidence.py
           python -m unittest discover -s model_training/rail_care -p test_phase2_uncertainty.py
       - name: Verify Phase III public evidence and synthetic fixtures
-        if: github.ref_name == 'research/rail-bench-phase3' || github.ref_name == 'research/rail-bench-phase4'
+        if: contains(fromJSON('["research/rail-bench-phase3","research/rail-bench-phase4","research/rail-bench-submission"]'), github.ref_name)
         env:
           OMP_NUM_THREADS: '1'
           OPENBLAS_NUM_THREADS: '1'
@@ -52,7 +54,13 @@ jobs:
           python research/phase3/summarize_phase3.py --output "$RUNNER_TEMP/phase3"
           python -m unittest discover -s model_training/rail_care -p 'test_phase3*.py' -v
       - name: Check Phase IV fixtures and published aggregate replay
-        if: github.ref_name == 'research/rail-bench-phase4'
+        if: github.ref_name == 'research/rail-bench-phase4' || github.ref_name == 'research/rail-bench-submission'
         run: |
           python -m unittest discover -s model_training/rail_care -p 'test_phase4*.py' -v
           python research/phase4/replay_statistics.py --check
+      - name: Verify submission evidence and regenerate documents in scratch space
+        if: github.ref_name == 'research/rail-bench-submission'
+        run: |
+          python -m pip install python-docx==1.2.0
+          python research/submission/reproduction/verify_evidence.py --check
+          python -m unittest discover -s research/submission/reproduction -p 'test_submission.py' -v

@@ -1,0 +1,6 @@
+policy,mean,p05,p95
+acquisition_and_decoded_component,0.0,0.0,0.0
+calendar_date,11.22,0.0,34.0
+exclude_implicated,0.0,0.0,0.0
+random_traversal,11.19,7.0,16.0
+vehicle_date_sequence_pair,11.078,0.0,23.0

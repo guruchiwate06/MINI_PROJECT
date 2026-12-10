@@ -1,0 +1,46 @@
+{
+  "counts": {
+    "distinct_decoded_gps": 0,
+    "distinct_gps_sha256": 35,
+    "distinct_mat_sha256": 175,
+    "same_byte_order": 175,
+    "same_decoded_array": 175,
+    "same_length": 175,
+    "same_native_type": 175,
+    "same_shape": 175,
+    "same_values_in_sample_order": 175,
+    "traversals_with_equal_channel_lengths": 70,
+    "verified_all_channel_pairs": 35,
+    "verified_pairs_different_acquisition_group": 34,
+    "verified_pairs_different_dates": 34
+  },
+  "cpu_seconds": 8.546875,
+  "dependencies": {
+    "h5py": "3.14.0",
+    "numpy": "2.4.6",
+    "python": "3.11.17",
+    "scipy": "1.17.1"
+  },
+  "phase3_feature_aggregate_sha256": "8e0cb24d19fd3bf93d21c086f59318515f0cde215188dd8d93fc6ca4d93adc6a",
+  "publisher_archive_md5": "4162d8050b97c3b0a9618676d87e2e6e",
+  "publisher_manifest_sha256": "d0eee890b4b88711bedbbf2f51b15ea57551fe5ba0b019a85aabe706f83b176a",
+  "scope": "Targeted independent readback of Phase III candidates. It does not rescreen the whole archive for new exact matches.",
+  "script_sha256": "e437ebd8f7132d1f5b69cb72cf444ba21218f109f3864f76e19b8a5d174779e2",
+  "source_phase3_commit": "4be03cf83b626b8adde3e40354f49c0e1fd1948c",
+  "timing_subset": {
+    "LRV4306": {
+      "n": 70,
+      "p05_p50_p95_samples_per_gps_second": [
+        1651.6144407509523,
+        1651.618587564359,
+        1651.6444398315346
+      ]
+    }
+  },
+  "wall_seconds": 32.346022300000186,
+  "work": {
+    "channels_compared": 175,
+    "compressed_bytes": 806632005,
+    "pairs_compared": 35
+  }
+}

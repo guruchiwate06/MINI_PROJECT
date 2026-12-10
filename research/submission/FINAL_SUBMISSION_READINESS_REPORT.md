@@ -13,7 +13,7 @@
 9. **Reproduction.** Public clean checkout, prior targeted raw-read checks and fresh RTX archived-score replay are documented at their respective evidence levels. [Report](reproduction/INDEPENDENT_REPRODUCTION_REPORT.md)
 10. **Main manuscript.** [Reviewed edit source](manuscript/BEYOND_AVERAGE_PRECISION.md).
 11. **Supplement.** [Reviewed edit source](supplement/TECHNICAL_SUPPLEMENT.md).
-12. **Document files.** Main [PDF](manuscript/BEYOND_AVERAGE_PRECISION.pdf), [Word](manuscript/BEYOND_AVERAGE_PRECISION.docx), [LaTeX](manuscript/BEYOND_AVERAGE_PRECISION.tex). Supplement [PDF](supplement/TECHNICAL_SUPPLEMENT.pdf), [Word](supplement/TECHNICAL_SUPPLEMENT.docx), [LaTeX](supplement/TECHNICAL_SUPPLEMENT.tex). [Output hashes](evidence/DELIVERY_MANIFEST.json)
+12. **Document files.** Main [PDF](manuscript/BEYOND_AVERAGE_PRECISION.pdf), [Word](manuscript/BEYOND_AVERAGE_PRECISION.docx), [LaTeX](manuscript/BEYOND_AVERAGE_PRECISION.tex). Supplement [PDF](supplement/TECHNICAL_SUPPLEMENT.pdf), [Word](supplement/TECHNICAL_SUPPLEMENT.docx), [LaTeX](supplement/TECHNICAL_SUPPLEMENT.tex). [Page verification](reproduction/DOCUMENT_VERIFICATION.md) · [Output hashes](evidence/DELIVERY_MANIFEST.json)
 13. **Figures and tables.** Eight vector and raster figure sets and ten verified editable numeric tables. [Inventory](FIGURE_AND_TABLE_INDEX.md)
 14. **Bibliography.** [Verified BibTeX](references/VERIFIED_REFERENCES.bib) · [Prior-work matrix](references/RELATED_WORK_COMPARISON.csv)
 15. **Journal requirements.** Official author instructions checked December 10, 2026. [Author requirements](journal_requirements/JOURNAL_REQUIREMENTS.md) · [Checklist](journal_requirements/SUBMISSION_CHECKLIST.md)
@@ -23,5 +23,5 @@
 19. **Remaining blockers.** Blind external replication, completed maintenance/work-order crosswalk and follow-up, DAQ/GPS timing and calibration, camera attribution and missing arrays. [Limitations](reproduction/REPRODUCTION_LIMITATIONS.md)
 20. **Human actions.** Approve author information, declarations, target journal and potential submissions. Use the verified contact routes for records, replication and camera review after approval. [Action register](external_data_requests/HUMAN_ACTION_REGISTER.md)
 21. **Tests.** [Observed passing/failing checks and versions](reproduction/test_summary.json).
-22. **GitHub CI.** [Submission branch CI](https://github.com/guruchiwate06/MINI_PROJECT/actions?query=branch%3Aresearch%2Frail-bench-submission).
+22. **GitHub CI.** [Passing initial package CI](https://github.com/guruchiwate06/MINI_PROJECT/actions/runs/48565101957) · [Submission branch CI](https://github.com/guruchiwate06/MINI_PROJECT/actions?query=branch%3Aresearch%2Frail-bench-submission).
 23. **Release posture.** Existing conference papers and branches are preserved. The published files are manuscript drafts and reproducibility artifacts. Author approval, journal upload and external communications remain with the team.

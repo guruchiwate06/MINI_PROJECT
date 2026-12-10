@@ -113,7 +113,7 @@ def docx_equation(doc, key):
     paragraph._p.append(equation)
 
 
-def new_document():
+def new_document(appendix):
     doc = Document()
     section = doc.sections[0]
     section.top_margin = section.bottom_margin = Inches(.78)
@@ -127,9 +127,9 @@ def new_document():
                 for key in ("asciiTheme", "hAnsiTheme", "eastAsiaTheme", "cstheme"):
                     fonts.attrib.pop(qn(f"w:{key}"), None)
     normal = doc.styles["Normal"]
-    normal.font.size = Pt(11)
-    normal.paragraph_format.line_spacing = 1.13
-    normal.paragraph_format.space_after = Pt(6)
+    normal.font.size = Pt(11 if appendix else 10.5)
+    normal.paragraph_format.line_spacing = 1.13 if appendix else 1.1
+    normal.paragraph_format.space_after = Pt(6 if appendix else 5)
     for name, size, before in (("Title", 19, 0), ("Subtitle", 12, 0), ("Heading 1", 14, 11),
                                ("Heading 2", 11, 9), ("Caption", 10, 4)):
         style = doc.styles[name]
@@ -183,7 +183,7 @@ def docx_table(doc):
 
 
 def build_word(text, output, appendix=False, figure_root=HERE / "figures"):
-    doc = new_document()
+    doc = new_document(appendix)
     count = 0
     for kind, content in tokens(text):
         if kind in {"title", "subtitle"}:

@@ -108,10 +108,10 @@
     "sha256": "65fe1259f5ab27f19bcfd1ef2605b346cb0ea572854304d03dfcdbed0f70a295"
   },
   {
-    "bytes": 846157,
+    "bytes": 846199,
     "newline_policy": "raw",
     "path": "manuscript/BEYOND_AVERAGE_PRECISION.docx",
-    "sha256": "1551bb5d48e5e3ee27cbfbd3804f3e3b245e9a34117367c02ba94df21d0bee03"
+    "sha256": "d8885b5a26e42d786596301890ec980ccf0ba1e0c25b0e0fbbbffcb6a72a2006"
   },
   {
     "bytes": 13974,
@@ -120,28 +120,28 @@
     "sha256": "50c10ee722a9a0dda9cedf8d033c27ae4d895a73d0f4da58eca23deb5d80492e"
   },
   {
-    "bytes": 414206,
+    "bytes": 411453,
     "newline_policy": "raw",
     "path": "manuscript/BEYOND_AVERAGE_PRECISION.pdf",
-    "sha256": "3e4b96766aa3245dd1b914cd96e91b1b54772ac12e86ea4d1ca30d2b61428101"
+    "sha256": "58c04eb5a7e025a3d8452d55a61219272b4fe856b3ebab333e9adde1ec0bed33"
   },
   {
-    "bytes": 19043,
+    "bytes": 19118,
     "newline_policy": "LF",
     "path": "manuscript/BEYOND_AVERAGE_PRECISION.tex",
-    "sha256": "aa5ab732796f43fcfeea24d806502261b8366877ffaf908e8ea0515a4d8cc030"
+    "sha256": "44619cd79f9ccd8e9e4c79000d6039a9e09ce67497311fd52ef3ad47336eaf0c"
   },
   {
-    "bytes": 4381,
+    "bytes": 4449,
     "newline_policy": "LF",
     "path": "references/VERIFIED_REFERENCES.bib",
-    "sha256": "114d4e20745950989c066bcde31ab9e58234c1f169484cc1feab4e432c78427f"
+    "sha256": "76e59b2373aec60f33b84a3a66bd8866eef1958cd3780500bad8be51930edd14"
   },
   {
     "bytes": 779338,
     "newline_policy": "raw",
     "path": "supplement/TECHNICAL_SUPPLEMENT.docx",
-    "sha256": "2c7c6f37ed6abb420553391d91f93c8ded590d7047d7ee65248df85de7632616"
+    "sha256": "0dd4efcb574a2671662e8cd6d80f49ad9947a6d74224b35b736fd68bef2f094b"
   },
   {
     "bytes": 10751,
@@ -153,7 +153,7 @@
     "bytes": 414702,
     "newline_policy": "raw",
     "path": "supplement/TECHNICAL_SUPPLEMENT.pdf",
-    "sha256": "16fc538035b4d869d4ba3d24a16e59a645fc12281f69f92037278cc39d99c042"
+    "sha256": "bf39590756081e5ae9457bc85e5fd01252bdde5f8891dd78575572e3af072d1b"
   },
   {
     "bytes": 12597,

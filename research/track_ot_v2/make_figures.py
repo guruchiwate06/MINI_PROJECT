@@ -12,6 +12,7 @@ import pandas as pd
 
 
 LABELS = {
+    "archive_blend_local_then_smooth": "Local, then smoothed RF + TCN",
     "archive_blend_local_mean": "Local RF + TCN",
     "archive_blend_moving_average": "Smoothed RF + TCN",
     "archive_blend": "RF + TCN",
@@ -23,8 +24,11 @@ COLORS = ("#213D5C", "#087E83", "#A55928", "#686D73")
 
 
 def save(fig, output, name):
-    for extension in ("png", "svg"):
-        fig.savefig(output / f"{name}.{extension}", bbox_inches="tight", dpi=320)
+    fig.savefig(output / f"{name}.png", bbox_inches="tight", dpi=320)
+    svg = output / f"{name}.svg"
+    fig.savefig(svg, bbox_inches="tight", metadata={"Date": None})
+    lines = svg.read_text(encoding="utf-8").splitlines()
+    svg.write_text("\n".join(line.rstrip() for line in lines) + "\n", encoding="utf-8")
     plt.close(fig)
 
 
@@ -38,7 +42,7 @@ def plot(results, output):
                             & summary.passes.eq(1) & summary.tolerance_m.eq(5)]
     primary = same_grid.loc[same_grid.budget.eq(3)].pivot(index="arm", columns="selector", values="hits")
     primary = primary.loc[list(names)]
-    fig, ax = plt.subplots(figsize=(6.7, 3.4), layout="constrained")
+    fig, ax = plt.subplots(figsize=(7.0, 3.6), layout="constrained")
     y = np.arange(len(primary))
     ax.barh(y - 0.16, primary.greedy, 0.3, color=COLORS[0], label="Greedy")
     ax.barh(y + 0.16, primary.exact, 0.3, color=COLORS[1], label="Exact additive")
@@ -50,15 +54,17 @@ def plot(results, output):
     ax.set_axisbelow(True)
     for bars in ax.containers:
         ax.bar_label(bars, fontsize=8, padding=3)
-    ax.legend(loc="lower right", frameon=False)
+    ax.legend(loc="lower right", bbox_to_anchor=(1, 1), ncols=2, frameon=False, fontsize=8)
     save(fig, output, "primary_site_recovery")
 
     fig, axes = plt.subplots(1, 2, figsize=(7.1, 2.8), sharey=True, layout="constrained")
     for axis, selector in zip(axes, ("greedy", "exact"), strict=True):
-        for i, arm in enumerate(("archive_blend_local_mean", "archive_blend_moving_average", challenger)):
+        compared = ("archive_blend_local_mean", "archive_blend_moving_average", challenger,
+                    "archive_blend_local_then_smooth")
+        for i, arm in enumerate(compared):
             rows = same_grid.loc[same_grid.selector.eq(selector) & same_grid.arm.eq(arm)].sort_values("budget")
-            axis.plot(rows.budget, rows.hits, marker=("o", "s", "^")[i], color=COLORS[i],
-                      label=names[arm], linewidth=1.4, linestyle=("-", "--", "-.")[i])
+            axis.plot(rows.budget, rows.hits, marker=("o", "s", "^", "D")[i], color=COLORS[i],
+                      label=names[arm], linewidth=1.4, linestyle=("-", "--", "-.", ":")[i])
         axis.set_title("Greedy" if selector == "greedy" else "Exact additive")
         axis.set_xticks([1, 2, 3, 5, 10])
         axis.set_xlabel("Referrals per traversal")
@@ -89,5 +95,6 @@ if __name__ == "__main__":
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
     plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 9,
-                         "axes.spines.right": False, "axes.spines.top": False, "svg.fonttype": "none"})
+                         "axes.spines.right": False, "axes.spines.top": False,
+                         "svg.fonttype": "none", "svg.hashsalt": "rail-vivid-v2"})
     plot(args.results, args.output)

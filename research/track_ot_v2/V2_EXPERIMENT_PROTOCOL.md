@@ -17,11 +17,14 @@ The secondary sweep varies budgets 1, 2, 3, 5 and 10, tolerances 5, 10 and 15 m,
 Use the official CUDA environment verified on the designated laptop. Required repository paths are `model_training/rail_care/run_track_ot_v2.py`, the neighboring configuration and the pinned archive protocol. Use the original artifact directory for manifests, verified features and archived predictions. A separate waveform root supplies the reconstructed arrays and `waveform_lineage.json`. Both roots stay on the designated laptop.
 
 ```powershell
+python model_training/rail_care/prepare_v2_acceleration.py --raw <raw-Rail-VIVID> --prepared <archive>/railvivid_v1 --output <waveforms>
 python -u model_training/rail_care/run_track_ot_v2.py --artifacts <archive> --waveforms <waveforms> --part validation --output <development> --checkpoints <checkpoints>
 python -u model_training/rail_care/run_track_ot_v2.py --artifacts <archive> --waveforms <waveforms> --part test --development <development> --output <held-out> --checkpoints <checkpoints>
 ```
 
 Rerunning a development job uses a fresh output directory and the same private checkpoint directory. A matching completed epoch is reused. Report differences in sample or artifact hashes as a lineage failure before drawing comparisons. Keep per-window predictions, dimensional sensor arrays and checkpoints local. Publish aggregate tables and a checksum manifest.
+
+The verification host used Python 3.11.17 with PyTorch 2.11.0+cu128 and CUDA capability 12.0. The reconstruction command independently restored all 9,401,255 rows from the recorded source files on the RTX laptop. Its acceleration array fingerprints match the historical preparation manifest. Preserve the original development lineage JSON byte representation for any inspection of the published lock.
 
 ## Interpretation
 

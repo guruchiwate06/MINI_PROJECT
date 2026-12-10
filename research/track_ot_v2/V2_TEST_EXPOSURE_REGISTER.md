@@ -11,3 +11,5 @@
 | Independent physical targets | No new qualifying corridor supplied | Independent confirmation remains open |
 
 Code for the first fixed ladder was pushed at `a8c998b667fdb6bba811bd717680af66fb3d5029`. The development process verifies and reads only outer validation prediction files. The shared metadata file contains multiple partition labels, and the development runner filters it to the fitting and target partitions. The held-out runner verifies the completed development outputs and temporal checkpoint digests before opening archived test predictions. The operation is an auditable replay, with no claim that historic test results were unknown.
+
+The RTX development run locked `v2_confidence_gate_smooth` before the held-out replay on December 10, 2026. The 51-arm test replay ran once and completed from 21:59:34 to 22:04:29 IST. The experiment registry includes the supplementary feature sensitivity check as validation-only, outside the frozen primary selection. [Development lock](evidence/development/freeze.json) · [Held-out provenance](evidence/heldout/heldout.json)

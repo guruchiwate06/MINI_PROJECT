@@ -68,6 +68,14 @@ class ProtocolTests(unittest.TestCase):
         for row in result["counts"]:
             self.assertEqual([row[key] for key in ("before", "closed", "after_reopening")], [1, 2, 1])
 
+    def test_duplicates_quarantined_across_acquisition_days(self):
+        base = {"decoded_hash": "same", "duplicate_signature": None}
+        rows = [{"channels": {"mount": base}, "identity": ["LRV4313", "20300101"]},
+                {"channels": {"mount": base}, "identity": ["LRV4313", "20300201"]},
+                {"channels": {"mount": {**base, "decoded_hash": "other"}},
+                 "identity": ["LRV4313", "20300202"]}]
+        self.assertEqual(benchmark.exclude_duplicates(rows), {0, 1})
+
     def test_synthetic_end_to_end_aggregate(self):
         rng = np.random.default_rng(23)
         rows = []

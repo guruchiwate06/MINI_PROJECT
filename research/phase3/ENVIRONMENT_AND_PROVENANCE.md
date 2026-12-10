@@ -12,11 +12,13 @@
 | Phase II numeric summary SHA-256 | `762210d136188707d67778869884bbf8b59fdc8fb21aac9899312d11ba44c6bb` |
 | Laptop GPU | NVIDIA GeForce RTX 5070 Laptop GPU, driver 617.71, 8,151 MiB VRAM |
 | Python environment | Python 3.11.17, NumPy 2.4.6, SciPy 1.17.1, h5py 3.14.0, pandas 3.1.1, scikit-learn 1.9.1, statsmodels 0.15.0, TensorFlow 2.21.0, Keras 3.15.1, Matplotlib 3.11.2, joblib 1.6.0 |
-| PyTorch and CUDA | PyTorch absent in `dl_venv`. Feature extraction and ranking use CPU with one BLAS/OMP thread. |
+| PyTorch and CUDA | PyTorch absent in `dl_venv`. NVIDIA reports CUDA UMD 13.4. Feature extraction and ranking use CPU with one BLAS/OMP thread. |
 | Scratch available at preflight | 196,943,020,032 bytes on E: (exFAT) and 149,354,500,096 bytes on C: (NTFS) |
 
 The laptop checked the read-only rebuilt archive's size and modification time against the Phase II checkpoint context. The publisher MD5 comes from the persisted archive readback. The runner parses the ZIP directory and verifies consumed payloads with Phase II SHA-256 and ZIP CRC. It reconciles complete identity sets and recomputes published QC counts from all 64 private batches. The preflight found zero active research or download processes. Six prior research scheduled tasks were disabled. Phase III uses a separate worktree.
 
 Feature checkpoints and publisher member rows stay outside the worktree. The pilot wrote 16.5 MB including the roughly 15 MB cohort manifest. Projected aggregate private output was roughly 0.3 GB. The extraction reserves 2 GiB of scratch space.
+
+The first four steady batches took 25.5 s per 40 traversals. A point sample measured 257 MiB worker RAM and 0% GPU utilization at 200 processed. Three later two-second E: read-throughput samples ranged from 34.6 to 45.4 MiB/s. The logical disk busy-time counter returned values over 100, so the usable measurement is the throughput rather than a physical fraction of busy time.
 
 [Zenodo release](https://zenodo.org/records/5816232) · [Archive recovery evidence](../../model_training/rail_care/evidence/dr_train_phase2_archive/) · [Pilot data](evidence/waveform_pilot.json)

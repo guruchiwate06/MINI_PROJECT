@@ -1,11 +1,17 @@
 """Synthetic checks for the Phase III waveform and eligibility code."""
 
+import hashlib
+from io import BytesIO
 import unittest
+from zipfile import ZipFile
 
 import numpy as np
+from scipy.io import savemat
 from scipy.spatial import cKDTree
 
-from run_phase3_waveforms import features, gps_support, representative, waveform_fingerprints, xy
+from run_phase3_waveforms import (
+    checked_read, features, gps_support, representative, waveform_fingerprints, xy,
+)
 
 
 class WaveformTests(unittest.TestCase):
@@ -27,6 +33,20 @@ class WaveformTests(unittest.TestCase):
         exact, signature = waveform_fingerprints(x)
         self.assertEqual(exact, waveform_fingerprints(x.astype(">f8"))[0])
         self.assertEqual(signature, waveform_fingerprints(x * 4 + 1)[1])
+
+    def test_archive_payload_must_match_checkpoint_digest(self):
+        waveform = np.arange(256)
+        payload = BytesIO()
+        savemat(payload, {"save_var": waveform})
+        data = payload.getvalue()
+        archive = BytesIO()
+        with ZipFile(archive, "w") as writer:
+            writer.writestr("synthetic.mat", data)
+        with ZipFile(archive) as reader:
+            good = {"payload_sha256": hashlib.sha256(data).hexdigest()}
+            np.testing.assert_array_equal(checked_read(reader, "synthetic.mat", good, "save_var").ravel(), waveform)
+            with self.assertRaisesRegex(ValueError, "fingerprint"):
+                checked_read(reader, "synthetic.mat", {"payload_sha256": "0" * 64}, "save_var")
 
     def test_route_eligibility_requires_gps_and_geometry(self):
         count = 61

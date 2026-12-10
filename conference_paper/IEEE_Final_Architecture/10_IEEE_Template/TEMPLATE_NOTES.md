@@ -1,0 +1,7 @@
+# Editable IEEE conference layout
+
+The working source uses IEEE's official conference class, seen in the [IEEE starter hosted by Overleaf](https://www.overleaf.com/latex/templates/ieee-conference-template/grfzhhncsfqn) and distributed via [IEEEtran on CTAN](https://ctan.org/pkg/ieeetran). TeX Live and MiKTeX provide the class. The internal scaffold includes author prompts, generated figures and a factual numeric table. The five-page allocation applies once authors have written the paper. The compiled placeholder preview is a short format check.
+
+From this directory, run `tectonic ieee_author_template.tex` or use a current TeX Live distribution and the conference's required engine. Keep the relative figure/table directories if opening in Overleaf. The default preview shows the editable outline and a compact figure sheet. Change `\layoutpreviewtrue` to `\layoutpreviewfalse` before editing the article to activate the standard in-text IEEE figures and table. Turn on named author information only when the event calls for it. Enable IEEE bibliography commands and remove all placeholder notes after authors have written and cited the actual sections.
+
+The original retained IEEE Word reference remains local under `conference_paper/sources/ieee_conference_reference.docx`, with documented provenance. The supplied LaTeX uses a standard double-column US Letter design. The event's current templates and blind-review instructions take precedence.

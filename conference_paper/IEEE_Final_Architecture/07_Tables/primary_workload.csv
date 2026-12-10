@@ -1,0 +1,7 @@
+code,method,greedy,exact,opportunities
+rf,Random forest,28,28,81
+rf_tcn,RF + TCN,36,36,81
+rf_tcn_local,Local RF + TCN,42,42,81
+rf_tcn_moving_average,Moving-average RF + TCN,41,42,81
+rail_care,RAIL-CARE,28,29,81
+track_ot_full,Full TRACK-OT++,10,14,81

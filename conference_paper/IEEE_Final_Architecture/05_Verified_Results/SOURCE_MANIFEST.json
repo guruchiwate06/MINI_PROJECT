@@ -1,0 +1,154 @@
+{
+  "local_original": {
+    "docx_sha256": "4f75875407bf99df62e5d6e30bfa07a78e0d709476294772a43ddf8c4276ff22",
+    "pdf_pages": 5,
+    "pdf_sha256": "4465d3be7705dfb392e3ebb5e7942c28ed43610bc53e0276a68a2145bc5e40ba",
+    "reference_template_sha256": "8d685c66f1c41392e62d70e5169e3951ea93b6bfff5cac52ed8e5dc88e6240d4",
+    "scope": "Local artifacts inspected and retained outside GitHub package"
+  },
+  "phase4_source": "5ae6e45346c4b93ed34f8560e25f1c6d367dade0",
+  "phase5_final_ci": "https://github.com/guruchiwate06/MINI_PROJECT/actions/runs/48565651038",
+  "phase5_source": "4d4ccacce28f16b77c994435eb9e4f88095e4c90",
+  "source_files": [
+    {
+      "path": "research/submission/tables/ap_recovery_arms.csv",
+      "sha256_lf": "99302ff64df9850e652eb1493c1abe39f1b1d273de4596668bc3fa1c322f1d20",
+      "source_commit": "9fb6c41eb0f32e851567af0dba4ab153d2b713da"
+    },
+    {
+      "path": "research/submission/tables/ap_recovery_sensitivity.csv",
+      "sha256_lf": "07daee49fdac0058652f9402c5604673bf37989ac4c2fee903293f859051a622",
+      "source_commit": "9fb6c41eb0f32e851567af0dba4ab153d2b713da"
+    },
+    {
+      "path": "research/submission/tables/primary_workload.csv",
+      "sha256_lf": "a388f4054c5cf1d1dc7dd023f4a642840111a26217ed0e1c3992fe6afcef8231",
+      "source_commit": "9fb6c41eb0f32e851567af0dba4ab153d2b713da"
+    },
+    {
+      "path": "research/submission/tables/budget_tolerance.csv",
+      "sha256_lf": "881ead979ae4930bf53ffd2e9ec5be9d8c0ea4a56fff474baa70fbb6044e35c7",
+      "source_commit": "9fb6c41eb0f32e851567af0dba4ab153d2b713da"
+    },
+    {
+      "path": "research/submission/tables/origin_sensitivity.csv",
+      "sha256_lf": "77dff00dd548276fab993981f362a6b71daa41cc8c67f3f661b82756453f4b42",
+      "source_commit": "9fb6c41eb0f32e851567af0dba4ab153d2b713da"
+    },
+    {
+      "path": "research/submission/tables/paired_site_influence.csv",
+      "sha256_lf": "6e1d6964ddf0f332a12570c9601365687c6871e3214e2f9ee7b14277c7a00da4",
+      "source_commit": "9fb6c41eb0f32e851567af0dba4ab153d2b713da"
+    },
+    {
+      "path": "research/submission/tables/physical_baselines.csv",
+      "sha256_lf": "bb654c69d479898066bcc6a2386be88822a508e35a571bd36cb55c8ee92eac11",
+      "source_commit": "9fb6c41eb0f32e851567af0dba4ab153d2b713da"
+    },
+    {
+      "path": "research/submission/tables/citef_paired.csv",
+      "sha256_lf": "6b39ef3928944ad8c2e32a15b87d669bccbe1d8c4bc2930067309a0952eb1061",
+      "source_commit": "9fb6c41eb0f32e851567af0dba4ab153d2b713da"
+    },
+    {
+      "path": "research/submission/tables/dr_train_cohort.csv",
+      "sha256_lf": "b839fce0491306f5ab1473a1c1ca91e14b24b59bcc067d09a0d697d85524608f",
+      "source_commit": "9fb6c41eb0f32e851567af0dba4ab153d2b713da"
+    },
+    {
+      "path": "research/submission/tables/duplicate_split_crossings.csv",
+      "sha256_lf": "b1cb140959a5d4bd099620b7b20de4c69349248c686a26dc1efb48eaaedce476",
+      "source_commit": "9fb6c41eb0f32e851567af0dba4ab153d2b713da"
+    },
+    {
+      "path": "research/submission/evidence/RTX_ARCHIVED_PREDICTION_REPLAY.json",
+      "sha256_lf": "cd199ee7c9715e391db55ec0ad44528a5318f17c3b04da4ff3e960a50c34d594",
+      "source_commit": "9fb6c41eb0f32e851567af0dba4ab153d2b713da"
+    },
+    {
+      "path": "research/submission/reproduction/test_summary.json",
+      "sha256_lf": "015a90e7b3eb7433659d578bbbe4eb9f42c2f889f6912e806055eb042d48ee1e",
+      "source_commit": "4d4ccacce28f16b77c994435eb9e4f88095e4c90"
+    },
+    {
+      "path": "research/submission/evidence/FINAL_EVIDENCE_MANIFEST.json",
+      "sha256_lf": "14b40e2dc28fcf6e4e53631646d2038b45297b0d951f0ea01ed0dca97aa88078",
+      "source_commit": "9fb6c41eb0f32e851567af0dba4ab153d2b713da"
+    },
+    {
+      "path": "research/submission/evidence/MANUSCRIPT_NUMBER_PROVENANCE.csv",
+      "sha256_lf": "903e46abe971edd7435ad09e107a6fabb1b1a759358f3cef8f57ef9a38df2ded",
+      "source_commit": "9fb6c41eb0f32e851567af0dba4ab153d2b713da"
+    },
+    {
+      "path": "model_training/followup/rf_complementarity_evidence/summary.csv",
+      "sha256_lf": "7f96c2809772c3b36944a9f78ffbe913917185268420165cafa3f037e0576d29",
+      "source_commit": "58acf8c1ddb3d61cd7c29e10ee4fc945a47a8dfd"
+    },
+    {
+      "path": "model_training/followup/fixed_referral_complementarity_evidence/protocol.json",
+      "sha256_lf": "8589da7ad09da14614fb5b6335ea1258346fc5a9b952f6ecfa285d3bd4ddb1fd",
+      "source_commit": "20c58f2be351b9f48cdad1021fc06bcb21c71dee"
+    },
+    {
+      "path": "model_training/followup/fixed_referral_complementarity_evidence/summary.csv",
+      "sha256_lf": "17bfa73cf0f681dfc438be86eafe8026b2126dc560c17231857f0ac1bc8979ae",
+      "source_commit": "20c58f2be351b9f48cdad1021fc06bcb21c71dee"
+    },
+    {
+      "path": "model_training/followup/fixed_referral_complementarity_replay.py",
+      "sha256_lf": "ca1f6549a5b77b62f7c2d04cb107c66896575a041f18ec907109984d835dabcb",
+      "source_commit": "20c58f2be351b9f48cdad1021fc06bcb21c71dee"
+    },
+    {
+      "path": "model_training/followup/bounded_source/railvivid/repeated.py",
+      "sha256_lf": "556dc8383d0ba981b925f4acc794ea70d78298930f5e6bddc94c7e0897a67905",
+      "source_commit": "7e8b742450200230d72dfc26d9f3d2f2fda2ef50"
+    },
+    {
+      "path": "model_training/followup/bounded_source/railvivid/spatial_consensus.py",
+      "sha256_lf": "3b0dcefeaa7281375fb50f2d42af61de979039b245da113808b3b8b4d7343d4d",
+      "source_commit": "7e8b742450200230d72dfc26d9f3d2f2fda2ef50"
+    },
+    {
+      "path": "model_training/followup/bounded_source/railvivid/events.py",
+      "sha256_lf": "c1f24c6c6872eb41e2cc6553968d16f34f2cd676c4528ef9875d430b1c6f86e2",
+      "source_commit": "7e8b742450200230d72dfc26d9f3d2f2fda2ef50"
+    },
+    {
+      "path": "model_training/rail_care/referral_selection.py",
+      "sha256_lf": "db9221ed946a3a96de75ff83b647c13e14b7f2b1f7853354168b64f56a492aee",
+      "source_commit": "49c615d705733261f81132e59d20f365a68a37fb"
+    },
+    {
+      "path": "model_training/rail_care/run_spatial_benchmark.py",
+      "sha256_lf": "93c7de7c439adcb5e9664085dc28cd8dde036cc3f061a35fc571967279c7e580",
+      "source_commit": "9bdc74aab40587dda511570e8e2393a1e4be075f"
+    },
+    {
+      "path": "model_training/rail_care/evidence/referral_optimization/summary.csv",
+      "sha256_lf": "9f7ea7593a5e32cba47c0ff317ab6f170cfb2c3ea1dbfaf081f8757e09dcd820",
+      "source_commit": "57918da94968dd17588b213db8abad1179f4e0dd"
+    },
+    {
+      "path": "model_training/rail_care/evidence/spatial_benchmark/protocol.json",
+      "sha256_lf": "f2f0b68cc7c35565398269bfbcb76165cd0ff301323ed2419252d8e86f0497f7",
+      "source_commit": "0d65fa9e92887a2af13b55bf4e5d248540d76b5d"
+    },
+    {
+      "path": "research/phase4/evidence/duplicate_verify.json",
+      "sha256_lf": "0927159454f1f8f7f5dea130abab524b5091366d818191bea15df8fa49fa7e4b",
+      "source_commit": "1c5b10c970fa53c6866415a7519e30b78a0ace30"
+    },
+    {
+      "path": "research/phase4/evidence/duplicate_leakage.json",
+      "sha256_lf": "f3c8ae663ca47f34ef169617c40724dd77c01b0451529c89fe1178c041f90766",
+      "source_commit": "1c5b10c970fa53c6866415a7519e30b78a0ace30"
+    },
+    {
+      "path": "research/phase3/generated/eligibility.csv",
+      "sha256_lf": "9ad3bc6c179318512918de6be3737ab67c46df513559d9fbbe9c2b0be820d994",
+      "source_commit": "4be03cf83b626b8adde3e40354f49c0e1fd1948c"
+    }
+  ]
+}

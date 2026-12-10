@@ -1,0 +1,9 @@
+evidence_id,scope,current_status,source_locator,next_evidence
+PAAC_SCHEDULE,Canonical weekly CSV,SCHEDULE_ONLY,https://zenodo.org/records/5816232,Completed work orders and coverage declaration
+DG_TAMP,Denise Glenbury 2014 tamping,EXECUTION_UNVERIFIED,https://link.springer.com/article/10.1007/s40534-025-00380-w#Fig4,Completed order and exact eligible passes and historical chainage
+DG_BOTH,Denise Glenbury 2015 tamping and surfacing,EXECUTION_UNVERIFIED,https://link.springer.com/article/10.1007/s40534-025-00380-w#Fig4,Completed order and exact eligible passes and historical chainage
+DG_SURF,Denise Glenbury 2015 surfacing,EXECUTION_UNVERIFIED,https://link.springer.com/article/10.1007/s40534-025-00380-w#Fig4,Completed order and exact eligible passes and historical chainage
+DG_NO_WORK,Denise Glenbury 2015 comparison,FOLLOWUP_UNVERIFIED,https://link.springer.com/article/10.1007/s40534-025-00380-w#Fig4,Complete follow-up ledger and exact measured support
+DG_EXTRA,Denise Glenbury 2014 absence of reports,FOLLOWUP_UNVERIFIED,https://link.springer.com/article/10.1007/s40534-025-00380-w,Complete follow-up ledger and exact measured support
+BEECHVIEW,Broadway replacement evidenced at corridor scale,OUTSIDE_RECORDING_COVERAGE,https://www.rideprt.org/siteassets/board/meeting-documents/2016/minutes9.2016.pdf#page=2,New observations after September reopening and as-built support
+GTFS_ANCHORS,Historic service feed station anchors,LOCATION_UNVERIFIED,https://github.com/guruchiwate06/MINI_PROJECT/blob/4be03cf/research/DR_TRAIN_HISTORICAL_GTFS.md,Engineering rail and work-order join

@@ -1,0 +1,44 @@
+{
+  "drop_fold_difference": {
+    "1": 2,
+    "2": -5,
+    "3": 5
+  },
+  "drop_site_per_difference": {
+    "1": 6,
+    "2": -5,
+    "3": 3,
+    "4": -1,
+    "5": 0,
+    "6": -2,
+    "7": 0,
+    "8": 5,
+    "9": 2
+  },
+  "illustrative_exchangeable_cluster_n_eff": {
+    "0": 81.0,
+    "0.1": 45.0,
+    "0.3": 23.82,
+    "0.5": 16.2,
+    "1": 9.0
+  },
+  "local_matches": 42,
+  "moving_average_matches": 41,
+  "opportunities": 81,
+  "origin_positive_negative_tied": [
+    5,
+    5,
+    0
+  ],
+  "physical_corridors": 1,
+  "physical_sites": 9,
+  "source_sha256_lf": {
+    "model_training/followup/fixed_referral_complementarity_evidence/summary.csv": "17bfa73cf0f681dfc438be86eafe8026b2126dc560c17231857f0ac1bc8979ae",
+    "model_training/followup/rf_complementarity_evidence/summary.csv": "7f96c2809772c3b36944a9f78ffbe913917185268420165cafa3f037e0576d29",
+    "model_training/rail_care/evidence/referral_optimization/summary.csv": "9f7ea7593a5e32cba47c0ff317ab6f170cfb2c3ea1dbfaf081f8757e09dcd820",
+    "model_training/rail_care/evidence/spatial_benchmark/by_site.csv": "d9a0db92ac2abd7611de89e84021b472757fdc8a1b2d93370a0894add50fc346",
+    "research/phase4/evidence/duplicate_leakage.json": "f3c8ae663ca47f34ef169617c40724dd77c01b0451529c89fe1178c041f90766",
+    "research/phase4/evidence/duplicate_recorded_dates.json": "c8d7fb15c44c0db1664419a7a611e7354aa46954d67a56ca2e8c7b14b0ab10a5",
+    "research/phase4/evidence/duplicate_verify.json": "0927159454f1f8f7f5dea130abab524b5091366d818191bea15df8fa49fa7e4b"
+  }
+}

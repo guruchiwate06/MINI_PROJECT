@@ -2,7 +2,7 @@ name: Rail-VIVID replay smoke
 
 on:
   push:
-    branches: [research/rail-bench, research/rail-bench-phase2, research/rail-bench-phase3]
+    branches: [research/rail-bench, research/rail-bench-phase2, research/rail-bench-phase3, research/rail-bench-phase4]
     paths:
       - '.github/workflows/railvivid-replay-smoke.yml'
       - 'model_training/rail_care/**'
@@ -10,6 +10,7 @@ on:
       - 'research/manuscript/evidence_tables.py'
       - 'research/phase2/**'
       - 'research/phase3/**'
+      - 'research/phase4/**'
   workflow_dispatch:
 
 permissions:
@@ -36,12 +37,12 @@ jobs:
       - name: Check synthetic scorer and selectors
         run: python -m unittest discover -s model_training/rail_care -p test_referral_selection.py
       - name: Verify Phase II publication artifacts
-        if: github.ref_name == 'research/rail-bench-phase2'
+        if: github.ref_name == 'research/rail-bench-phase2' || github.ref_name == 'research/rail-bench-phase4'
         run: |
           python research/phase2/summarize_evidence.py
           python -m unittest discover -s model_training/rail_care -p test_phase2_uncertainty.py
       - name: Verify Phase III public evidence and synthetic fixtures
-        if: github.ref_name == 'research/rail-bench-phase3'
+        if: github.ref_name == 'research/rail-bench-phase3' || github.ref_name == 'research/rail-bench-phase4'
         env:
           OMP_NUM_THREADS: '1'
           OPENBLAS_NUM_THREADS: '1'
@@ -50,3 +51,8 @@ jobs:
           python -m pip install h5py==3.13.0 matplotlib==3.10.3
           python research/phase3/summarize_phase3.py --output "$RUNNER_TEMP/phase3"
           python -m unittest discover -s model_training/rail_care -p 'test_phase3*.py' -v
+      - name: Check Phase IV fixtures and published aggregate replay
+        if: github.ref_name == 'research/rail-bench-phase4'
+        run: |
+          python -m unittest discover -s model_training/rail_care -p 'test_phase4*.py' -v
+          python research/phase4/replay_statistics.py --check

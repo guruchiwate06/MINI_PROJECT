@@ -1,0 +1,11 @@
+id,partition,arms,decision_metric,eligible_for_retention,evidence
+A0,archived validation and held-out,historical detectors and simple spatial controls,greedy and exact fixed workload,no,evidence/heldout/summary.csv
+A1,validation and retrospective held-out,RF with 66 pinned features and matched physics controls,greedy site hits and matched MAE,yes,evidence/heldout/summary.csv
+A2,validation and retrospective held-out,single-scale vs multiscale TCN with BCE,greedy site hits and matched MAE,yes,evidence/heldout/summary.csv
+A3,validation and retrospective held-out,BCE vs site BCE vs generic ranking vs local ranking,greedy site hits and matched MAE,yes,evidence/heldout/summary.csv
+A4,validation and retrospective held-out,equal blend vs OOF stack vs bounded confidence,greedy site hits and matched MAE,yes,evidence/heldout/summary.csv
+A5,validation and retrospective held-out,raw vs local vs smooth with matched spatial treatments,greedy site hits and matched MAE,yes,evidence/heldout/summary.csv
+A6,validation only,physics IQR MAD and spectral entropy extension,greedy site hits and window AP,no,evidence/physics_development/physics_development.csv
+A7,retrospective held-out,budget tolerance passes grid origins resolutions and seeds,per-setting fixed-workload recovery,no,evidence/heldout/summary.csv
+A8,blocked,camera-only marker-free and adaptive fusion,documented independently annotated correspondence,no,V2_FINAL_RESEARCH_REPORT.md
+A9,blocked,independently surveyed sites,predeclared frozen primary endpoint,no,V2_TEST_EXPOSURE_REGISTER.md

@@ -1,0 +1,25 @@
+{
+  "counts": {
+    "gps_bytes_compressed": 353203,
+    "matching_pittsburgh_calendar_day": 0,
+    "matching_utc_calendar_day": 0,
+    "pairs_with_0_nominal_dates_within_pittsburgh_span": 35,
+    "pairs_with_0_nominal_dates_within_utc_span": 35
+  },
+  "date_group_pair_multiplicity": [
+    34,
+    1
+  ],
+  "gps_seconds_p05_p50_p95": [
+    12.602749100000002,
+    196.987002,
+    600.4527513999999
+  ],
+  "matched_gps_members_read": 70,
+  "pairs": 35,
+  "pittsburgh_time_zone_available": true,
+  "scope": "Calendar concordance under UTC and Pittsburgh local interpretations of the exported GPS serials. No ground-truth acquisition date adjudication.",
+  "source_phase3_commit": "4be03cf83b626b8adde3e40354f49c0e1fd1948c",
+  "source_sha256": "43669d4afe214f04238e8e46ed168efa1175e9174667dc31e5bb126e01901c7f",
+  "wall_seconds": 12.494519600000785
+}

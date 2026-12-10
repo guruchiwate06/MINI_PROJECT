@@ -1,0 +1,13 @@
+measurement,count
+publisher_candidates,6873
+structural_exclusions,555
+numeric_review,78
+level1_numeric,6240
+level1_region4,587
+possible_directional_geometry,5653
+maintenance_eligible,0
+pilot_feature_traversals,32
+pilot_feature_waveforms,208
+pilot_level2_route_gps_supported,16
+pilot_level2_waveform_position_supported,0
+pilot_level2_synchronized_interchannel_supported,0

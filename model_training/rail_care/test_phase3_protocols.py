@@ -2,12 +2,18 @@
 
 from dataclasses import replace
 from datetime import date, timedelta
+from pathlib import Path
+from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
 
 import numpy as np
 
 from phase3_maintenance_protocol import HORIZON, Observation, forward_split, outcome
+from run_dr_train_canonical_numeric_qc import read_json, write_json
+from run_phase3_beechview_coverage import coverage
 from run_phase3_label_free import date_split, fit_models, rank_agreement
+import run_phase3_label_free as benchmark
 
 
 class ProtocolTests(unittest.TestCase):
@@ -54,6 +60,52 @@ class ProtocolTests(unittest.TestCase):
             self.assertAlmostEqual(rank_agreement(values, values)["spearman"], 1.0)
             self.assertEqual(rank_agreement(values, values)["top_decile_soft_overlap"], 1.0)
         self.assertIsNone(rank_agreement(np.ones(20), np.ones(20))["spearman"])
+
+    def test_service_boundaries(self):
+        cohort = {("LRV4306", day, "1", "1", 4, 1): {}
+                  for day in ("20160326", "20160327", "20160924", "20160925")}
+        result = coverage(cohort)
+        for row in result["counts"]:
+            self.assertEqual([row[key] for key in ("before", "closed", "after_reopening")], [1, 2, 1])
+
+    def test_synthetic_end_to_end_aggregate(self):
+        rng = np.random.default_rng(23)
+        rows = []
+        start = date(2031, 1, 1)
+        for i in range(36):
+            for vehicle in ("LRV4306", "LRV4313"):
+                for region in (3, 5):
+                    for acquisition in ("1", "2"):
+                        checksummed = str(len(rows))
+                        channels = {}
+                        for mount in ("front_cabinet", "rear_cabinet"):
+                            entry = {"centered_rms": float(rng.uniform(0.1, 2.0)), **{
+                                f"band_{j}": float(rng.uniform(0.01, 0.9)) for j in range(5)}}
+                            channels[mount] = {
+                                **entry, "decoded_hash": f"{checksummed}-{mount}", "duplicate_signature": None,
+                                "variants": {"short_windows": entry, "resampled": entry, "noise": entry},
+                            }
+                        rows.append({
+                            "identity": [vehicle, (start + timedelta(days=2 * i)).strftime("%Y%m%d"),
+                                         acquisition, "1", region, 1],
+                            "channels": channels,
+                            "gps": dict(status="route_supported", layout_direction="inbound",
+                                        chainage_start_m=250, chainage_end_m=1000, speed_proxy_m_s=7.5),
+                        })
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            write_json(root / "aggregate.json", dict(mode="full", level1_eligible=len(rows)))
+            write_json(root / "features_00000.json", dict(rows=rows))
+            output = root / "benchmark.json"
+            with patch.object(benchmark, "BOOTSTRAPS", 3):
+                benchmark.run(root, output)
+            result = read_json(output)
+        self.assertEqual(result["common_feature_traversals"], len(rows))
+        self.assertEqual(result["cross_vehicle_matched_characterization"]["matched_dates"], 36)
+        time_result = result["splits"]["time_LRV4306"]
+        self.assertEqual(time_result["status"], "estimated")
+        self.assertAlmostEqual(
+            time_result["methods"]["isolation_forest"]["variants"]["noise"]["spearman"], 1.0)
 
 
 if __name__ == "__main__":

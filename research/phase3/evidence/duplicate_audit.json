@@ -1,0 +1,25 @@
+{
+  "analysis_script_sha256": "9f08b8b639a99fe6046d34c5ecc8406973bfaf8bdd47c1f1198c8f8b53a4148e",
+  "decoded_duplicate_groups": 175,
+  "decoded_duplicate_groups_all_file_hashes_differ": 175,
+  "decoded_duplicate_groups_spanning_dates": 170,
+  "duplicate_traversals": 70,
+  "duplicate_traversals_by_vehicle": {
+    "LRV4306": 70
+  },
+  "exact_all_channel_duplicate_groups": 35,
+  "exact_all_channel_group_size_histogram": {
+    "2": 35
+  },
+  "exact_all_channel_pair_agreement": {
+    "same_gps_file_bytes": 0,
+    "same_publisher_date": 1,
+    "same_publisher_sequence_pair": 12,
+    "same_region_and_direction": 34,
+    "same_vehicle_date_sequence": 1,
+    "whole_channel_pairs": 35
+  },
+  "feature_aggregate_sha256": "8e0cb24d19fd3bf93d21c086f59318515f0cde215188dd8d93fc6ca4d93adc6a",
+  "scope": "Aggregate comparisons of publisher sequence and region metadata, decoded exact waveform equality, and GPS file-byte equality.",
+  "source_phase2_commit": "b64f0de7080cd267a5e036ad8dd28330a365a0e1"
+}

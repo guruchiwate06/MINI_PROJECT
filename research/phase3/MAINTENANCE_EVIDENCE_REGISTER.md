@@ -1,5 +1,7 @@
 # Maintenance evidence register
 
+The [schedule screen](../../model_training/rail_care/run_phase3_schedule_register.py) assigns each distinct seven-field row a stable SHA-256 and preserves its source data-row ordinals and specific review flags. The record-level matrix stays private. Its aggregate separates record ambiguity from the shared execution, linkage and follow-up gaps.
+
 | Source | Disposition | Verified evidence | Unresolved requirement |
 | --- | --- | --- | --- |
 | Canonical `track_logs.csv`, SHA-256 `78456483bc01e1ae4301acb04c6639fae6a893221015a84d0efd2899df42eb75` | Unverifiable for outcome | 180 distinct planned entries from 298 rows. [Audit](../phase2/DR_TRAIN_MAINTENANCE_VERIFICATION.md) | Actual status, work date, signoff, track reference and coverage |

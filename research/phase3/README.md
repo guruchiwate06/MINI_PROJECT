@@ -21,6 +21,7 @@ $sourceArgs = @(
   '--qc-private', "$sourceDir/canonical_numeric_qc/private"
 )
 python model_training/rail_care/run_phase3_beechview_coverage.py @sourceArgs --output "$phase3Run/beechview_coverage.json"
+python model_training/rail_care/run_phase3_schedule_register.py @sourceArgs --private-output "$phase3Run/schedule_records.private.json" --output "$phase3Run/schedule_register.json"
 python model_training/rail_care/run_phase3_waveforms.py @sourceArgs --mode pilot --output "$phase3Run/pilot"
 # Inspect the pilot aggregate, resource and identity checks before the full run.
 python model_training/rail_care/run_phase3_waveforms.py @sourceArgs --mode full --output "$phase3Run/full"

@@ -13,6 +13,7 @@ from phase3_maintenance_protocol import HORIZON, Observation, forward_split, out
 from run_dr_train_canonical_numeric_qc import read_json, write_json
 from run_phase3_beechview_coverage import coverage
 from run_phase3_label_free import date_split, fit_models, rank_agreement
+from run_phase3_schedule_register import schedule_register
 import run_phase3_label_free as benchmark
 
 
@@ -75,6 +76,17 @@ class ProtocolTests(unittest.TestCase):
                 {"channels": {"mount": {**base, "decoded_hash": "other"}},
                  "identity": ["LRV4313", "20300202"]}]
         self.assertEqual(benchmark.exclude_duplicates(rows), {0, 1})
+
+    def test_distinct_schedule_records_keep_source_ordinals(self):
+        row = {"Start Date": "04/01/2015", "End Date": "04/01/2015", "Location": "Synthetic crossover",
+               "Track or lane being worked on": "Inbound", "Type of Work": "Tamping",
+               "Start Time": "01:00 AM", "End Time": "03:00 AM"}
+        other = {**row, "Type of Work": "Tentative, tamping"}
+        records = schedule_register([row, row, other])
+        self.assertEqual(len(records), 2)
+        self.assertEqual(records[0]["source_data_row_ordinals"], [1, 2])
+        self.assertEqual(records[1]["additional_blockers"], ["tentative"])
+        self.assertTrue(all(not x["eligible_positive"] and not x["eligible_negative"] for x in records))
 
     def test_synthetic_end_to_end_aggregate(self):
         rng = np.random.default_rng(23)

@@ -11,3 +11,8 @@ pilot_feature_waveforms,208
 pilot_level2_route_gps_supported,16
 pilot_level2_waveform_position_supported,0
 pilot_level2_synchronized_interchannel_supported,0
+full_feature_traversals,6240
+full_feature_waveforms,35019
+full_level2_route_gps_supported,2828
+full_level2_waveform_position_supported,0
+full_level2_synchronized_interchannel_supported,0

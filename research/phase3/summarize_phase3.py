@@ -24,6 +24,12 @@ def check(condition, message):
         raise ValueError(message)
 
 
+def matches_source_fingerprint(path, expected):
+    # Windows runs record worktree bytes. The tracked source uses LF.
+    content = path.read_bytes().replace(b"\r\n", b"\n")
+    return expected in {hashlib.sha256(raw).hexdigest() for raw in (content, content.replace(b"\n", b"\r\n"))}
+
+
 def verify(root):
     phase2 = read(PINNED / "numeric_qc_summary.json")
     membership = read(PINNED / "publisher_pass_eligibility.json")
@@ -33,6 +39,7 @@ def verify(root):
     structural = candidates - phase2["archive_membership_eligible"]
     total_review = phase2["overall"]["review"]
     by_vehicle = {name: value["numeric_qc_pass"] for name, value in phase2["vehicles"].items()}
+    source_dir = PINNED.parents[1]
     region4 = sum(r.get("numeric_qc_pass", 0) for r in phase2["regions"] if r["region"] == 4)
     counts = {
         "publisher_candidates": candidates,
@@ -86,6 +93,8 @@ def verify(root):
         check(stage["level2_waveform_position_supported"] == 0 and stage["level3_eligible"] == 0, "Eligibility gates")
         check(stage["publisher_manifest_sha256"] == phase2["manifest_sha256"], "Membership fingerprint")
         check(stage["publisher_archive_md5"] == phase2["publisher_md5"], "Archive fingerprint")
+        check(matches_source_fingerprint(source_dir / "run_phase3_waveforms.py",
+                                         stage["run_fingerprint"]["runner_sha256"]), "Waveform runner fingerprint")
         check(stage["level2_synchronized_interchannel_supported"] == 0, "Synchronization eligibility")
         expected_waveforms = sum(r["n"] * (5 if r["vehicle"] == "LRV4306" else 8) for r in stage["feature_by_vehicle_region"])
         check(stage["feature_waveforms"] == expected_waveforms, "Channel accounting")
@@ -98,6 +107,19 @@ def verify(root):
                 check(stage["run_fingerprint"][key] == stages["pilot"]["run_fingerprint"][key], f"Pilot/full mismatch on {key}")
     label_path = root / "label_free.json"
     label = read(label_path) if label_path.is_file() else None
+    duplicate_path = root / "duplicate_audit.json"
+    if duplicate_path.is_file():
+        duplicate = read(duplicate_path)
+        waveform_full = stages["full"]
+        full_bytes = (root / "waveform_full.json").read_bytes().replace(b"\r\n", b"\n")
+        check(hashlib.sha256(full_bytes).hexdigest() == duplicate["feature_aggregate_sha256"],
+              "Duplicate audit input fingerprint")
+        check(matches_source_fingerprint(source_dir / "run_phase3_duplicate_audit.py",
+                                         duplicate["analysis_script_sha256"]), "Duplicate audit source fingerprint")
+        check(duplicate["duplicate_traversals"] == waveform_full["traversals_with_decoded_duplicates"]
+              and duplicate["decoded_duplicate_groups"] == waveform_full["decoded_exact_duplicate_groups"]
+              and sum(duplicate["duplicate_traversals_by_vehicle"].values()) == duplicate["duplicate_traversals"],
+              "Decoded duplicate counts")
     if label:
         check("full" in stages, "Label-free benchmark requires completed waveform coverage")
         check(expected == label["full_feature_traversals"] ==
@@ -105,6 +127,8 @@ def verify(root):
               "Benchmark exclusions and eligible denominators")
         content = (root / "waveform_full.json").read_bytes().replace(b"\r\n", b"\n")
         check(hashlib.sha256(content).hexdigest() == label["feature_aggregate_sha256"], "Extracted evidence fingerprint")
+        check(matches_source_fingerprint(source_dir / "run_phase3_label_free.py", label["analysis_sha256"]),
+              "Benchmark evaluator fingerprint")
         for split, record in label["splits"].items():
             if record["status"] == "estimated":
                 check(0 < record["train_traversals"] + record["test_traversals"] <= label["common_feature_traversals"],
@@ -174,17 +198,19 @@ def figures(output, stages, label):
     for ax, (vehicle, entry) in zip(axes[0], comparisons):
         grid = np.array([[entry["methods"].get(name, {}).get("variants", {}).get(variant, {}).get(
             "spearman", np.nan) for variant in variants] for name in names], dtype=float)
-        picture = ax.imshow(grid, cmap="viridis", interpolation="nearest", vmin=-1, vmax=1, aspect="auto")
+        palette = plt.colormaps["viridis"].with_extremes(bad="#eceff1")
+        picture = ax.imshow(grid, cmap=palette, interpolation="nearest", vmin=-1, vmax=1, aspect="auto")
         ax.set(xticks=range(len(variants)),
                xticklabels=["short PSD window", "resampled PSD", "noise", "missing rear"],
-               yticks=range(len(names)), yticklabels=[n.replace("_", " ") for n in names],
+               yticks=range(len(names)), yticklabels=[n.replace("_", " ").replace("pca", "PCA") for n in names],
                title=f"{vehicle} · {entry['test_traversals']:,} held-out passes")
         ax.tick_params(axis="x", labelrotation=35, labelsize=8)
         ax.tick_params(axis="y", labelsize=8)
         for y, row in enumerate(grid):
             for x, item in enumerate(row):
                 ax.text(x, y, "—" if np.isnan(item) else f"{item:.2f}",
-                        color="black" if item > 0.25 else "white", ha="center", va="center", fontsize=8)
+                        color="black" if np.isnan(item) or item > 0.25 else "white",
+                        ha="center", va="center", fontsize=8)
     fig.colorbar(picture, ax=list(axes[0]), label="Spearman rank agreement", shrink=0.8)
     fig.savefig(output / "ranking_stability.png", dpi=220)
     plt.close(fig)

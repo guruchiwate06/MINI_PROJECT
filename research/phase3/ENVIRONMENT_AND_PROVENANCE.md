@@ -21,4 +21,6 @@ Feature checkpoints and publisher member rows stay outside the worktree. The pil
 
 The first four steady batches took 25.5 s per 40 traversals. A point sample measured 257 MiB worker RAM and 0% GPU utilization at 200 processed. Three later two-second E: read-throughput samples ranged from 34.6 to 45.4 MiB/s. The logical disk busy-time counter returned values over 100, so the usable measurement is the throughput rather than a physical fraction of busy time.
 
+The full extraction took 115.60 min, including 82.78 min of CPU time, and wrote 266.2 MB of private output. The label-free evaluator took about 16.7 s based on logged file timestamps. The cached duplicate audit took 11.85 s. The laptop published the aggregate evidence and disabled the completed run's publication task.
+
 [Zenodo release](https://zenodo.org/records/5816232) · [Archive recovery evidence](../../model_training/rail_care/evidence/dr_train_phase2_archive/) · [Pilot data](evidence/waveform_pilot.json)

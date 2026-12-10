@@ -14,7 +14,7 @@ A recovery candidate should be assembled separately from the original. The bench
 
 ## Waveform and label gates
 
-The existing numeric QC records trace 46 previous decode or integrity flags to channel 8 on LRV4313, with channels 1–7 and GPS passing the original checks. The publisher identifies channel 8 as the rear triaxial accelerometer's vertical axis. The affected records span 18 August through 10 December 2015. The canonical-member recheck is pending a verified archive.
+The existing numeric QC records trace 46 previous decode or integrity flags to channel 8 on LRV4313, with channels 1–7 and GPS passing the original checks. The publisher identifies channel 8 as the rear triaxial accelerometer's vertical axis. The affected records span 18 August through 10 December 2015. The canonical-member recheck confirmed the reported shape or length failures after full archive recovery.
 
 Maintenance prioritization requires historically verified work-to-track linkage and eligible negative follow-up independently of the archive digest.
 

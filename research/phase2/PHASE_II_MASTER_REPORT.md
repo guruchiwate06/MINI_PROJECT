@@ -9,6 +9,8 @@
 - **Resource accounting.** The available-score replay extends to 195 one-to-three-pass and referral-budget configurations at 5 m, with 16 nondominated rows including ties. The acquisition and visit costs are sensitivity inputs.
 - **Research package.** Candidate, weakness, prediction and claim registries and an independent score-evidence checker are available, alongside manuscript source and figures. The laptop staged 26 unique images and forms for two blinded reviewers.
 
+- **DR-Train waveform audit.** Publisher checksums passed on the recovered archive. The laptop accepted 6,240 of the 6,318 numerically checked traversals. The canonical schedule audit found no confirmed executed-work matches with validated measured track linkage. [Numeric QC](DR_TRAIN_CANONICAL_NUMERIC_QC.md) · [Label audit](DR_TRAIN_MAINTENANCE_VERIFICATION.md)
+
 ## Stage-gate disposition
 
 1. **Evidence completeness — VERIFIED_COMPLETE for the declared release.** The supported outputs replay and missing inputs are explicitly registered. Exact full archived sensory inference remains unavailable.

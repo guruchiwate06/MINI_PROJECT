@@ -1,9 +1,9 @@
 # DR-Train release status
 
-1,334 of 1,380 reconstructed waveform/GPS candidates passed numeric checks. The pass totals are 696 for LRV4306 and 638 for LRV4313. Forty-six LRV4313 candidates remain flagged. The 12 station-platform-by-pick records establish a historical service change for Dormont Junction. They do not supply verified work locations, rail sides or the missing Region 4 layout.
+The reconstructed publisher archive passed full Zenodo size and MD5 verification on the RTX 5070. The canonical archive identified 6,873 candidate traversal keys. Of these, 6,318 had one unambiguous member per expected accelerometer channel and a unique GPS member. The complete canonical numeric audit accepted 6,240 of 6,318 traversals and flagged 78 for review. The older 1,334-of-1,380 result refers to the smaller reconstructed local cohort.
 
-The rebuilt archive passed full publisher verification. Waveform QC for the expanded canonical cohort, historically defensible work linkage and a clean features-to-outcomes join remain separate gates. There is no clean external performance row. The historic 263-row feature table belongs to the original contaminated cohort. The corrected comparison is a future region-and-time maintenance prioritization study, with endpoint and split requirements below.
+The archive audit reduced 298 maintenance schedule rows to 180 distinct seven-field entries. No audited record verified completed work on the measured track or reliable follow-up for negative outcomes. The dated station-platform anchors document historical service. They do not establish work location, rail side or the missing Region 4 directional layouts.
 
-[Label protocol](DR_TRAIN_LABEL_PROTOCOL.md) · [Split audit](DR_TRAIN_SPLIT_AUDIT.md) · [Raw and label provenance](../DATASET_PROVENANCE_REPORT.md)
+**Maintenance benchmarking remains blocked on verified outcomes.** A defensible evaluation still needs a time-valid work-to-track crosswalk, verified executed-work status and a clean features-to-outcomes join with observed negative follow-up. The historical 263-row feature table belongs to the earlier contaminated cohort.
 
-The canonical maintenance audit found zero confirmed executed-work matches among 180 exact-distinct schedule rows. A backed operational label and negative follow-up remain the prerequisites for scoring. [Maintenance verification](DR_TRAIN_MAINTENANCE_VERIFICATION.md)
+[Canonical numeric results](DR_TRAIN_CANONICAL_NUMERIC_QC.md) · [Maintenance verification](DR_TRAIN_MAINTENANCE_VERIFICATION.md) · [Label protocol](DR_TRAIN_LABEL_PROTOCOL.md) · [Split audit](DR_TRAIN_SPLIT_AUDIT.md)

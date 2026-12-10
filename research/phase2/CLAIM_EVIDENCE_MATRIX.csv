@@ -6,6 +6,6 @@
 "C05","The paper demonstrates broadly superior TRACK-OT++ or RAIL-CARE","UNSUPPORTED","10/81 primary for TRACK and reliability controls give no adaptive advantage","HOSTILE_PEER_REVIEW.md"
 "C06","The visual model responds to railway structure independently of cones","UNSUPPORTED","Verified pixel masks, model lineage and adjudication absent","CAMERA_SHORTCUT_AUDIT.md"
 "C07","The Rail-VIVID method transfers to a separately surveyed corridor","UNSUPPORTED","Same-endpoint independent cohort absent","EXTERNAL_VALIDATION_PROTOCOL.md"
-"C08","DR-Train yields clean external maintenance prediction accuracy","UNSUPPORTED","Complete archive, verified labeling and clean split outcomes pending","DR_TRAIN_FINAL_BENCHMARK.md"
+"C08","DR-Train yields clean external maintenance prediction accuracy","UNSUPPORTED","Canonical archive and waveform QC complete; verified labels and clean split outcomes pending","DR_TRAIN_FINAL_BENCHMARK.md"
 "C09","Acquisition and visit trade-offs can be inspected within archived support","SUPPORTED_RETROSPECTIVE","195 available-score configurations; no monetary cost or causal stopping estimate","INSPECTION_RESOURCE_SCENARIOS.md"
 "C10","The matched 24–34 mm response improves target-to-flank contrast in the checked CITEF intervals","SUPPORTED_COMPONENT","Eight repeated pass–interval comparisons; one line and two symptom-selected sites","CITEF_WAVELENGTH_RESULTS.md"

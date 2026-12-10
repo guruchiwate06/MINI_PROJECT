@@ -30,4 +30,4 @@ The accepted canonical keys range from November 21, 2013 to May 19, 2016. The se
 | LRV4306, Region 4 | 515 | 9 | 0 |
 | LRV4313, Region 4 | 58 | 5 | 0 |
 
-[Coverage runner](../../model_training/rail_care/run_phase3_beechview_coverage.py) · [Service dates](MAINTENANCE_EVIDENCE_REGISTER.md)
+[Coverage aggregate](evidence/beechview_coverage.json) · [Coverage runner](../../model_training/rail_care/run_phase3_beechview_coverage.py) · [Service dates](MAINTENANCE_EVIDENCE_REGISTER.md)

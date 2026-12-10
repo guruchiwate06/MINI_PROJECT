@@ -43,6 +43,21 @@ def verify(root):
         "possible_directional_geometry": expected - region4,
     }
     check(sum(by_vehicle.values()) == expected, "Phase II vehicle counts")
+    coverage_path = root / "beechview_coverage.json"
+    if coverage_path.is_file():
+        coverage = read(coverage_path)
+        verify_coverage = {(x["vehicle"], x["scope"]):
+                           x["before"] + x["closed"] + x["after_reopening"] for x in coverage["counts"]}
+        check(len(coverage["counts"]) == len(verify_coverage) == 4, "Beechview unique scope rows")
+        for vehicle, count in by_vehicle.items():
+            check(verify_coverage[vehicle, "all_regions"] == count, "Beechview all-region coverage")
+            track4 = next(r for r in phase2["regions"] if r["region"] == 4 and r["vehicle"] == vehicle)
+            check(verify_coverage[vehicle, "region4"] == track4["numeric_qc_pass"], "Beechview Region 4 coverage")
+        check(coverage["publisher_manifest_sha256"] == membership["local_manifest_sha256"],
+              "Beechview membership fingerprint")
+        check(coverage["published_date_max"] < coverage["reopening_service_boundary"]
+              and all(x["after_reopening"] == 0 for x in coverage["counts"]),
+              "Beechview post-reopening availability")
     stages = {"pilot": read(root / "waveform_pilot.json")}
     if (root / "waveform_full.json").is_file():
         stages["full"] = read(root / "waveform_full.json")
@@ -106,14 +121,16 @@ def tables(output, counts, stages, label):
     with (output / "ranking_stability.csv").open("w", newline="", encoding="utf-8") as handle:
         writer = csv.writer(handle)
         writer.writerow(["split", "fit_traversals", "test_traversals", "test_dates", "method", "perturbation",
-                         "spearman", "spearman_ci95_low", "spearman_ci95_high", "top_decile_overlap"])
+                         "spearman", "spearman_ci95_date_low", "spearman_ci95_date_high",
+                         "spearman_ci95_week_low", "spearman_ci95_week_high", "top_decile_overlap"])
         for split, entry in label["splits"].items():
             for name, result in entry.get("methods", {}).items():
                 for stress, values in result["variants"].items():
                     bounds = values["spearman_ci95_date_blocks"] or (None, None)
+                    week_bounds = values["spearman_ci95_week_blocks"] or (None, None)
                     writer.writerow([split, entry["train_traversals"], entry["test_traversals"],
                                      entry["test_dates"], name, stress, values["spearman"], *bounds,
-                                     values["top_decile_soft_overlap"]])
+                                     *week_bounds, values["top_decile_soft_overlap"]])
 
 
 def figures(output, stages, label):

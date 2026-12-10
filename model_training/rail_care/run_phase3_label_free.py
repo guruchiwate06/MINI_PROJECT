@@ -146,7 +146,9 @@ def split_result(x, variants, dates, train, test, speed, has_amplitude=True):
         return {**summary, "status": "insufficient_support"}
     scorer, model_details = fit_models(x[train], has_amplitude)
     training_scores, scores = scorer(x[train]), scorer(x[test])
-    summary.update(status="estimated", **model_details)
+    test_dates = dates[test]
+    test_weeks = np.array([f"{day.isocalendar().year}-{day.isocalendar().week:02d}" for day in test_dates])
+    summary.update(status="estimated", test_calendar_weeks=len(set(test_weeks)), **model_details)
     reports = {}
     for method, values in scores.items():
         percentile = np.searchsorted(np.sort(training_scores[method]), values, side="right") / train.sum()
@@ -161,7 +163,9 @@ def split_result(x, variants, dates, train, test, speed, has_amplitude=True):
             "median_training_reference_percentile": float(np.median(percentile)),
             "fraction_above_training_95th_percentile": float(np.mean(percentile > 0.95)),
             "median_reference_percentile_ci95_date_blocks": date_bootstrap(
-                dates[test], lambda i: float(np.median(percentile[i]))),
+                test_dates, lambda i: float(np.median(percentile[i]))),
+            "median_reference_percentile_ci95_week_blocks": date_bootstrap(
+                test_weeks, lambda i: float(np.median(percentile[i]))),
             "variants": {},
             "by_speed": by_speed,
         }
@@ -172,7 +176,9 @@ def split_result(x, variants, dates, train, test, speed, has_amplitude=True):
             reports[method]["variants"][variant] = {
                 **rank_agreement(values, shifted),
                 "spearman_ci95_date_blocks": date_bootstrap(
-                    dates[test], lambda i: rank_agreement(values[i], shifted[i], top=False)),
+                    test_dates, lambda i: rank_agreement(values[i], shifted[i], top=False)),
+                "spearman_ci95_week_blocks": date_bootstrap(
+                    test_weeks, lambda i: rank_agreement(values[i], shifted[i], top=False)),
             }
     summary["methods"] = reports
     summary["baseline_rank_agreement"] = {

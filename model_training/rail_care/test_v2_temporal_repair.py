@@ -69,6 +69,18 @@ class TemporalRepairControls(unittest.TestCase):
             out_b.backward(grad)
             torch.testing.assert_close(a.grad, b.grad)
 
+    @unittest.skipUnless(torch.cuda.is_available(), "CPU-only environment")
+    def test_cuda_logits_match_cpu_for_identical_waveforms(self):
+        import copy
+
+        waves = torch.linspace(-2, 2, 6000).reshape(1, 6, 1000)
+        for arch in ("compact", "compact_skip", "compact_long", "narrow", "historical"):
+            torch.manual_seed(42)
+            cpu = model_for(arch, 6).eval()
+            gpu = copy.deepcopy(cpu).cuda().eval()
+            with torch.inference_mode():
+                torch.testing.assert_close(cpu(waves), gpu(waves.cuda()).cpu(), atol=3e-5, rtol=3e-4)
+
     def test_weighted_fit_loads_only_compatible_checkpoints(self):
         labels = np.array([0] * 12 + [1] * 4)
         frame = pd.DataFrame(dict(partition="train", label=labels, eligible_supervised=True))

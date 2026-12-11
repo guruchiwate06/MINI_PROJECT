@@ -16,4 +16,6 @@
 
 The factorial reuses the exact residual encoder and width from the archived implementation. Its four cells share the compact V2 optimizer, training rows, normalization, training length and schedule. This isolates encoder topology plus capacity, and the effect of positive weighting. The archived reference preserves the original full recipe, including augmentation and checkpoint selection.
 
+Archived maximum validation AP appeared at epochs 4–15. The logged training lengths include the patience tail, so they are unsuitable as evidence that every fit needed more than eight epochs. Fold 1 archived maximum validation AP was 0.995–1.000, fold 2 was 0.338–0.502 and fold 3 was 0.421–0.503. That spread is a reason to inspect fold-specific effects.
+
 [Archived architecture](../../model_training/railvivid/models.py) · [Historical trainer](../../model_training/railvivid/training.py) · [Example pinned fit](../../model_training/artifacts/experiments/fold1_tcn_s42/config.json)

@@ -1,3 +1,7 @@
 # Temporal complementarity
 
 The comparison uses the same RF features and spatial treatment with and without the repaired temporal prediction. Higher window AUC is evidence of standalone discrimination. Operational contribution requires a paired change in recovered sites at the same workload. The primary development lock records greedy and exact gain against the candidate’s matched RF. The held-out export also provides four matched cells against the strongest archived score source, with site identities.
+
+On development, the frozen 25% temporal blend and its matched 18-feature RF both recover 27/27 under greedy selection, filling all 81 referrals. Exact improves from 17/27 to 18/27 at the same workload. The archived local-then-smoothed score also reaches 27/27 greedy and 18/27 exact. These validation aggregates provide limited evidence of a temporal contribution at the saturated greedy setting. [Development recovery](evidence/development/summary.csv)
+
+On the retrospective replay, narrow temporal AP/AUC rose from the original compact model’s 0.091/0.485 to 0.280/0.711. The standalone narrow and archived TCN each recovered 34/81 with local-then-smooth processing. The frozen temporal addition slightly raised the matched forest’s window AP (0.363 to 0.367) and AUC (0.849 to 0.860), while reducing site recovery from 47/81 to 44/81 under both policies. Segment AP fell from 0.629 to 0.613. This provides direct evidence of an operational contribution gap after the temporal signal is restored. [Retrospective aggregates](evidence/heldout/)

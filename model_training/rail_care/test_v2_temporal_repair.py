@@ -95,11 +95,12 @@ class TemporalRepairControls(unittest.TestCase):
 
         waves = torch.linspace(-2, 2, 6000).reshape(1, 6, 1000)
         for arch in ("compact", "compact_skip", "compact_long", "narrow", "historical"):
-            torch.manual_seed(42)
-            cpu = model_for(arch, 6).eval()
-            gpu = copy.deepcopy(cpu).cuda().eval()
-            with torch.inference_mode():
-                torch.testing.assert_close(cpu(waves), gpu(waves.cuda()).cpu(), atol=3e-5, rtol=3e-4)
+            with self.subTest(architecture=arch):
+                torch.manual_seed(42)
+                cpu = model_for(arch, 6).eval()
+                gpu = copy.deepcopy(cpu).cuda().eval()
+                with torch.backends.cudnn.flags(allow_tf32=False), torch.inference_mode():
+                    torch.testing.assert_close(cpu(waves), gpu(waves.cuda()).cpu(), atol=3e-5, rtol=3e-4)
 
     def test_weighted_fit_loads_only_compatible_checkpoints(self):
         labels = np.array([0] * 12 + [1] * 4)

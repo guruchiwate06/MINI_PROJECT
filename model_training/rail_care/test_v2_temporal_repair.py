@@ -8,7 +8,7 @@ import numpy as np
 import pandas as pd
 import torch
 
-from run_v2_temporal_repair import checked_wave
+from run_v2_temporal_repair import checked_wave, freeze_choice
 from v2_temporal_repair import checkpoint_state, fit, model_for, probability, training_labels
 
 
@@ -27,6 +27,26 @@ class TemporalRepairControls(unittest.TestCase):
                            float(probability(np.array([0.]), "weighted", pos, neg)[0]))
         with self.assertRaisesRegex(ValueError, "outer-train"):
             training_labels(frame.assign(partition="test"))
+
+    def test_selection_reads_only_raw_temporal_arms(self):
+        window = pd.DataFrame([
+            dict(arm=f"temporal_{name}_{method}", roc_auc=auc, average_precision=.5)
+            for name, auc in (("narrow_weighted_e8", .7), ("compact_bce_e8", .5))
+            for method in ("mean", "local_mean")
+            for _ in range(9)
+        ])
+        summary = pd.DataFrame([
+            dict(arm=arm, selector=selector, grid_m=5, origin_m=0, budget=3, tolerance_m=5,
+                 hits=hits, lists=27, referrals=81)
+            for arm, hits in (("rf18_moving_average", 20),
+                              ("blend25_18_narrow_weighted_e8_moving_average", 23),
+                              ("blend25_18_narrow_weighted_e8_local_then_smooth", 21))
+            for selector in ("greedy", "exact")
+        ])
+        result = freeze_choice(summary, window)
+        self.assertEqual(result["temporal"], "narrow_weighted_e8")
+        self.assertEqual(result["spatial"], "moving_average")
+        self.assertEqual(result["greedy_gain_over_matched_rf"], 3)
 
     def test_window_alignment_keeps_sample_and_channel_order(self):
         with tempfile.TemporaryDirectory() as temporary:

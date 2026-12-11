@@ -4,6 +4,7 @@ from argparse import ArgumentParser
 from itertools import product
 import os
 from pathlib import Path
+import shutil
 
 import numpy as np
 import pandas as pd
@@ -82,7 +83,7 @@ def add_spatial(arms, label, score):
 def freeze_choice(summary, window):
     primary = summary.query("grid_m == 5 and origin_m == 0 and budget == 3 and tolerance_m == 5")
     main = primary.pivot(index="arm", columns="selector", values=["hits", "lists", "referrals"])
-    standalone = window.loc[window.arm.str.startswith("temporal_") & window.arm.str.endswith("_mean")]
+    standalone = window.loc[window.arm.str.fullmatch(r"temporal_[a-z_]+_e[0-9]+_mean")]
     eligible = standalone.groupby("arm").agg(fits=("roc_auc", "size"), auc=("roc_auc", "mean"),
                                                ap=("average_precision", "mean"))
     eligible = eligible.loc[eligible.fits.eq(9)].reset_index().sort_values(
@@ -107,6 +108,35 @@ def freeze_choice(summary, window):
                 demonstrated_validation_complementarity=bool(delta[0] > 0 and delta[1] >= 0))
 
 
+def reseal(args, identity):
+    if args.development is None:
+        raise ValueError("Resealing requires the original completed validation output")
+    original_path = args.development / "repair_freeze.json"
+    original = read_json(original_path)
+    runner = Path(__file__).name
+    if (original["part"] != "validation"
+            or not original["choice"]["temporal"].endswith("_local")
+            or {**original["fingerprint"], runner: identity[runner]} != identity):
+        raise ValueError("Only the documented validation selection name correction is supported")
+    for name, sha in original["files"].items():
+        replay.verify_text_artifact(args.development / name, sha)
+    for name, sha in original["snapshots"].items():
+        if file_hash(args.checkpoints / name) != sha:
+            raise ValueError(f"Original snapshot differs at {name}")
+    chosen = freeze_choice(pd.read_csv(args.development / "summary.csv"),
+                           pd.read_csv(args.development / "window_metrics.csv"))
+    if chosen["temporal"] != original["choice"]["temporal"].removesuffix("_local"):
+        raise ValueError("Corrected selection changed the temporal model rather than its recorded name")
+    args.output.mkdir(parents=True, exist_ok=False)
+    for name in original["files"]:
+        shutil.copyfile(args.development / name, args.output / name)
+    write_json(args.output / "repair_freeze.json", {
+        **original, "fingerprint": identity, "choice": chosen, "training_fingerprint": original["fingerprint"],
+        "original_freeze_sha256": file_hash(original_path), "original_choice": original["choice"],
+    })
+    print(f"Resealed from verified validation data without fitting: {chosen}", flush=True)
+
+
 def run(args):
     import torch
 
@@ -115,6 +145,9 @@ def run(args):
     torch.use_deterministic_algorithms(True)
     cfg, pins, prepared, sites, columns, feature_table, _ = configure(args.artifacts)
     identity = fingerprint(args.artifacts, args.waveforms)
+    if args.part == "reseal":
+        reseal(args, identity)
+        return
     old_freeze = read_json(EVIDENCE / "development" / "freeze.json")
     choice, locked = None, None
     if args.part == "test":
@@ -201,7 +234,7 @@ def run(args):
             snapshot = args.checkpoints / f"f{fold}_s{seed}_{arch}_{loss}_e{epoch}.pt"
             import torch
             run_id = torch.load(snapshot, weights_only=True, map_location="cpu")["identity"]
-            if run_id["manifest"] != manifest or run_id["source"] != identity:
+            if run_id["manifest"] != manifest or run_id["source"] != locked.get("training_fingerprint", identity):
                 raise ValueError("Repair snapshot differs from frozen fold or source")
             fitted[temporal] = (predict_snapshot(snapshot, run_id, arch, xx, yy, "cuda"), loss)
         for name, (raw, loss) in fitted.items():
@@ -257,7 +290,7 @@ def run(args):
 if __name__ == "__main__":
     os.environ.setdefault("CUBLAS_WORKSPACE_CONFIG", ":4096:8")
     parser = ArgumentParser(description=__doc__)
-    parser.add_argument("--part", choices=("validation", "test"), default="validation")
+    parser.add_argument("--part", choices=("validation", "reseal", "test"), default="validation")
     for name in ("artifacts", "waveforms", "checkpoints", "original-checkpoints", "output"):
         parser.add_argument(f"--{name}", type=Path, required=True)
     parser.add_argument("--development", type=Path)

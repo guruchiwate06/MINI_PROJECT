@@ -56,6 +56,19 @@ class TemporalRepairControls(unittest.TestCase):
         self.assertEqual(counts[:3], [1241] * 3)
         self.assertLess(counts[3], counts[4])
 
+    def test_deterministic_pool_matches_historical_forward_and_backward(self):
+        custom = model_for("historical", 6)[0].net[-1]
+        legacy = torch.nn.AdaptiveAvgPool1d(16)
+        for length in (16, 32, 250):
+            a = torch.randn(2, 8, length, requires_grad=True)
+            b = a.detach().clone().requires_grad_()
+            out_a, out_b = custom(a), legacy(b)
+            torch.testing.assert_close(out_a, out_b)
+            grad = torch.randn_like(out_a)
+            out_a.backward(grad)
+            out_b.backward(grad)
+            torch.testing.assert_close(a.grad, b.grad)
+
     def test_weighted_fit_loads_only_compatible_checkpoints(self):
         labels = np.array([0] * 12 + [1] * 4)
         frame = pd.DataFrame(dict(partition="train", label=labels, eligible_supervised=True))

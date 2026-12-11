@@ -61,8 +61,19 @@ def model_for(architecture, channels):
     from model_training.railvivid.models import TemporalEncoder
 
     width, embedding = (64, 128) if architecture == "historical" else (24, 48)
-    return nn.Sequential(TemporalEncoder(channels, width, 4, 7, embedding, .2),
-                         nn.Linear(embedding, 1), nn.Flatten(0))
+    encoder = TemporalEncoder(channels, width, 4, 7, embedding, .2)
+    # Preserve the historical pooling bins while avoiding the nondeterministic CUDA backward kernel.
+    class DeterministicPool(nn.Module):
+        def forward(self, tensor):
+            import torch
+
+            length = tensor.shape[-1]
+            values = [tensor[..., i * length // 16:((i + 1) * length + 15) // 16].mean(-1)
+                      for i in range(16)]
+            return torch.stack(values, dim=-1)
+
+    encoder.net[-1] = DeterministicPool()
+    return nn.Sequential(encoder, nn.Linear(embedding, 1), nn.Flatten(0))
 
 
 def moments(waveform):

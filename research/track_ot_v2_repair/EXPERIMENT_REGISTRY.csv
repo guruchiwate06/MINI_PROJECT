@@ -1,0 +1,12 @@
+id,architecture,objective,epochs,development_folds,seeds,role
+A,compact,bce,8,1 2 3,42 43 44,original V2 reproduction and factorial
+B,compact,weighted,8 16 32,1 2 3,42 43 44,factorial and convergence
+C,historical,bce,8,1 2 3,42 43 44,factorial
+D,historical,weighted,8 16,1 2 3,42 43 44,factorial and convergence
+D32,historical,weighted,32,1 2 3,42,convergence anchor
+E,compact,oversampled,8,1 2 3,42 43 44,sampling control
+F,compact_skip,weighted,8,1 2 3,42 43 44,parameter matched residual
+G,compact_long,weighted,8,1 2 3,42 43 44,parameter matched dilation
+H,narrow,weighted,8,1 2 3,42 43 44,narrow historical residual
+I,rf66 rf18 rf84,tree classification,NA,1 2 3,42 43 44,physics control
+J,RF plus selected temporal,equal and conservative blends,from snapshot,1 2 3,42 43 44,locked integration

@@ -12,14 +12,14 @@
     "features": "a0e85f789c94f3f81bba6c74b4bfc0475d1b15dc7b521594a92647127824eb18",
     "prepared_ready": "1194ba6f5d7dc85ddb14f3c47fca29e3f3f7672032b9efab358f33b13c306aaa",
     "waveform_lineage": "469a706a2934d995edba34fdd7a5a7cd2a686beac391b5270c4acd3bdd23d817",
-    "run_v2_temporal_repair.py": "2a3f7c21b0ce5b3b342bac36dcce32ff10293101f6ec2e09a30432703d0b3bc0",
+    "run_v2_temporal_repair.py": "7c84a9d3c29b660267aa748fb8c0431cafb4fd94d48122dac89c8dc4c1f4ea5f",
     "v2_temporal_repair.py": "15334b113864fc69433eebea70362aae4a010ffe6020a3af15fe02c93cace62f",
     "models.py": "82e9e691107a451f1d0d4445e2bcdffb3e36408a54cedc20c5e1b9b8ca82a552",
     "run_v2_physics_development.py": "bc3291218ba0eef9c3b688d9754a7b22c72bc646a6f308ffae13547bcbcd4bb0"
   },
   "choice": {
     "arm": "blend25_18_narrow_weighted_e8_local_then_smooth",
-    "temporal": "narrow_weighted_e8_local",
+    "temporal": "narrow_weighted_e8",
     "rf": "rf18",
     "spatial": "local_then_smooth",
     "temporal_weight": 0.25,
@@ -142,5 +142,33 @@
   "freeze_sha256": null,
   "torch": "2.11.0+cu128",
   "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
-  "cuda": "12.8"
+  "cuda": "12.8",
+  "training_fingerprint": {
+    "track_ot_v2.json": "bbb9ccb2fb13ce3b9163770639c1a244fbb1dff3e228f3c9ec5d9b32d2805bda",
+    "protocol.json": "ed55d1bfe743640892f99bc11ff507a151656a79432f1c1ae2e5cdba5a34be1e",
+    "run_track_ot_v2.py": "d7af55a3c91be173507994520cd8ac2a09d602123f22e68dcd0464c395701a44",
+    "v2_models.py": "cc4fa2cfa321f6b1d536d212822f384028abf47e981bd825ff312670c93dd00b",
+    "referral_selection.py": "ed968a6baa02bbc8fc48d0cad234655b1d030311d8e679a6eb3cf7db6927f28c",
+    "run_spatial_benchmark.py": "e5a4344276a0a1d656e1c23bf7201201f0e9d387d9502aedfac986eddc40c478",
+    "run_fusion.py": "b1a40062e60921faf55cdccb41ad31d29729b6bc0c935e54ff5de29b3e2e2ee0",
+    "run_physics_baselines.py": "ac0d1ae24ec7b0b1670caa8b39c5fc2c815f6289bdb6aadf450073663568eaad",
+    "features": "a0e85f789c94f3f81bba6c74b4bfc0475d1b15dc7b521594a92647127824eb18",
+    "prepared_ready": "1194ba6f5d7dc85ddb14f3c47fca29e3f3f7672032b9efab358f33b13c306aaa",
+    "waveform_lineage": "469a706a2934d995edba34fdd7a5a7cd2a686beac391b5270c4acd3bdd23d817",
+    "run_v2_temporal_repair.py": "2a3f7c21b0ce5b3b342bac36dcce32ff10293101f6ec2e09a30432703d0b3bc0",
+    "v2_temporal_repair.py": "15334b113864fc69433eebea70362aae4a010ffe6020a3af15fe02c93cace62f",
+    "models.py": "82e9e691107a451f1d0d4445e2bcdffb3e36408a54cedc20c5e1b9b8ca82a552",
+    "run_v2_physics_development.py": "bc3291218ba0eef9c3b688d9754a7b22c72bc646a6f308ffae13547bcbcd4bb0"
+  },
+  "original_freeze_sha256": "9e1d64f5797c10965ab2a7e64705b158feb3fe9d10d38154a0aa79034435f98e",
+  "original_choice": {
+    "arm": "blend25_18_narrow_weighted_e8_local_then_smooth",
+    "temporal": "narrow_weighted_e8_local",
+    "rf": "rf18",
+    "spatial": "local_then_smooth",
+    "temporal_weight": 0.25,
+    "greedy_gain_over_matched_rf": 0,
+    "exact_gain_over_matched_rf": 1,
+    "demonstrated_validation_complementarity": false
+  }
 }

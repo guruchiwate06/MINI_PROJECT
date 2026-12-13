@@ -1,0 +1,31 @@
+name: Rail-VIVID deep diagnosis checks
+
+on:
+  push:
+    branches: [research/rail-vivid-deep-diagnosis]
+  pull_request:
+    paths:
+      - 'model_training/rail_care/test_deep_diagnosis.py'
+      - 'research/rail_vivid_deep_diagnosis/**'
+      - '.github/workflows/rail-vivid-deep-diagnosis.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  diagnosis-checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy pandas scipy scikit-learn
+      - run: python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: python research/rail_vivid_deep_diagnosis/scripts/verify_diagnosis_evidence.py
+      - run: python -m unittest discover -s model_training/rail_care -p test_deep_diagnosis.py -v
+      - run: python -m unittest discover -s model_training/rail_care -p test_v2_temporal_repair.py -v

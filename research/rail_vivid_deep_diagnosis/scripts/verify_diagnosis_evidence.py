@@ -71,6 +71,7 @@ FORBIDDEN_SUBSTRINGS = ["private_cache", "acceleration.npy", ".pt\""]
 def main() -> int:
     missing_docs = [d for d in REQUIRED_DOCS if not (ROOT / d).exists() or (ROOT / d).stat().st_size == 0]
     missing_ev = [e for e in REQUIRED_EVIDENCE if not (EVIDENCE / e).exists() or (EVIDENCE / e).stat().st_size == 0]
+    cfg_path = ROOT / "configs" / "experiment_configs.json"
     figs = sorted(FIGURES.glob("*.png")) if FIGURES.exists() else []
 
     if missing_docs:
@@ -78,6 +79,9 @@ def main() -> int:
         return 1
     if missing_ev:
         print(f"MISSING OR EMPTY EVIDENCE: {missing_ev}", file=sys.stderr)
+        return 1
+    if not cfg_path.exists() or cfg_path.stat().st_size == 0:
+        print(f"MISSING EXPERIMENT CONFIG: {cfg_path}", file=sys.stderr)
         return 1
     if len(figs) < 7:
         print(f"EXPECTED >= 7 FIGURES, FOUND {len(figs)}: {[f.name for f in figs]}", file=sys.stderr)

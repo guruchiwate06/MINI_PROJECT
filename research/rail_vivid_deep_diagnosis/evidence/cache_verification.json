@@ -1,0 +1,32 @@
+{
+  "status": "PASSED",
+  "expected_heldout_hits": {
+    "rf18__greedy": 47,
+    "rf18__exact": 47,
+    "blend25_narrow__greedy": 44,
+    "blend25_narrow__exact": 44,
+    "rf66__greedy": 42,
+    "rf84__greedy": 41,
+    "archive_local_then_smooth__greedy": 44,
+    "archive_blend_local_mean__greedy": 42,
+    "archive_full__greedy": 10,
+    "archive_full__exact": 14
+  },
+  "observed_heldout_hits": {
+    "archive_blend_local_mean__exact": 42,
+    "archive_blend_local_mean__greedy": 42,
+    "archive_full__exact": 14,
+    "archive_full__greedy": 10,
+    "archive_local_then_smooth__exact": 44,
+    "archive_local_then_smooth__greedy": 44,
+    "blend25_narrow__exact": 44,
+    "blend25_narrow__greedy": 44,
+    "rf18__exact": 47,
+    "rf18__greedy": 47,
+    "rf66__exact": 42,
+    "rf66__greedy": 42,
+    "rf84__exact": 41,
+    "rf84__greedy": 41
+  },
+  "elapsed_seconds": 48.6414
+}

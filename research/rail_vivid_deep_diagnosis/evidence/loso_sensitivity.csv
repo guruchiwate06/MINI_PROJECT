@@ -1,0 +1,5 @@
+model_a,model_b,full_81_delta,loso_min_delta,loso_max_delta,loso_negative_count,loso_zero_count,loso_positive_count,loso_by_dropped_site,seed_deltas,fold_deltas
+rf18_lts,archive_lts,3,-2,6,2,0,7,S1:+5;S2:-1;S3:+3;S4:+4;S5:+4;S6:+1;S7:-2;S8:+4;S9:+6,s42:+1;s43:+1;s44:+1,F1:+2;F2:+0;F3:+1
+rf18_lts,blend25_lts,3,1,5,0,0,9,S1:+2;S2:+2;S3:+3;S4:+3;S5:+2;S6:+3;S7:+3;S8:+1;S9:+5,s42:+1;s43:+1;s44:+1,F1:+2;F2:+1;F3:+0
+rf18_lts,archive_full,37,30,36,0,0,9,S1:+35;S2:+36;S3:+30;S4:+33;S5:+30;S6:+33;S7:+31;S8:+36;S9:+32,s42:+14;s43:+10;s44:+13,F1:+10;F2:+15;F3:+12
+blend25_lts,archive_lts,0,-5,3,3,1,5,S1:+3;S2:-3;S3:+0;S4:+1;S5:+2;S6:-2;S7:-5;S8:+3;S9:+1,s42:+0;s43:+0;s44:+0,F1:+0;F2:-1;F3:+1

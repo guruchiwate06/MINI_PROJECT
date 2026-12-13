@@ -1,0 +1,23 @@
+stage,experiment_id,split_scope,model_key,localization_or_policy,val_k1_hits_27,val_k3_exact_27,oof_k3_greedy_585,oof_k5_greedy_585,test_primary_greedy_81,test_primary_exact_81,test_origin_min_max_81,test_2pass_81,notes
+baseline,EXP_00_archive_full,test_exposed,p_archive_full,discrete_5m_mean_greedy,,,,,10,14,,,TRACK-OT++ v1 historical baseline
+baseline,EXP_01_archive_lts,dev+test,p_archive_blend,discrete_5m_lts_greedy,,,,,44,44,37..46,43,Archived RF66 + TCN local then smooth
+baseline,EXP_02_blend25_narrow,dev+test,p_blend25_narrow,discrete_5m_lts_greedy,20,18,262,399,44,44,36..44,50,Repaired narrow TCN 25% + rf18 75%
+baseline,EXP_03_rf18_lts,dev+test,p_rf18,discrete_5m_lts_greedy,18,17,262,411,47,47,33..47,54,18-feature RF local then smooth (global max at origin 0)
+phase_b,EXP_B2_rf18_cont_box10,dev+test,p_rf18,cont_box10,21,26,269,379,47,45,47..47,58,Removes 5m quantization; completely invariant to origin
+phase_b,EXP_B2_rf18_cont_gauss35,dev,p_rf18,cont_gauss_sig3_5,19,20,238,341,,,,,Too narrow for +-5-7m physical scatter
+phase_b,EXP_B2_rf18_parabolic5,dev,p_rf18,discrete_parabolic_5m,18,26,259,402,,,,,3-point quadratic refinement on 5m bins
+phase_f,EXP_F1_rf18_peak_exact,dev,p_rf18,discrete_5m_lts_peaks_exact,18,27,260,411,,,,,Fixes exact MILP plateau shoulder splitting (17->27/27)
+phase_e,EXP_E3_logit_blend25_5m,dev,p_logit_blend25,discrete_5m_lts,19,20,269,398,,,,,Replaces linear prob blend before logit()
+phase_e,EXP_E3_logit_blend25_cont,dev+test,p_logit_blend25,cont_box10,21,26,272,372,49,47,49..49,60,Logit blend + continuous box10; still -1 LOSO on S9
+phase_e,EXP_E3_rank_blend25_5m,dev,p_rank_blend25,discrete_5m_lts,18,19,273,397,,,,,Per-run rank percentile blend on discrete 5m
+phase_d,EXP_D3_mad_ent12_5m,dev,p_mad_ent12,discrete_5m_lts,20,17,271,409,,,,,Drops Ch2 speed-drifted IQR (rho=-0.814)
+phase_d,EXP_D3_mad_ent12_cont,dev,p_mad_ent12,cont_box10,24,27,275,382,,,,,Strong dev gain combining MAD+Entropy + continuous box10
+phase_d,EXP_D4_hgb18_lts,dev+test,p_hgb18,discrete_5m_lts,21,18,273,408,39,39,33..48,36,8x fewer nodes than RF18 but loses Site 5 & 8 on 5m@0
+phase_d,EXP_D4_hgb12_lts,dev,p_hgb12,discrete_5m_lts,24,18,282,408,,,,,Highest inner OOF K=3 (282/585) on discrete 5m
+phase_k,EXP_K_hgb12_cont_box10,dev+test,p_hgb12,cont_box10,24,27,276,387,48,45,48..48,54,#1 dev composite winner (0.74239); LOSO -2..+4 vs rf18
+phase_k,EXP_K_rf18_softambig_cont,dev+test,p_rf18_softambig,cont_box10,21,27,274,386,50,48,50..50,56,6-10m Gaussian soft pos + cont_box10; LOSO [0,+7] vs rf18
+phase_d,EXP_D4_rf18_run_scaled,dev,p_rf18_run_robust_scaled,discrete_5m_lts,15,17,210,,,,,,Negative result: single-site val AUC 0.950 -> OOF 0.732
+phase_d,EXP_D4_shallow_mlp18,dev,p_shallow_mlp_18,discrete_5m_lts,21,19,229,,,,,,Negative result: overfits single-site val -> drops OOF K=3
+phase_g,EXP_G1_rf18_softambig_5m,dev,p_rf18_softambig,discrete_5m_lts,18,15,271,415,,,,,6-10m w=0.5 ambiguity recovers shoulder peaks
+phase_f,EXP_ORACLE_top5_rf18,test_nondeployable,p_rf18,oracle_rerank_top5_peaks,,,,,61,,,,,,,NONDEPLOYABLE ORACLE UPPER BOUND (+14 in ranks 4-5)
+phase_f,EXP_ORACLE_top10_blend25,test_nondeployable,p_blend25_narrow,oracle_rerank_top10_peaks,,,,,68,,,,,,,NONDEPLOYABLE ORACLE UPPER BOUND (+24 in ranks 4-10)

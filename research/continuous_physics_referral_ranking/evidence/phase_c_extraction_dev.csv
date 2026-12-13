@@ -1,0 +1,5 @@
+extractor,source,mode,val_candidates,oof_candidates,val_k1_hits,val_k1_opps,val_k3_exact,oof_k3_greedy,oof_k3_opps,oof_k5_greedy
+box10_local_max,box10,local_max,1133,10620,21,27,23,276,585,393
+box10_prominence,box10,prominence,724,7217,21,27,23,264,583,374
+box10_local_max_c25,box10,local_max_centroid2.5m,1133,10620,21,27,27,277,585,398
+multiscale_union_local_max,multiscale_union,local_max,1416,14085,21,27,23,276,585,392

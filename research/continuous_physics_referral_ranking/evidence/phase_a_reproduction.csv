@@ -1,0 +1,14 @@
+benchmark,hits,opportunities,rate
+outer_val_k1_greedy,21,27,0.777778
+outer_val_k3_greedy,27,27,1.0
+outer_val_k3_exact,27,27,1.0
+train_inner_oof_k3_greedy,274,585,0.468376
+train_inner_oof_k3_exact,273,585,0.466667
+train_inner_oof_k5_greedy,386,585,0.659829
+test_primary_1pass_k3_tol5_greedy,50,81,0.617284
+test_primary_1pass_k3_tol5_exact,48,81,0.592593
+test_tol10_1pass_k3_greedy,52,81,0.641975
+test_tol15_1pass_k3_greedy,55,81,0.679012
+test_2passes_k3_tol5_greedy,56,81,0.691358
+test_origins_min_to_max,50,50,0.617284
+loso_vs_rf18_lts_min_to_max,0,7,0.037037

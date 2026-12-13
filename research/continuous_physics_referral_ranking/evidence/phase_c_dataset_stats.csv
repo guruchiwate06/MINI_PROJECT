@@ -1,0 +1,4 @@
+fold,oof_runs,oof_candidates,oof_pos_le5m,oof_ambig_5_18m,oof_bg_gt18m,val_runs,val_candidates,val_pos_le5m
+1,13,1743,141,109,1493,3,32,10
+2,13,947,111,143,693,3,171,6
+3,13,848,123,107,618,3,175,8

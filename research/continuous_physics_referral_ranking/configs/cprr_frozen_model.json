@@ -1,0 +1,37 @@
+{
+  "campaign": "Continuous Physics-Aware Referral Ranking (CPRR)",
+  "frozen_model_name": "CPRR-3f_res25_hgb_morph_det",
+  "selection_rule": "uses_tcn==0 & val_k1_hits>=21 & oof_slow>=0.48 & oof_fast>=0.44 -> max(oof_k3_greedy, -oof_k3_mae_m, -val_k1_mae_m)",
+  "dev_metrics": {
+    "val_k1_hits": 21,
+    "val_k1_opps": 27,
+    "val_k1_mae_m": 1.3586,
+    "val_k3_greedy": 27,
+    "val_k3_exact": 23,
+    "oof_k3_greedy": 283,
+    "oof_k3_exact": 281,
+    "oof_k3_opps": 585,
+    "oof_k3_mae_m": 2.0261,
+    "oof_k5_greedy": 390,
+    "oof_slow_rate": 0.5,
+    "oof_fast_rate": 0.4808,
+    "oof_atob_rate": 0.5156,
+    "oof_btoa_rate": 0.4639,
+    "oof_per_site": "1:9/78;2:21/78;3:43/78;4:38/39;5:52/78;6:19/39;7:7/39;8:52/78;9:42/78",
+    "mean_fold_fit_inf_s": 0.2165,
+    "model_name": "CPRR-3f_res25_hgb_morph_det",
+    "extractor_tag": "box10_local_max",
+    "uses_tcn": 0,
+    "description": "Residual alpha=0.25 HGB morph+detector only"
+  },
+  "extractor_tag": "box10_local_max",
+  "reference_baseline": "CPRR_REFERENCE_50 (dev_winner_p_rf18_softambig_cont_box10)",
+  "lineage": {
+    "prepared_ready_sha256": "1194ba6f5d7dc85ddb14f3c47fca29e3f3f7672032b9efab358f33b13c306aaa",
+    "sites_sha256": "c7e079898333d7952a9eddfa9133081031da691dd20cd7ccd578f4b0f1ef7242",
+    "windows_sha256": "20cdefe75706a689814b538860cb58ce70a31b126cd1903d729171cdb4d977ae",
+    "runs_sha256": "33fd58970039d471a349f795351005e3bf62c576479ff77e2e0970eda4c577e9",
+    "features_sha256": "a0e85f789c94f3f81bba6c74b4bfc0475d1b15dc7b521594a92647127824eb18",
+    "waveform_count": 20
+  }
+}

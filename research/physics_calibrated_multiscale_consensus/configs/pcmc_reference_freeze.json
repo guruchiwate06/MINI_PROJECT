@@ -1,0 +1,82 @@
+{
+  "freeze_id": "PCMC_REFERENCE_FREEZE",
+  "parent_commit": "769d57594e555cac303e57a99b82e06346dc332d",
+  "lineage": {
+    "prepared_ready_sha256": "1194ba6f5d7dc85ddb14f3c47fca29e3f3f7672032b9efab358f33b13c306aaa",
+    "sites_sha256": "c7e079898333d7952a9eddfa9133081031da691dd20cd7ccd578f4b0f1ef7242",
+    "windows_sha256": "20cdefe75706a689814b538860cb58ce70a31b126cd1903d729171cdb4d977ae",
+    "runs_sha256": "33fd58970039d471a349f795351005e3bf62c576479ff77e2e0970eda4c577e9",
+    "features_sha256": "a0e85f789c94f3f81bba6c74b4bfc0475d1b15dc7b521594a92647127824eb18",
+    "waveform_count": 20
+  },
+  "robust18_cols_ordered": [
+    "channel1_iqr",
+    "channel2_iqr",
+    "channel3_iqr",
+    "channel4_iqr",
+    "channel5_iqr",
+    "channel6_iqr",
+    "channel1_mad",
+    "channel2_mad",
+    "channel3_mad",
+    "channel4_mad",
+    "channel5_mad",
+    "channel6_mad",
+    "channel1_entropy",
+    "channel2_entropy",
+    "channel3_entropy",
+    "channel4_entropy",
+    "channel5_entropy",
+    "channel6_entropy"
+  ],
+  "folds": [
+    1,
+    2,
+    3
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "rf_params": {
+    "n_estimators": 128,
+    "min_samples_leaf": 4,
+    "max_depth": 12,
+    "class_weight": "balanced_subsample",
+    "max_features": "sqrt",
+    "soft_ambiguity_band_m": [
+      6.0,
+      10.0
+    ],
+    "soft_ambiguity_weight": 0.5
+  },
+  "spatial_params": {
+    "local_raw_weight": 0.5,
+    "kernel": "box",
+    "radius_m": 10.0,
+    "step_m": 0.5,
+    "min_spacing_m": 20.0,
+    "tolerance_m": 5.0,
+    "budget": 3
+  },
+  "reconciled_references": {
+    "cprr0_test_peak_scaff": "50/81 (exact 50, MAE 2.5754 m)",
+    "cprr0_test_full_grid": "50/81 (exact 48)",
+    "cprr1_test_peak_scaff": "50/81 (exact 50, peak_prob MAE 2.4606 m, det_soft_box10_at_centroid MAE 2.4511 m)",
+    "cprr0_oof_full_grid_all_sites": "274/585 (exact 273)",
+    "cprr0_oof_peak_scaff_sites_tr": "276/585 (exact 276)",
+    "test_2passes_peak_scaff_c0": "56/81 (exact 55)",
+    "test_2passes_peak_scaff_c25": "57/81 (exact 55)",
+    "peak_coord_max_diff_m": 0.0
+  },
+  "elapsed_seconds": 109.2351,
+  "gpu_telemetry": {
+    "gpu_name": "NVIDIA GeForce RTX 5070 Laptop GPU",
+    "vram_used_mib": 298,
+    "vram_free_mib": 7594,
+    "vram_total_mib": 8151,
+    "gpu_util_pct": 0,
+    "gpu_temp_c": 35
+  }
+}

@@ -1,0 +1,9 @@
+source,pool,pos_peaks,pos_mean_persistence,neg_mean_persistence,pos_mean_drift_span_m,pos_split_r5_frac
+rf18_softambig,box10,1254,4.663,4.456,4.192,0.5526
+rf18_softambig,box5,1165,4.619,4.486,4.093,0.6936
+rf18_softambig,union_5_10,1556,4.536,4.334,4.131,0.5604
+rf18_softambig,union_3_5_10,1674,4.477,4.278,4.096,0.5299
+rf18_ens9,box10,1252,4.658,4.442,4.146,0.5264
+rf18_ens9,box5,1162,4.59,4.471,4.03,0.7031
+rf18_ens9,union_5_10,1562,4.508,4.322,4.055,0.5423
+rf18_ens9,union_3_5_10,1670,4.453,4.266,4.014,0.5168

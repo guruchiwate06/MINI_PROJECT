@@ -1,0 +1,21 @@
+{
+  "max_features_sqrt_13orders": {
+    "mean_std": 0.02039,
+    "p95_std": 0.03866,
+    "max_diff_vs_ref": 0.21841
+  },
+  "max_features_0.5_4orders": {
+    "mean_std": 0.01534,
+    "p95_std": 0.03652,
+    "max_diff_vs_ref": 0.20705
+  },
+  "max_features_1.0_4orders": {
+    "mean_std": 0.0037,
+    "p95_std": 0.01011,
+    "max_diff_vs_ref": 0.15609
+  },
+  "bitwise_parity_max_diff": 3.3306690738754696e-16,
+  "oof_peak_ens_std_hit_mean": 0.08173,
+  "oof_peak_ens_std_miss_mean": 0.03438,
+  "elapsed_seconds": 219.2289
+}

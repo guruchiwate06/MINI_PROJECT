@@ -1,0 +1,5 @@
+speed_kmh,n_neg_windows,phys_mad_no2_med,phys_rms_bogie_med,phys_rms_ch2_faxle_med,phys_ch2_excess_over_ch4_med,phys_hf_frac_bogie_baxle_med,phys_kurt_no2_max_med
+20.0,979,0.11997,0.23382,0.36417,0.67004,0.15491,4.33144
+22.5,2538,0.1287,0.24869,0.3543,0.61337,0.1475,3.92613
+25.0,1009,0.16102,0.34869,0.35337,0.56456,0.16492,2.21355
+27.5,626,0.18417,0.40501,0.35491,0.51205,0.15525,2.05274

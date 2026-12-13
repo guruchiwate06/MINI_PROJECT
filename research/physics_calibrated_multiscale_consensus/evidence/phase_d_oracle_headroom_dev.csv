@@ -1,0 +1,9 @@
+source,pool,oof_candidates,val_candidates,oof_opps,oof_avail_oracle_NONDEPLOYABLE,oof_feasible_k3_oracle_NONDEPLOYABLE,oof_operational_best_achieved,val_opps,val_avail_oracle_NONDEPLOYABLE,val_feasible_k3_oracle_NONDEPLOYABLE,val_operational_best_achieved
+rf18_softambig,box10,10620,1133,585,561,351,277,27,27,27,27
+rf18_softambig,box5,11880,1289,585,545,350,265,27,27,27,27
+rf18_softambig,union_5_10,14057,1460,585,572,351,277,27,27,27,27
+rf18_softambig,union_3_5_10,15402,1539,585,582,351,277,27,27,27,27
+rf18_ens9,box10,10551,1104,585,558,351,273,27,27,27,27
+rf18_ens9,box5,11899,1287,585,540,351,255,27,27,27,26
+rf18_ens9,union_5_10,14141,1456,585,570,351,273,27,27,27,27
+rf18_ens9,union_3_5_10,15428,1543,585,577,351,273,27,27,27,27

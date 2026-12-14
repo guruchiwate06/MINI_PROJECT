@@ -39,6 +39,21 @@ REQUIRED_DELIVERABLES = [
     "INDIAN_RAILWAY_SOURCES_REGISTER.csv",
     "INDIAN_RAILWAY_DATASET_DISCOVERY.md",
     "INDIAN_TDMS_DATA_INTERFACE_SPEC.md",
+    "TDMS_DATASET_ACQUISITION_REPORT.md",
+    "TDMS_DATASET_MASTER_REGISTER.csv",
+    "TDMS_DATASET_MANIFEST.json",
+    "TDMS_DATASET_CHECKSUMS.sha256",
+    "TDMS_STORAGE_AUDIT.md",
+    "TDMS_EXTERNAL_EXPOSURE_REGISTER.csv",
+    "TDMS_SEALED_DATA_MANIFEST.json",
+    "TDMS_DOWNLOAD_FAILURE_REGISTER.csv",
+    "TDMS_INDIAN_DATA_INVENTORY.csv",
+    "TDMS_INDIAN_DATA_USABILITY_MATRIX.md",
+    "TDMS_GOVERNMENT_SPECIFICATION_REGISTER.csv",
+    "TDMS_RESTRICTED_DATA_REGISTER.csv",
+    "TDMS_ADDITIONAL_GLOBAL_DISCOVERY.md",
+    "TDMS_INDIAN_GEOSPATIAL_AUDIT.md",
+    "DRAFT_GOVERNMENT_DATA_REQUEST.md",
 ]
 
 REQUIRED_EVIDENCE = [
@@ -54,7 +69,7 @@ REQUIRED_EVIDENCE = [
     "indian_search_screened.json",
 ]
 
-PRIVATE_PATH_MARKERS = ("C:/Users/", "C:\\Users\\", "E:/Mini-Project", "E:\\Mini-Project")
+PRIVATE_PATH_MARKERS = ("C:/Users/", "C:\\Users\\", "D:/Mini-Project", "D:\\Mini-Project", "E:/Mini-Project", "E:\\Mini-Project")
 
 
 def main() -> None:
@@ -69,7 +84,7 @@ def main() -> None:
 
     # Privacy / machine-path hygiene check across public .md/.csv/.json outputs (excluding scripts/)
     path_leaks = []
-    for p in list(ROOT.glob("*.md")) + list(ROOT.glob("*.csv")) + list(ROOT.glob("*.json")) + list(EVIDENCE.glob("*")) + list(CONFIGS.glob("*")):
+    for p in list(ROOT.glob("*.md")) + list(ROOT.glob("*.csv")) + list(ROOT.glob("*.json")) + list(ROOT.glob("*.sha256")) + list(EVIDENCE.glob("*")) + list(CONFIGS.glob("*")):
         if not p.is_file():
             continue
         txt = p.read_text(encoding="utf-8", errors="ignore")

@@ -28,8 +28,8 @@ def main() -> None:
         f = by_key[k]
         md5_exp = (f.get("checksum") or "").replace("md5:", "")
         jobs.append(("16980643", k, BASE / "onboardeu_16980643" / k, md5_exp, int(f["size"])))
-    print(f"Downloading {len(jobs)} OnboardEU Tier-B sites ({sum(j[4] for j in jobs)/1e9:.3f} GB, max_workers=2)...", flush=True)
-    with concurrent.futures.ThreadPoolExecutor(max_workers=2) as ex:
+    print(f"Downloading {len(jobs)} OnboardEU Tier-B sites ({sum(j[4] for j in jobs)/1e9:.3f} GB, max_workers=5)...", flush=True)
+    with concurrent.futures.ThreadPoolExecutor(max_workers=5) as ex:
         for res in ex.map(lambda args: download_one(*args), jobs):
             name, ok, msg = res
             print(f"  [{'OK' if ok else 'FAIL'}] {name}: {msg}", flush=True)

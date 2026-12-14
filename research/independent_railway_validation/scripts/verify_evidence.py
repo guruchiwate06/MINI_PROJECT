@@ -44,6 +44,7 @@ REQUIRED_EVIDENCE = [
     "external_candidates_byte_inspection.json",
     "phase_fh_metadata_audit.json",
     "external_freeze_dev_check.json",
+    "onboardeu_tierb_qc.json",
     "external_validation_results.json",
     "external_validation_by_site.csv",
 ]

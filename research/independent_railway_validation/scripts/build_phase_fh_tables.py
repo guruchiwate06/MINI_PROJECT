@@ -64,7 +64,7 @@ def build_site_register() -> None:
             })
 
     # CITEF 2 verified symptom-selected corrugation intervals
-    for iv, span_m in [("Interval_A", "4450-4465 m"), ("Interval_B", "5235-5255 m")]:
+    for iv, span_m in [("Interval_A", "4855-4914 m"), ("Interval_B", "5239-5326 m")]:
         rows.append({
             "site_id": f"CITEF_{iv}",
             "corpus": "CITEF_16569018",

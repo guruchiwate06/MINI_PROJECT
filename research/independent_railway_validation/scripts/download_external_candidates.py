@@ -39,14 +39,15 @@ def download_one(rid: str, key: str, out: Path, expected_md5: str = "", expected
         f"https://zenodo.org/api/records/{rid}/files/{key}/content",
     ]
     last_err = ""
-    for attempt in range(4):
+    for attempt in range(16):
         url = urls[attempt % 2]
         # Only resume if attempt > 0 or part exists and size < expected
         if part.exists() and expected_size and part.stat().st_size >= expected_size:
             part.unlink(missing_ok=True)
         cmd = [
             "curl.exe", "-4", "-f", "-L", "-C", "-",
-            "--connect-timeout", "20", "--max-time", "1200",
+            "--connect-timeout", "20", "--max-time", "3600",
+            "--speed-limit", "5000", "--speed-time", "30",
             "-s", "-S", "-A", "RailVIVID-IndepVal/1.0",
             "-o", str(part), url,
         ]
@@ -67,7 +68,7 @@ def download_one(rid: str, key: str, out: Path, expected_md5: str = "", expected
                 break
             if "HTTP error 416" in last_err or "416" in last_err:
                 part.unlink(missing_ok=True)
-        time.sleep(2 * (attempt + 1))
+        time.sleep(min(15, 2 + attempt))
     return (f"{rid}/{key}", False, last_err)
 
 def main() -> None:

@@ -36,6 +36,9 @@ REQUIRED_DELIVERABLES = [
     "EXTERNAL_VALIDATION_LIMITATIONS.md",
     "IEEE_PUBLICATION_IMPACT_ASSESSMENT.md",
     "FINAL_INDEPENDENT_VALIDATION_VERDICT.md",
+    "INDIAN_RAILWAY_SOURCES_REGISTER.csv",
+    "INDIAN_RAILWAY_DATASET_DISCOVERY.md",
+    "INDIAN_TDMS_DATA_INTERFACE_SPEC.md",
 ]
 
 REQUIRED_EVIDENCE = [
@@ -47,6 +50,8 @@ REQUIRED_EVIDENCE = [
     "onboardeu_tierb_qc.json",
     "external_validation_results.json",
     "external_validation_by_site.csv",
+    "indian_discovery_summary.json",
+    "indian_search_screened.json",
 ]
 
 PRIVATE_PATH_MARKERS = ("C:/Users/", "C:\\Users\\", "E:/Mini-Project", "E:\\Mini-Project")

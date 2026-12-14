@@ -76,6 +76,26 @@ class TestIndependentValidationPrimitives(unittest.TestCase):
         # Verify 100% camera duplicate finding
         self.assertEqual(summary["duplicate_frames"]["identical_sha256_count"], 5119)
 
+    def test_indian_discovery_register_and_manifest_consistency(self) -> None:
+        import csv
+
+        root = SCRIPTS_DIR.parent
+        with (root / "INDIAN_RAILWAY_SOURCES_REGISTER.csv").open("r", encoding="utf-8", newline="") as f:
+            in_rows = list(csv.DictReader(f))
+        self.assertEqual(len(in_rows), 20)
+        for row in in_rows:
+            self.assertTrue(row["source_id"])
+            self.assertTrue(row["access_url"].startswith("https://"))
+            self.assertEqual(row["tier"], "Tier E")
+            self.assertTrue(row["verdict"].startswith("REJECT_"))
+
+        in_sum = json.loads((root / "evidence" / "indian_discovery_summary.json").read_text(encoding="utf-8"))
+        man = json.loads((root / "DATA_ACQUISITION_MANIFEST.json").read_text(encoding="utf-8"))
+        self.assertEqual(in_sum["qualifying_onboard_indian_datasets_found"], 0)
+        self.assertEqual(in_sum["indian_sources_register_rows"], len(in_rows))
+        self.assertEqual(man["deduplicated_register_rows"], in_sum["updated_global_register_rows"])
+        self.assertEqual(man["curated_deep_audited_corpora"], in_sum["updated_admission_matrix_rows"])
+
 
 if __name__ == "__main__":
     unittest.main()

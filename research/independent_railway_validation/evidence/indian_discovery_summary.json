@@ -1,0 +1,92 @@
+{
+  "campaign": "Indian Railway Vibration and Track Geometry Discovery Audit",
+  "qualifying_onboard_indian_datasets_found": 0,
+  "tier_a_count": 0,
+  "tier_b_count": 0,
+  "tier_c_count": 0,
+  "indian_sources_register_rows": 20,
+  "updated_global_register_rows": 368,
+  "updated_admission_matrix_rows": 19,
+  "programmatic_api_totals": {
+    "custom_india_api_raw_hits": 341,
+    "source_breakdown": {
+      "Zenodo": 282,
+      "Figshare": 2,
+      "GitHub": 7,
+      "OpenAlex_IN": 50
+    },
+    "mendeley_india_queries_hits": 0,
+    "harvard_dataverse_india_hits": 4,
+    "data_gov_in_title_counts": {
+      "railway": 414,
+      "track": 87,
+      "gauge": 62,
+      "metro": 95,
+      "itms_non_rail": 2,
+      "axle": 0,
+      "accelerometer": 0,
+      "derail": 0,
+      "oscillation": 0,
+      "vibration": 0,
+      "rdso": 0
+    }
+  },
+  "verified_blocking_statuses": {
+    "rdso_tm_sm_420_pdf": "HTTP 403 WAF on CLI curl (specs cross-verified via web index)",
+    "ponneri_mendeley_file": "HTTP 403 WAF on CLI curl (author request gated; wayside 600 Hz bridge SHM)",
+    "kaggle_indian_railway_failure_100k": "HTTP 403 API (auth required; tabular maintenance ops, non-waveform)",
+    "nit_jalandhar_sciencedirect_pdf": "HTTP 403 WAF",
+    "iop_chellaswamy_2018_pdf": "Paywall HTML landing (200 OK)",
+    "iricen_publications_endpoints": "HTTP 404 on /Publications, /Download, /books.html"
+  },
+  "verified_downloaded_indian_artifacts": [
+    {
+      "filename": "docs/IR_Year_Book_2022_23_English.pdf",
+      "bytes": 2652056,
+      "sha256": "9d20bf25ddb1e38f4c4826a01d536821e5e5b28cad680924d44d3d49e264e3df",
+      "note": "Official IR Year Book 2022-23 (pp.117-118 ITMS/TRC docs)"
+    },
+    {
+      "filename": "docs/IRICEN_Handbook_Track_Maintenance_v1.pdf",
+      "bytes": 14434530,
+      "sha256": "1aa224cea09b1f3897721c5e01e1d1df8a88ec424ba687896fdeab61890641b9",
+      "note": "IRICEN Track Maintenance Handbook (608 pp., TRC ch.6)"
+    },
+    {
+      "filename": "docs/CSIR_CSIO_Annual_Report_2006_07.pdf",
+      "bytes": 95425943,
+      "sha256": "19db89fa8d08527214830cbf1be348771d1805f646577282d674066ccc5c2cf5",
+      "note": "CSIR-CSIO AR 2006-07 (portable OMS trials)"
+    },
+    {
+      "filename": "frontiers_ponneri.pdf",
+      "bytes": 10735578,
+      "sha256": "9a6dd5a23fda21579356e58e76213affd3e3479e28f1839862c02336512e0393",
+      "note": "IIT Madras Ponneri bridge SHM open-access paper (14 pp., 600 Hz wayside)"
+    },
+    {
+      "filename": "tum_kumawat_iitk_2021.pdf",
+      "bytes": 574675,
+      "sha256": "ee4d4a65274012d64fdea3241e27ee8c2a9cafa8da4c52ddc3c40d190a6e7f6c",
+      "note": "Kumawat IIT Kanpur + Univ Stuttgart 2021 analytical paper (12 pp.)"
+    },
+    {
+      "filename": "zenodo_20080275_Indigenous_ITMS.pdf",
+      "bytes": 364113,
+      "sha256": "c439375b91c4675049b7c0fc6fff0d41d7e0308ac1f4ec60f73af47a5ea47b4d",
+      "note": "Student ESP32 narrow-gauge ITMS project PDF (8 pp.)"
+    },
+    {
+      "filename": "gh_tanish_sample_track.csv",
+      "bytes": 204,
+      "sha256": "fbaa07536c0fb544d2e21605b231a8c56df4b2917b360fc1b5e35011956d99ff",
+      "note": "GitHub Tanish2win/ITMS-IRIS 3-row illustrative demo CSV"
+    },
+    {
+      "filename": "gh_sneha_cropped_points.csv",
+      "bytes": 54463,
+      "sha256": "216cd1b0f25abad04ebdcf2a01e2630de167ec5fd0e12e8af33dfd4523aadda9",
+      "note": "GitHub Snehanaik-754 2D rail-head laser scan sample (4,636 lines)"
+    }
+  ]
+}

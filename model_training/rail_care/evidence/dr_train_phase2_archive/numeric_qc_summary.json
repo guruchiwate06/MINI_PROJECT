@@ -1,0 +1,215 @@
+{
+  "archive_membership_eligible": 6318,
+  "batch_size": 100,
+  "bytes": 138788359897,
+  "dependencies": {
+    "h5py": "3.14.0",
+    "numpy": "2.4.6",
+    "python": "3.11.17",
+    "scipy": "1.17.1"
+  },
+  "exact_waveform_digests_shared_across_traversals": 0,
+  "field_failures": {
+    "gps_mat_ValueError": 8,
+    "gps_time": 1,
+    "invalid_waveform_shape_or_length": 69
+  },
+  "manifest_sha256": "d0eee890b4b88711bedbbf2f51b15ea57551fe5ba0b019a85aabe706f83b176a",
+  "overall": {
+    "numeric_qc_pass": 6240,
+    "review": 78
+  },
+  "publisher_md5": "4162d8050b97c3b0a9618676d87e2e6e",
+  "regions": [
+    {
+      "numeric_qc_pass": 481,
+      "region": 1,
+      "vehicle": "LRV4306"
+    },
+    {
+      "numeric_qc_pass": 921,
+      "region": 2,
+      "vehicle": "LRV4306"
+    },
+    {
+      "numeric_qc_pass": 918,
+      "region": 3,
+      "vehicle": "LRV4306"
+    },
+    {
+      "numeric_qc_pass": 524,
+      "region": 4,
+      "review": 2,
+      "vehicle": "LRV4306"
+    },
+    {
+      "numeric_qc_pass": 537,
+      "region": 5,
+      "vehicle": "LRV4306"
+    },
+    {
+      "numeric_qc_pass": 687,
+      "region": 6,
+      "review": 2,
+      "vehicle": "LRV4306"
+    },
+    {
+      "numeric_qc_pass": 548,
+      "region": 7,
+      "review": 4,
+      "vehicle": "LRV4306"
+    },
+    {
+      "numeric_qc_pass": 351,
+      "region": 8,
+      "review": 1,
+      "vehicle": "LRV4306"
+    },
+    {
+      "numeric_qc_pass": 114,
+      "region": 1,
+      "review": 8,
+      "vehicle": "LRV4313"
+    },
+    {
+      "numeric_qc_pass": 235,
+      "region": 2,
+      "review": 15,
+      "vehicle": "LRV4313"
+    },
+    {
+      "numeric_qc_pass": 232,
+      "region": 3,
+      "review": 10,
+      "vehicle": "LRV4313"
+    },
+    {
+      "numeric_qc_pass": 63,
+      "region": 4,
+      "review": 4,
+      "vehicle": "LRV4313"
+    },
+    {
+      "numeric_qc_pass": 174,
+      "region": 5,
+      "review": 8,
+      "vehicle": "LRV4313"
+    },
+    {
+      "numeric_qc_pass": 197,
+      "region": 6,
+      "review": 9,
+      "vehicle": "LRV4313"
+    },
+    {
+      "numeric_qc_pass": 147,
+      "region": 7,
+      "review": 6,
+      "vehicle": "LRV4313"
+    },
+    {
+      "numeric_qc_pass": 111,
+      "region": 8,
+      "review": 9,
+      "vehicle": "LRV4313"
+    }
+  ],
+  "rule_sha256": {
+    "dr_train_validate_manifest.py": "710fe366a68697554ef9dd71ce74c85d0a2225645542acc6ea724ace1fc45a91",
+    "recheck_dr_train_channel_eight.py": "4da6c69a44406af43b4fc0ff144f37ee493a8e047073ed020d982f48bb5b7089",
+    "run_dr_train_canonical_numeric_qc.py": "c6dadf76f049affca89e983e45402698d95bb765a809926884d8b817db6cbf3b"
+  },
+  "scope": "Original waveform dimensions, finite values and minimum 256 samples. GPS shape, bounds and time checked. No label or signal-quality claims.",
+  "sensors": [
+    {
+      "channel": "1",
+      "numeric_qc_pass": 4976,
+      "vehicle": "LRV4306"
+    },
+    {
+      "channel": "2",
+      "numeric_qc_pass": 4976,
+      "vehicle": "LRV4306"
+    },
+    {
+      "channel": "3",
+      "numeric_qc_pass": 4976,
+      "vehicle": "LRV4306"
+    },
+    {
+      "channel": "4",
+      "numeric_qc_pass": 4976,
+      "vehicle": "LRV4306"
+    },
+    {
+      "channel": "5",
+      "numeric_qc_pass": 4976,
+      "vehicle": "LRV4306"
+    },
+    {
+      "channel": "gps",
+      "gps_mat_ValueError": 8,
+      "gps_time": 1,
+      "numeric_qc_pass": 4967,
+      "vehicle": "LRV4306"
+    },
+    {
+      "channel": "1",
+      "numeric_qc_pass": 1342,
+      "vehicle": "LRV4313"
+    },
+    {
+      "channel": "2",
+      "numeric_qc_pass": 1342,
+      "vehicle": "LRV4313"
+    },
+    {
+      "channel": "3",
+      "numeric_qc_pass": 1342,
+      "vehicle": "LRV4313"
+    },
+    {
+      "channel": "4",
+      "numeric_qc_pass": 1342,
+      "vehicle": "LRV4313"
+    },
+    {
+      "channel": "5",
+      "numeric_qc_pass": 1342,
+      "vehicle": "LRV4313"
+    },
+    {
+      "channel": "6",
+      "numeric_qc_pass": 1342,
+      "vehicle": "LRV4313"
+    },
+    {
+      "channel": "7",
+      "numeric_qc_pass": 1342,
+      "vehicle": "LRV4313"
+    },
+    {
+      "channel": "8",
+      "invalid_waveform_shape_or_length": 69,
+      "numeric_qc_pass": 1273,
+      "vehicle": "LRV4313"
+    },
+    {
+      "channel": "gps",
+      "numeric_qc_pass": 1342,
+      "vehicle": "LRV4313"
+    }
+  ],
+  "traversals_with_exact_waveform_shared": 0,
+  "vehicles": {
+    "LRV4306": {
+      "numeric_qc_pass": 4967,
+      "review": 9
+    },
+    "LRV4313": {
+      "numeric_qc_pass": 1273,
+      "review": 69
+    }
+  },
+  "verified_inventory_sha256": "ea4df3b5ec543181be4aa82ceba127a3ee67cbaf9236af00742f17ac31da6319"
+}

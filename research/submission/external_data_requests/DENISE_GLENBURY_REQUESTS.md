@@ -1,0 +1,7 @@
+# Prepared Denise–Glenbury records requests
+
+The [three preserved requests](../../phase4/DATA_ACCESS_REQUESTS.md) are ready for human review. They are addressed separately to the DR-Train authors, the Denise–Glenbury authors and Pittsburgh Regional Transit. The [verified contact routes](../../phase4/DATA_CUSTODIAN_REGISTER.md) identify publication and official records channels.
+
+The operator scope is the approximately 500 m Denise–Glenbury crossover section in Region 5. Request tamping and surfacing work during April 1–November 30, 2014 and July 1, 2015–January 30, 2016, including scope for documented 30-day follow-up. Request executed, cancelled and deferred dispositions, completion dates and source references, directional track/rail-side and start/end stationing, historical geometry and recording completeness. Request one de-identified example first if exports or linking permission require review. Do not infer negative follow-up from absent public reports.
+
+Ask the DR-Train source team for acquisition and GPS clocks, actual per-vehicle sampling and calibration, waveform export timing, trigger and drift handling. Ask the Denise–Glenbury team for the exact selected keys, fold allocations, exclusions, row-to-work linkage and the source of any executed-work and follow-up verification. The [request schema](../../phase4/DATA_ACCESS_REQUESTS.md#example-schema) specifies the required join fields. External requests await human authorization.

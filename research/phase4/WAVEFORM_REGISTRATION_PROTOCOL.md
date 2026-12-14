@@ -1,0 +1,8 @@
+# Waveform registration protocol
+
+1. Pin archive release, vehicle, mount map, direction, calibration revision and acquisition clocks. Verify native sample cadence using DAQ configuration and independent clocked events. Confirm GNSS timezone rules and full recording start/end conventions.
+2. Use two or more independent time anchors for an affine fit t(i) = α + βi. Reserve independent anchors or control landmarks for validation. Identify discontinuities and estimate segment-dependent drift/jitter. Exclude fallback interpolation across time gaps or unwrap failures.
+3. Project measured speed and GNSS onto a date-valid, direction-specific geometry. Correct lever arms and validate control points. Record spatial support and uncertainty from clocks, speed, projection, re-sampling and reference survey.
+4. Before comparison, freeze independent tolerances, valid speed bounds, minimum support and physical wavelength bands. Require spatial sample spacing strictly below half the shortest wavelength (12 mm for 24 mm) and anti-aliasing with a verified sensor bandwidth. Use a larger safety margin for interpolation. Register acceptable alignment residuals separately for the 5 m site-matching experiment.
+5. Validate registered positions and wavelength response on blind landmarks or calibrated surveyed intervals. Publish per-vehicle coverage and rejection reasons. Report transfer by measured speed and mount, with uncertainty.
+6. Run physical transfer only on traversals passing all gates. The registered DR-Train count remains zero. **`BLOCKED_DATA`**. [Calibration evidence](CALIBRATION_EVIDENCE.md)

@@ -1,0 +1,22 @@
+{
+  "fingerprint": {
+    "track_ot_v2.json": "bbb9ccb2fb13ce3b9163770639c1a244fbb1dff3e228f3c9ec5d9b32d2805bda",
+    "protocol.json": "ed55d1bfe743640892f99bc11ff507a151656a79432f1c1ae2e5cdba5a34be1e",
+    "run_track_ot_v2.py": "d7af55a3c91be173507994520cd8ac2a09d602123f22e68dcd0464c395701a44",
+    "v2_models.py": "cc4fa2cfa321f6b1d536d212822f384028abf47e981bd825ff312670c93dd00b",
+    "referral_selection.py": "ed968a6baa02bbc8fc48d0cad234655b1d030311d8e679a6eb3cf7db6927f28c",
+    "run_spatial_benchmark.py": "e5a4344276a0a1d656e1c23bf7201201f0e9d387d9502aedfac986eddc40c478",
+    "run_fusion.py": "b1a40062e60921faf55cdccb41ad31d29729b6bc0c935e54ff5de29b3e2e2ee0",
+    "run_physics_baselines.py": "ac0d1ae24ec7b0b1670caa8b39c5fc2c815f6289bdb6aadf450073663568eaad",
+    "features": "a0e85f789c94f3f81bba6c74b4bfc0475d1b15dc7b521594a92647127824eb18",
+    "prepared_ready": "1194ba6f5d7dc85ddb14f3c47fca29e3f3f7672032b9efab358f33b13c306aaa"
+  },
+  "waveform_lineage": "469a706a2934d995edba34fdd7a5a7cd2a686beac391b5270c4acd3bdd23d817",
+  "part": "validation",
+  "source": "bc3291218ba0eef9c3b688d9754a7b22c72bc646a6f308ffae13547bcbcd4bb0",
+  "outputs": {
+    "physics_development.csv": "e4a4a0e8829b7a0f530746ba35e459454a669fa7dd1a02f5c23b91828dbb4a62",
+    "physics_fit_resources.csv": "7d808d406a4a47e2a780c994747f5f7de4e32fea26dc94ae8532625addef0eef",
+    "physics_window_metrics.csv": "5720ec339507ac9399445725631b61a3381f00f5876bc0ecfbec8cee6734cbbb"
+  }
+}

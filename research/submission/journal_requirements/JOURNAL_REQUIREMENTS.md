@@ -1,0 +1,18 @@
+# Railway Engineering Science submission requirements
+
+Checked December 10, 2026. The publisher defines the journal's scope as rail transit engineering and emerging railway technologies. The topic fits as an **Original Article** on inspection evaluation and measured railway signals. The official Original Article instructions examined give no fixed word or page cap. No ordinary submission deadline is listed. The review model is single blind. Southwest Jiaotong University covers the open-access publication charges. No APC waiver application is needed under the stated model. [Scope and charge coverage](https://link.springer.com/journal/40534/aims-and-scope) · [Publisher instructions and editorial procedure](https://link.springer.com/journal/40534/submission-guidelines) · [Open access and fees](https://link.springer.com/journal/40534/how-to-publish-with-us)
+
+| Topic | Official requirement and disposition |
+| --- | --- |
+| Editable text | Word and LaTeX editable sources are accepted. Plain Times Roman is suggested. Use automatic page numbering, numbered headings up to three levels, native tables and an equation editor. DOCX is the primary file in this package. |
+| Abstract and keywords | 150–250 words, no undefined abbreviations or unresolved references. Supply four to six keywords. |
+| Title information | Title, all named authors/affiliations, corresponding author and active email. Include ORCID where available. Confirm author order and current affiliation; no ORCID was inferred. |
+| Tables and figures | Consecutive Arabic callouts. Native tables. Supply electronic artwork, software and caption, embed vector fonts and use adequate lettering. EPS is preferred for vector art, with 300 dpi for halftone, 600 for combination and 1,200 for bitmap line art. The main text uses M1=Fig1, M2=Fig2, M3=Fig4 in the source inventory. If uploading electronic figures separately, use journal file numbering Fig1/Fig2/Fig3. |
+| References | Number references in order of citation, use bracketed numbers in prose, and include DOI links when available. |
+| Supplement | Upload supporting files in accepted formats and cite each in text with a descriptive caption. Use the supplement PDF for review and retain the editable version. Header/title information and file identifiers should be coordinated by the corresponding author in the portal. |
+| Research integrity | The authors must approve the submission and disclose overlapping dissemination and required permissions. Prepare individual contributions, relevant funding and competing interests, and data/material/code availability before submission. The data and code statements document unavailable artifacts and provider releases. |
+| AI use | Authorship is accountable to humans. Use of generative editorial assistance beyond copy editing is documented in the methods. Confirm the scope and wording before submission. Figures were plotted from frozen evidence with Matplotlib. |
+| Portal | Follow the publisher's Editorial Manager submission link, select Original Article, enter author/declaration fields, add editable manuscript and supplementary files, and inspect the generated merged proof. The author portal may display additional fields at the time of submission. |
+| Highlights and graphical abstract | The checked public instructions do not prescribe them for Original Articles. The pipeline figure communicates the decision workflow within the manuscript. |
+
+The [official author guidelines](https://link.springer.com/journal/40534/submission-guidelines) control formatting, permissions and submission. Structural Health Monitoring is a possible alternative after independent corridor evidence strengthens the scope. [Prior venue comparison](../../phase4/PUBLICATION_VENUES.md)

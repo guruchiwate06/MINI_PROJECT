@@ -1,0 +1,138 @@
+{
+  "verified_rebuilt_archive_bytes": 138788359897,
+  "counts": {
+    "directories": 8,
+    "files": 49234,
+    "other_files": 17,
+    "non_mat_files": 15,
+    "canonical_sensor_files": 49217,
+    "other_mat_files": 2
+  },
+  "extensions": {
+    ".mat": 49219,
+    ".csv": 15
+  },
+  "top_folders": {
+    "LRV4306/accelerometer_data": 30094,
+    "LRV4306/gps_data": 6019,
+    "LRV4306/obj_dict.mat": 1,
+    "LRV4313/accelerometer_data": 11648,
+    "LRV4313/gps_data": 1456,
+    "LRV4313/obj_dict.mat": 1,
+    "ground_truth_rail_layout_GPS/region1_inbound.csv": 1,
+    "ground_truth_rail_layout_GPS/region1_outbound.csv": 1,
+    "ground_truth_rail_layout_GPS/region2_inbound.csv": 1,
+    "ground_truth_rail_layout_GPS/region2_outbound.csv": 1,
+    "ground_truth_rail_layout_GPS/region3_inbound.csv": 1,
+    "ground_truth_rail_layout_GPS/region3_outbound.csv": 1,
+    "ground_truth_rail_layout_GPS/region5_inbound.csv": 1,
+    "ground_truth_rail_layout_GPS/region5_outbound.csv": 1,
+    "ground_truth_rail_layout_GPS/region6_inbound.csv": 1,
+    "ground_truth_rail_layout_GPS/region6_outbound.csv": 1,
+    "ground_truth_rail_layout_GPS/region7_inbound.csv": 1,
+    "ground_truth_rail_layout_GPS/region7_outbound.csv": 1,
+    "ground_truth_rail_layout_GPS/region8_inbound.csv": 1,
+    "ground_truth_rail_layout_GPS/region8_outbound.csv": 1,
+    "track_maintenance_logs/track_logs.csv": 1
+  },
+  "non_mat_files": [
+    {
+      "member": "ground_truth_rail_layout_GPS/region1_inbound.csv",
+      "file_size": 143018,
+      "crc32": 1565663954,
+      "line_count": 3264,
+      "sha256": "af5a3f19548d4ad4ce1e28028355bca256c1233f80b3fe941522641b0133ab78",
+      "header_preview": "0,40.4474831,-80.0080007"
+    },
+    {
+      "member": "ground_truth_rail_layout_GPS/region1_outbound.csv",
+      "file_size": 142969,
+      "crc32": 2923173637,
+      "line_count": 3264,
+      "sha256": "9a0b9828161c81d78abb7827697394d46321df889819d22f48e65074b4e5c101",
+      "header_preview": "0,40.447617,-80.01982599999999"
+    },
+    {
+      "member": "ground_truth_rail_layout_GPS/region2_inbound.csv",
+      "file_size": 371279,
+      "crc32": 1737882649
+    },
+    {
+      "member": "ground_truth_rail_layout_GPS/region2_outbound.csv",
+      "file_size": 368824,
+      "crc32": 2668550395
+    },
+    {
+      "member": "ground_truth_rail_layout_GPS/region3_inbound.csv",
+      "file_size": 90346,
+      "crc32": 2492542891,
+      "line_count": 2041,
+      "sha256": "4536ba32386b84492d037e068479ac825f1ca7b4a0addd86f79d007f2b1ca4a0",
+      "header_preview": "0,40.41900200000001,-80.0103945"
+    },
+    {
+      "member": "ground_truth_rail_layout_GPS/region3_outbound.csv",
+      "file_size": 95076,
+      "crc32": 2690629430,
+      "line_count": 2137,
+      "sha256": "868287eb006768d412a91d5a3e28d5b5972c64b1aef304600161a142649b5350",
+      "header_preview": "0,40.4214388,-80.00300110000001"
+    },
+    {
+      "member": "ground_truth_rail_layout_GPS/region5_inbound.csv",
+      "file_size": 827493,
+      "crc32": 3193634402
+    },
+    {
+      "member": "ground_truth_rail_layout_GPS/region5_outbound.csv",
+      "file_size": 826520,
+      "crc32": 1507620592
+    },
+    {
+      "member": "ground_truth_rail_layout_GPS/region6_inbound.csv",
+      "file_size": 133362,
+      "crc32": 3195652593,
+      "line_count": 2981,
+      "sha256": "98618981b92a0523035676b3e4c03d6f09bd378b047519edab2acaf365e75c9b",
+      "header_preview": "0,40.3550018,-80.02853979999999"
+    },
+    {
+      "member": "ground_truth_rail_layout_GPS/region6_outbound.csv",
+      "file_size": 132608,
+      "crc32": 4077448929,
+      "line_count": 2980,
+      "sha256": "69b2fda6a19aab79e3c5471f47b49ede8f0832958b6a18c29de88030164d26c7",
+      "header_preview": "0,40.3629992,-80.02859799999999"
+    },
+    {
+      "member": "ground_truth_rail_layout_GPS/region7_inbound.csv",
+      "file_size": 270696,
+      "crc32": 2442318614
+    },
+    {
+      "member": "ground_truth_rail_layout_GPS/region7_outbound.csv",
+      "file_size": 272397,
+      "crc32": 1819077672
+    },
+    {
+      "member": "ground_truth_rail_layout_GPS/region8_inbound.csv",
+      "file_size": 984148,
+      "crc32": 3584825250
+    },
+    {
+      "member": "ground_truth_rail_layout_GPS/region8_outbound.csv",
+      "file_size": 811314,
+      "crc32": 1055761394
+    },
+    {
+      "member": "track_maintenance_logs/track_logs.csv",
+      "file_size": 45263,
+      "crc32": 1638554580,
+      "line_count": 299,
+      "sha256": "78456483bc01e1ae4301acb04c6639fae6a893221015a84d0efd2899df42eb75",
+      "header_preview": "Start Date,End Date,Start Time,End Time,Location,Track or lane being worked on,Type of Work"
+    }
+  ],
+  "dated_maintenance_linkage_present": true,
+  "track_layout_docs_present": true
+}

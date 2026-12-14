@@ -1,0 +1,40 @@
+{
+  "elapsed_seconds": 375.9358,
+  "gpu_telemetry": {
+    "gpu_name": "NVIDIA GeForce RTX 5070 Laptop GPU",
+    "vram_used_mib": 334,
+    "vram_free_mib": 7558,
+    "vram_total_mib": 8151,
+    "gpu_util_pct": 0,
+    "gpu_temp_c": 43
+  },
+  "dev_candidates_tested": 29,
+  "frozen_arms_replayed": [
+    "baseline_rf18_lts",
+    "baseline_blend25_narrow_lts",
+    "baseline_archive_lts",
+    "expA_rf18_cont_box10",
+    "expB_hgb18_lts",
+    "expD_logit_blend25_cont_box10",
+    "dev_winner_p_hgb12_cont_box10",
+    "dev_winner_p_rf18_softambig_cont_box10"
+  ],
+  "top_dev_row": {
+    "model_key": "p_hgb12",
+    "localization": "cont_box10",
+    "val_k1_hits": 24,
+    "val_k1_opps": 27,
+    "val_k1_mae_m": 1.4691,
+    "val_k3_greedy": 27,
+    "val_k3_exact": 27,
+    "oof_k3_greedy": 276,
+    "oof_k3_exact": 276,
+    "oof_k3_opps": 585,
+    "oof_k3_mae_m": 2.123,
+    "oof_k5_greedy": 387,
+    "oof_k3_per_site": "1:9/78;2:15/78;3:48/78;4:36/39;5:42/78;6:15/39;7:15/39;8:45/78;9:51/78",
+    "experiment_stage": "B_feat_clf",
+    "oof_sites_ge_baseline": 6,
+    "oof_composite_score": 0.74239
+  }
+}

@@ -1,0 +1,9 @@
+# Novelty assessment
+
+The compact convolutional encoder, random forest, calibrated stacking, smoothing, robust local normalization and additive selection each follow established practice. The localized pair loss is a test of whether the same vibration detector learns better ordering near training sites when separation and matching have physical units. It supplies a railway-specific training hypothesis with matched controls, rather than a general solution to budgeted unique-site recovery.
+
+Predict-and-optimize work already studies training based on downstream decisions. The V2 loss does not differentiate through the exact budgeted selector or match assignment. Its contribution can be evaluated through the comparisons between BCE, site-balanced BCE, generic background ranking and local ranking with an identical encoder. A publishable architectural claim also requires consistent improvement over fixed spatial baselines, evidence across multiple operating points and confirmation at independent sites. [Wilder, Dilkina and Tambe, 2019](https://cdn.aaai.org/ojs/3982/3982-13-7041-1-10-20190703.pdf) · [Elmachtoub and Grigas, 2022](https://doi.org/10.1287/mnsc.2020.3922)
+
+Railway acceleration has an established diagnostic literature. This project can contribute evidence about the gap between window classification and workload-constrained physical localization in a public, multi-pass sensor dataset. [Molodova et al., 2014](https://doi.org/10.1109/TITS.2014.2307955) · [Rail-VIVID descriptor](https://doi.org/10.1038/s41597-026-07555-y)
+
+Keep the fixed-workload IEEE manuscript as the fallback. Incorporate V2 as a negative or exploratory study if the frozen candidate fails to establish a consistent advantage. Evaluate any algorithm-first manuscript after an independently surveyed cohort and matched ablation support.

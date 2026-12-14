@@ -1,0 +1,26 @@
+{
+  "rechecked_traversals": 46,
+  "prior_numeric_qc_pass": 1334,
+  "rechecked_channel": 8,
+  "rechecked_vehicle": "LRV4313",
+  "outcomes": {
+    "invalid_waveform_shape_or_length": 46
+  },
+  "numeric_shape_counts": {
+    "0x1": 24,
+    "11x1": 1,
+    "1x1": 7,
+    "29x1": 1,
+    "2x1": 2,
+    "3x1": 4,
+    "4x1": 1,
+    "6x1": 2,
+    "7x1": 3,
+    "8x1": 1
+  },
+  "prior_manifest_sha256": "ce961d06ce59f2281957a56d24e63aa2b207859d06e53712bfcc50fbfba3e9b2",
+  "prior_qc_sha256": "6a4314e63eb10d8ed7187c35996588c1568831d768d7cf96541221755cb0efd9",
+  "canonical_manifest_sha256": "d0eee890b4b88711bedbbf2f51b15ea57551fe5ba0b019a85aabe706f83b176a",
+  "source_script_sha256": "4da6c69a44406af43b4fc0ff144f37ee493a8e047073ed020d982f48bb5b7089",
+  "scope": "Original matched member check only. Prior channel 1-7 and GPS outcomes retained. No new maintenance labels."
+}

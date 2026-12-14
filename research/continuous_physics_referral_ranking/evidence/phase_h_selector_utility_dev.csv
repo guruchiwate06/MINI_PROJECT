@@ -1,0 +1,7 @@
+base_scorer,selector_policy,val_k1_hits,val_k1_opps,val_k3_hits,val_k3_opps,oof_k3_hits,oof_k3_opps
+det_soft_box10,greedy_20m,21,27,27,27,276,585
+det_soft_box10,exact_20m,21,27,23,27,276,585
+det_soft_box10,density_damped_greedy_20m,21,27,27,27,275,585
+res25_pairwise_phys,greedy_20m,21,27,27,27,265,585
+res25_pairwise_phys,exact_20m,21,27,21,27,263,585
+res25_pairwise_phys,density_damped_greedy_20m,21,27,27,27,271,585

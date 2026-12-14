@@ -1,0 +1,5 @@
+arm,matches,opportunities,mean_fold_ap
+unweighted,9,27,0.3081904711634607
+class_balanced,9,27,0.30301769396461803
+site_balanced,9,27,0.3021847174498332
+archived_rf,9,27,0.3980295528629201

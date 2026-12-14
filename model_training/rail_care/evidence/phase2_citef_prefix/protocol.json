@@ -1,0 +1,45 @@
+{
+  "record": "https://zenodo.org/records/16569018",
+  "reference": "https://www.mdpi.com/2227-7390/13/17/2815#sec2dot2",
+  "scope": "Fixed publisher-order prefix of the frozen four-file pilot.",
+  "first_checkpoint_sha256": "da9c9b0c92f87a7224b8edf46e6d25bb64bd47fdea7811b247c989e7f519e917",
+  "endpoint": "Target median dynamic RMS / geometric mean of paired flank medians",
+  "fixed_intervals_m": {
+    "A": [
+      4855,
+      4914
+    ],
+    "B": [
+      5239,
+      5326
+    ]
+  },
+  "flank_guard_m": 10,
+  "input_qc": {
+    "Run_40kmh_E2toE1.mat": {
+      "bytes": 192214254,
+      "publisher_md5": "27c5cd89475dd9d6ff66a628a417439b",
+      "samples_per_channel": 972340,
+      "median_sample_rate_hz": 4000.0,
+      "first_chainage_m": 3798.0,
+      "last_chainage_m": 6301.48,
+      "eligible_metres": 2503,
+      "speed_samples": 972340
+    },
+    "Run_50kmh_E1toE2.mat": {
+      "bytes": 156289955,
+      "publisher_md5": "86cdd904803e4f75edbf34b2f5bd4d04",
+      "samples_per_channel": 781880,
+      "median_sample_rate_hz": 4000.0,
+      "first_chainage_m": 3798.0,
+      "last_chainage_m": 6297.259,
+      "eligible_metres": 2499,
+      "speed_samples": 781880
+    }
+  },
+  "runner_sha256": "46f9ab8d7fddd40fe048888969f49afa6e0e6dde5e5f865075c449ab8d98f6c3",
+  "parent_runner_sha256": "90e3b04132c05b9685c5279d7127d7f470f7197dbd5d2a2945032df7a55a0afc",
+  "outputs": {
+    "contrasts.csv": "80d78701e1eb0275325a2ebf057c1778d2e6dc75a353d0d743d735f8a9fb1817"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "dr_root": "E:\\DR_Train",
+  "completeness_note": "Local DR-Train copy holds 5,500+5,500 accel files (1,651 unique passes, 1,394 with GPS) across regions 1-8 (~36.6% of canonical Zenodo).",
+  "sampling_rate_finding": {
+    "LRV4306_median_eff_fs_hz": 1651.615310102693,
+    "LRV4313_median_eff_fs_hz": 2048.00432911715,
+    "harmonization": "PSD band energy computed over physical [200, 750] Hz / [0, 750] Hz below both LRVs' Nyquist limits using per-pass GPS duration or LRV empirical median."
+  },
+  "region_4_excluded": "Region 4 (82 passes) lacks a ground-truth rail layout CSV and has zero resolved maintenance records; excluded from protocol runs.",
+  "label_stats": {
+    "all_verified_work": {
+      "work_mode": "all_verified_work",
+      "maint_rows_used": 129,
+      "layout_backed_passes": 1565,
+      "ambiguous_buffer_dropped": 373,
+      "retained_rows": 1192,
+      "retained_positives": 632,
+      "positive_regions": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "tamping_only": {
+      "work_mode": "tamping_only",
+      "maint_rows_used": 50,
+      "layout_backed_passes": 1565,
+      "ambiguous_buffer_dropped": 140,
+      "retained_rows": 1425,
+      "retained_positives": 147,
+      "positive_regions": [
+        2,
+        5,
+        8
+      ]
+    }
+  },
+  "camera_and_fresh_validation_requirements": {
+    "same_task_camera_transfer": "Not runnable on DR-Train: zero camera images exist in DR-Train and targets are coarse 60-day region-level retrospective maintenance windows rather than surveyed point anomalies.",
+    "genuinely_fresh_validation": "Independent prospective confirmation requires freezing model, threshold, and mapping on historical data before opening a newly reserved corridor or future maintenance log lockbox."
+  },
+  "sha256": {
+    "dr_train_all_regions_passes.csv": "c18268f98c4afc68c2223ade506dfc306fa76bc80f8d0d352fbfe502367c15dc",
+    "per_slice_results.csv": "2c45033529f626445f73c958ddc1028c1b5a33dfdb1135b4cfa1baab5fab372c",
+    "summary.csv": "4f75562ea9994d31e6371961f227dfc2b0e58d50fee52ffdf0d87c80acb44cec"
+  }
+}

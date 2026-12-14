@@ -1,0 +1,36 @@
+{
+  "publisher": "https://zenodo.org/records/5816232",
+  "archive_verification": "publisher ZIP directory; compressed payloads not fetched",
+  "local_match_rule": "filename, uncompressed size and ZIP CRC32; local SHA-256 used for byte deduplication",
+  "waveform_validation": "pending",
+  "gps_content_validation": "pending",
+  "crosswalk_validation": "pending",
+  "files_by_status": {
+    "listed_vehicle": 15958,
+    "other_publisher_vehicle": 1998,
+    "unrecognized_member": 3
+  },
+  "vehicles": {
+    "LRV4306": {
+      "traversals": 5066,
+      "candidates": 696,
+      "blockers": {
+        "missing_expected_channel": 4370,
+        "no_publisher_matched_gps": 3,
+        "conflicting_gps_members": 389
+      }
+    },
+    "LRV4313": {
+      "traversals": 1399,
+      "candidates": 684,
+      "blockers": {
+        "missing_expected_channel": 715,
+        "conflicting_gps_members": 57
+      }
+    }
+  },
+  "local_artifact_sha256": {
+    "file_registry.csv": "9eb3c9357e8a8a1e7f18c4a828f3b950d6b59656688a2cadb5a8324ee19fc076",
+    "traversal_manifest.jsonl": "ce961d06ce59f2281957a56d24e63aa2b207859d06e53712bfcc50fbfba3e9b2"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "publisher_record": "https://zenodo.org/records/5816232",
+  "expected_archive_bytes": 138788359897,
+  "expected_publisher_md5": "4162d8050b97c3b0a9618676d87e2e6e",
+  "whole_archive_md5_verified": false,
+  "whole_archive_checksum_status": "pending_incomplete_transfer",
+  "observed_partial_bytes": 7138648580,
+  "observed_at": "2026-12-09T00:19:07+05:30",
+  "transfer_state": "single_resumed_stream_active",
+  "publisher_zip_directory_verified": true,
+  "local_zip_crc32_and_length_matched": true,
+  "numeric_qc_status": "complete_1380_candidates",
+  "crosswalk_validated": false,
+  "notes": "Canonical ZIP directory and local member sizes/CRC32 are verified. Full archive download is throttled and incomplete (~5.14% fetched), so whole-archive MD5 verification (`dr_train_canonical_inventory.py --archive`) and maintenance crosswalk validation remain pending."
+}

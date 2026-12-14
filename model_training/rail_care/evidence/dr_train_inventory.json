@@ -1,0 +1,178 @@
+{
+  "dataset_record": "https://zenodo.org/records/5816232",
+  "validation_scope": "File names and pass identities only",
+  "pass_identity": "Vehicle, date, sequence pair, region, direction. File serial excluded.",
+  "local": [
+    {
+      "vehicle": "LRV4306",
+      "expected_channels": 5,
+      "accelerometer_files": 5500,
+      "gps_files": 5500,
+      "passes": 959,
+      "complete_channel_passes": 944,
+      "missing_channels_by_number": {
+        "1": 9,
+        "2": 8,
+        "3": 11,
+        "4": 7,
+        "5": 9
+      },
+      "unexpected_channel_passes": 251,
+      "observed_channels_by_number": {
+        "1": 950,
+        "2": 951,
+        "3": 948,
+        "4": 952,
+        "5": 950,
+        "6": 249,
+        "7": 249,
+        "8": 251
+      },
+      "gps_passes": 5063,
+      "passes_with_gps": 702,
+      "gps_only_passes": 4361,
+      "duplicate_file_keys": 0,
+      "unrecognized_files": {
+        "accelerometer_data": 0,
+        "gps_data": 0
+      },
+      "regions": [
+        {
+          "region": 1,
+          "passes": 90,
+          "passes_with_gps": 67,
+          "complete_channel_passes": 88
+        },
+        {
+          "region": 2,
+          "passes": 183,
+          "passes_with_gps": 129,
+          "complete_channel_passes": 179
+        },
+        {
+          "region": 3,
+          "passes": 178,
+          "passes_with_gps": 131,
+          "complete_channel_passes": 176
+        },
+        {
+          "region": 4,
+          "passes": 63,
+          "passes_with_gps": 58,
+          "complete_channel_passes": 63
+        },
+        {
+          "region": 5,
+          "passes": 121,
+          "passes_with_gps": 83,
+          "complete_channel_passes": 119
+        },
+        {
+          "region": 6,
+          "passes": 146,
+          "passes_with_gps": 106,
+          "complete_channel_passes": 141
+        },
+        {
+          "region": 7,
+          "passes": 120,
+          "passes_with_gps": 88,
+          "complete_channel_passes": 120
+        },
+        {
+          "region": 8,
+          "passes": 58,
+          "passes_with_gps": 40,
+          "complete_channel_passes": 58
+        }
+      ]
+    },
+    {
+      "vehicle": "LRV4313",
+      "expected_channels": 8,
+      "accelerometer_files": 5500,
+      "gps_files": 1456,
+      "passes": 692,
+      "complete_channel_passes": 684,
+      "missing_channels_by_number": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 5,
+        "5": 5,
+        "6": 6,
+        "7": 6,
+        "8": 4
+      },
+      "unexpected_channel_passes": 0,
+      "observed_channels_by_number": {
+        "1": 688,
+        "2": 689,
+        "3": 689,
+        "4": 687,
+        "5": 687,
+        "6": 686,
+        "7": 686,
+        "8": 688
+      },
+      "gps_passes": 1399,
+      "passes_with_gps": 692,
+      "gps_only_passes": 707,
+      "duplicate_file_keys": 0,
+      "unrecognized_files": {
+        "accelerometer_data": 0,
+        "gps_data": 3
+      },
+      "regions": [
+        {
+          "region": 1,
+          "passes": 59,
+          "passes_with_gps": 59,
+          "complete_channel_passes": 58
+        },
+        {
+          "region": 2,
+          "passes": 132,
+          "passes_with_gps": 132,
+          "complete_channel_passes": 130
+        },
+        {
+          "region": 3,
+          "passes": 123,
+          "passes_with_gps": 123,
+          "complete_channel_passes": 123
+        },
+        {
+          "region": 4,
+          "passes": 19,
+          "passes_with_gps": 19,
+          "complete_channel_passes": 18
+        },
+        {
+          "region": 5,
+          "passes": 99,
+          "passes_with_gps": 99,
+          "complete_channel_passes": 98
+        },
+        {
+          "region": 6,
+          "passes": 108,
+          "passes_with_gps": 108,
+          "complete_channel_passes": 106
+        },
+        {
+          "region": 7,
+          "passes": 75,
+          "passes_with_gps": 75,
+          "complete_channel_passes": 74
+        },
+        {
+          "region": 8,
+          "passes": 77,
+          "passes_with_gps": 77,
+          "complete_channel_passes": 77
+        }
+      ]
+    }
+  ]
+}

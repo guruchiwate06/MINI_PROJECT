@@ -1,0 +1,123 @@
+\documentclass[conference,letterpaper]{IEEEtran}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{cite}
+\usepackage{capt-of}
+\graphicspath{{../06_Figures/}}
+\newcommand{\authorprompt}[1]{\noindent\textit{[Author task: #1]}}
+\newif\ifnamedversion
+\namedversionfalse
+\newif\iflayoutpreview
+\layoutpreviewtrue
+
+\begin{document}
+\title{Beyond Average Precision: Workload-Constrained Physical Site Recovery for Onboard Railway Inspection}
+\ifnamedversion
+  \author{\IEEEauthorblockN{[Author names in confirmed order]}
+  \IEEEauthorblockA{[Verified institutional affiliation and contact details]}}
+\else
+  \author{\IEEEauthorblockN{[Author block pending conference review policy]}}
+\fi
+\maketitle
+
+\begin{abstract}
+[Author-written abstract: operational problem, method, main results at both tolerances, matched exact comparison, physical scope.]
+\end{abstract}
+
+\begin{IEEEkeywords}
+[Author-selected conference index terms]
+\end{IEEEkeywords}
+
+\section{Introduction}
+\authorprompt{Describe the practical decision and state the research question and contribution.}
+
+\section{Related Work}
+\authorprompt{Connect rail sensing, location-aware metrics and constrained selection to the verified reference keys.}
+
+\section{Evaluation Methodology}
+\authorprompt{Specify eligible support and score-only selection before target matching. Add the two checked equation blocks and define reported denominators.}
+
+\iflayoutpreview\else
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{fig1_architecture.pdf}
+\caption{[Author caption for the score-to-referral and outcome-only evaluation workflow.]}
+\label{fig:architecture}
+\end{figure*}
+\fi
+\iflayoutpreview\newpage\fi
+
+\section{Data and Experimental Protocol}
+\authorprompt{Describe the corridor, site inventory, split guard, candidate geometry, archive exposure and repeated units.}
+
+\section{Results}
+\subsection{Window AP versus Site Recovery}
+\authorprompt{Report both 5 m and 10 m from the matched 25-arm archive.}
+
+\iflayoutpreview\else
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{fig2_ap_recovery.pdf}
+\caption{[Author caption for the 25-arm result and the complete pass-by-tolerance comparison.]}
+\label{fig:ap-recovery}
+\end{figure*}
+\fi
+
+\subsection{Matched Workload and Sensitivity}
+\authorprompt{Report the separate matched workload comparison, exact-selection tie, one simple physical control and scope of sensitivities.}
+
+\iflayoutpreview
+\noindent\begin{minipage}{\columnwidth}
+\captionof{table}{[Author caption identifying the common workload and repeated opportunities.]}
+\label{tab:primary}
+\centering
+\input{../07_Tables/primary_workload.tex}
+\end{minipage}
+\else
+\begin{table}[!t]
+\caption{[Author caption identifying the 81 repeated opportunities and nine sites.]}
+\label{tab:primary}
+\centering
+\input{../07_Tables/primary_workload.tex}
+\end{table}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{fig3_sensitivity.pdf}
+\caption{[Author caption specifying fixed geometry, budgets and the ten offsets.]}
+\label{fig:sensitivity}
+\end{figure}
+\fi
+
+\section{Discussion and Limitations}
+\authorprompt{Interpret the count-based workload, one corridor and artifact limits. Keep external physical evidence separate.}
+
+\section{Conclusion}
+\authorprompt{State the demonstrated comparison and its scope in your own words.}
+
+\section*{Acknowledgments}
+\authorprompt{Follow the actual conference's blind-review and assistance disclosure rules.}
+\section*{References}
+\authorprompt{Cite only sources used. Enable the bibliography after adding human-written citations.}
+% \bibliographystyle{IEEEtran}
+% \bibliography{../08_References/VERIFIED_REFERENCES}
+\iflayoutpreview
+\onecolumn
+\section*{Figure placement preview}
+\begin{center}
+\begin{minipage}{0.98\textwidth}\centering
+\includegraphics[width=0.99\linewidth]{fig1_architecture.pdf}
+\captionof{figure}{[Author caption for the score-to-referral and matching workflow.]}
+\label{fig:architecture}
+\medskip
+\includegraphics[width=0.99\linewidth]{fig2_ap_recovery.pdf}
+\captionof{figure}{[Author caption for the 25-arm result and tolerance comparison.]}
+\label{fig:ap-recovery}
+\medskip
+\includegraphics[width=0.43\linewidth]{fig3_sensitivity.pdf}
+\captionof{figure}{[Author caption for grid and workload sensitivity.]}
+\label{fig:sensitivity}
+\end{minipage}
+\end{center}
+\fi
+\end{document}

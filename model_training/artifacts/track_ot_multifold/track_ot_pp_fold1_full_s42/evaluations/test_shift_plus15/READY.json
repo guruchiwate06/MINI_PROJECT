@@ -1,0 +1,11 @@
+{
+  "completed": "2026-12-01T09:39:04.073993+00:00",
+  "artifacts": {
+    "events.csv": "db7e2fcf0c17226d425b21c9518900f7b9dbefa3853a683c5abd835bb7501cb6",
+    "frame_alignment.csv": "9ae3d31fc330a04588f777ef190dc136cfdea4967f4efb861c0d108807909855",
+    "metrics.json": "d5f8937c53713ef2ebfa209f69e24a58c9ecca26d9f312fd9f3e4edfa3ba3d60",
+    "predictions.csv": "2d246fea7f3dab53dbe273e66b718d498981f44fa60ddf10e5667867d34aa86d",
+    "provenance.json": "d1b7eeb15af0bc2a583c394a29b56dfc6cc5c48587a7ff8131c6fde4afa7d3e5",
+    "subgroups.csv": "066517e6c6f7d693953b9161bddc2a13687977ce9724d0370ea17c65ec80053c"
+  }
+}

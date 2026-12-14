@@ -1,0 +1,379 @@
+{
+  "archive": "20c58f2be351b9f48cdad1021fc06bcb21c71dee",
+  "part": "guarded test",
+  "segment_m": 5.0,
+  "origins_m": [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    3.5,
+    4.0,
+    4.5
+  ],
+  "budgets": [
+    1,
+    2,
+    3,
+    5,
+    10
+  ],
+  "tolerances_m": [
+    5.0,
+    10.0,
+    15.0
+  ],
+  "moving_average_radius_m": 10.0,
+  "inputs": [
+    {
+      "path": "experiments/fold1_rf_s42",
+      "fold": 1,
+      "model": "rf",
+      "seed": 42,
+      "split_fingerprint": "c66b7fbb67e3fe83bdcfb4dd670dc161ef6ce3e222f15db24e29317953aebc56",
+      "cohort_fingerprint": "abbec2fb73608f2443351acd90c9f8b880875d627072755325186cc80166817a",
+      "manifest_sha256": "5122dae9f74cf08e5f560cece6e50dca33afc1e42c21e39e52db9978b9a1a598",
+      "validation_sha256": "210c6162dc47b9a4530a3e341981fa649d5f121991b57e4ac09513825af78809",
+      "test_published_sha256": "c6efa7d88894aea46f2310c2a19a49fef2a35385ba90373ead4b89cacaae8519",
+      "metrics_published_sha256": "e542f4054dd60c951b5e00a906f128096354cd8f0726f80af81e33c062bdc362"
+    },
+    {
+      "path": "experiments/fold1_tcn_s42",
+      "fold": 1,
+      "model": "tcn",
+      "seed": 42,
+      "split_fingerprint": "c66b7fbb67e3fe83bdcfb4dd670dc161ef6ce3e222f15db24e29317953aebc56",
+      "cohort_fingerprint": "abbec2fb73608f2443351acd90c9f8b880875d627072755325186cc80166817a",
+      "manifest_sha256": "5122dae9f74cf08e5f560cece6e50dca33afc1e42c21e39e52db9978b9a1a598",
+      "validation_sha256": "d54df854bc8289250574c21d677854395f205fcfe76c476ff6050b5b12896a43",
+      "test_published_sha256": "335baca4ae1631be6ace65b5968ce55687f875f7b27a72b1c5bd829d4147a44b",
+      "metrics_published_sha256": "063b377a62e5a9df320d7db728537cd06f032e0ecd1e439c5fe79b28bfebc755"
+    },
+    {
+      "path": "track_ot_multifold/track_ot_pp_fold1_full_s42",
+      "fold": 1,
+      "model": "track_ot_multifold",
+      "seed": 42,
+      "split_fingerprint": "c66b7fbb67e3fe83bdcfb4dd670dc161ef6ce3e222f15db24e29317953aebc56",
+      "cohort_fingerprint": "abbec2fb73608f2443351acd90c9f8b880875d627072755325186cc80166817a",
+      "manifest_sha256": "5122dae9f74cf08e5f560cece6e50dca33afc1e42c21e39e52db9978b9a1a598",
+      "validation_sha256": "978963f3f9a8b3e6513d8822444da91d3f5ca39c8fbe1e157f60ef13d96ffd96",
+      "test_published_sha256": "5a3b9777f12f66202509aba498071f2f1cc912d41733149537e2815e17553883",
+      "metrics_published_sha256": "609e37fb3b249dc3e9b5f052402a4422d6bc11008eaee20ca88f58f89216e890"
+    },
+    {
+      "path": "experiments/fold1_rf_s43",
+      "fold": 1,
+      "model": "rf",
+      "seed": 43,
+      "split_fingerprint": "c66b7fbb67e3fe83bdcfb4dd670dc161ef6ce3e222f15db24e29317953aebc56",
+      "cohort_fingerprint": "abbec2fb73608f2443351acd90c9f8b880875d627072755325186cc80166817a",
+      "manifest_sha256": "5122dae9f74cf08e5f560cece6e50dca33afc1e42c21e39e52db9978b9a1a598",
+      "validation_sha256": "6e4b58ae7011b717a24be381b73f83777d73151ef9505561f86592fd9b2ce7e2",
+      "test_published_sha256": "fdfbf182e1af3c80ae4cf0015bb3142c3af629da50eb9a8736067c27e4c2bfb2",
+      "metrics_published_sha256": "6810a7e0ec363bd49de6544ed7ece37509e19931a3eb1c2f83f56678385555c4"
+    },
+    {
+      "path": "experiments/fold1_tcn_s43",
+      "fold": 1,
+      "model": "tcn",
+      "seed": 43,
+      "split_fingerprint": "c66b7fbb67e3fe83bdcfb4dd670dc161ef6ce3e222f15db24e29317953aebc56",
+      "cohort_fingerprint": "abbec2fb73608f2443351acd90c9f8b880875d627072755325186cc80166817a",
+      "manifest_sha256": "5122dae9f74cf08e5f560cece6e50dca33afc1e42c21e39e52db9978b9a1a598",
+      "validation_sha256": "c22406c1d13b0929da09755dcb01918400e770ec430863b800b93701239b17dc",
+      "test_published_sha256": "73d17db622ce051f30464496d3cc90bf79fbcdb9665934811bbf647bc5c7ddc4",
+      "metrics_published_sha256": "2e67421df27ba6f1c4a51c522cf46419630e695a5a099dbaa426076902b9ef64"
+    },
+    {
+      "path": "track_ot_multifold/track_ot_pp_fold1_full_s43",
+      "fold": 1,
+      "model": "track_ot_multifold",
+      "seed": 43,
+      "split_fingerprint": "c66b7fbb67e3fe83bdcfb4dd670dc161ef6ce3e222f15db24e29317953aebc56",
+      "cohort_fingerprint": "abbec2fb73608f2443351acd90c9f8b880875d627072755325186cc80166817a",
+      "manifest_sha256": "5122dae9f74cf08e5f560cece6e50dca33afc1e42c21e39e52db9978b9a1a598",
+      "validation_sha256": "e2009559f6e29d55d53334884f69e166dc3ad1acb2635fdb85b592d129160fed",
+      "test_published_sha256": "f2be6c3cf8ad030c14548e9decd1d5db57b8c573a824631b69d1e36b051ee6f1",
+      "metrics_published_sha256": "11b5de086096ba402c44c549be3413ddfb88d01ef672dcc794e4028b3decdff4"
+    },
+    {
+      "path": "experiments/fold1_rf_s44",
+      "fold": 1,
+      "model": "rf",
+      "seed": 44,
+      "split_fingerprint": "c66b7fbb67e3fe83bdcfb4dd670dc161ef6ce3e222f15db24e29317953aebc56",
+      "cohort_fingerprint": "abbec2fb73608f2443351acd90c9f8b880875d627072755325186cc80166817a",
+      "manifest_sha256": "5122dae9f74cf08e5f560cece6e50dca33afc1e42c21e39e52db9978b9a1a598",
+      "validation_sha256": "edd5fe3890397723021ac4294fd8c92569cf8858152cbf4430eaff9b6d0c4d27",
+      "test_published_sha256": "03868dff6ec7f0a8397b039b6ad9e2f38363f33fbb066cbc4d064576c37db6ad",
+      "metrics_published_sha256": "55d378f07c7bd5ec6be479da933c1e19d814a0f37ffb9537f7934ca57723b311"
+    },
+    {
+      "path": "experiments/fold1_tcn_s44",
+      "fold": 1,
+      "model": "tcn",
+      "seed": 44,
+      "split_fingerprint": "c66b7fbb67e3fe83bdcfb4dd670dc161ef6ce3e222f15db24e29317953aebc56",
+      "cohort_fingerprint": "abbec2fb73608f2443351acd90c9f8b880875d627072755325186cc80166817a",
+      "manifest_sha256": "5122dae9f74cf08e5f560cece6e50dca33afc1e42c21e39e52db9978b9a1a598",
+      "validation_sha256": "5c125071e00d14b8ae657ff774f824d00b720f6d16b1223f3f225816effa3e0f",
+      "test_published_sha256": "0c9fde81216000336b6212914d164fbc7e5e0d24e7df9c7ae103c5004c7ac8ab",
+      "metrics_published_sha256": "7b62cae0afc7127cd37ef759a61fb4445e83a28360f7728d4c571e07bfaeaea0"
+    },
+    {
+      "path": "track_ot_multifold/track_ot_pp_fold1_full_s44",
+      "fold": 1,
+      "model": "track_ot_multifold",
+      "seed": 44,
+      "split_fingerprint": "c66b7fbb67e3fe83bdcfb4dd670dc161ef6ce3e222f15db24e29317953aebc56",
+      "cohort_fingerprint": "abbec2fb73608f2443351acd90c9f8b880875d627072755325186cc80166817a",
+      "manifest_sha256": "5122dae9f74cf08e5f560cece6e50dca33afc1e42c21e39e52db9978b9a1a598",
+      "validation_sha256": "b8963e07a9d5db10c64922e902245cfbc0c00a184d93148d8fd22d4e01548b8d",
+      "test_published_sha256": "2c47ab64c245fe7fc76c7fdc0b5e06b35df8c37bcf0b1ede4d748d35246b3cba",
+      "metrics_published_sha256": "ae2b18cdc05c85be506725cc0c08593e3b6b259e547eeb0bab11577f4cf5772b"
+    },
+    {
+      "path": "experiments/fold2_rf_s42",
+      "fold": 2,
+      "model": "rf",
+      "seed": 42,
+      "split_fingerprint": "e65a6d0218225393649ec4e4e6df30dcb9b04204483f9e5e3b6c4d5c4c949d7c",
+      "cohort_fingerprint": "fea3ef9b846885f60459c385cd4596781f83c875d3bd28edb00a553fda74b44a",
+      "manifest_sha256": "d8953aaf1396995efeab4a3f79bdf314a681145c8db23883ceef0c8c7ff859e7",
+      "validation_sha256": "2c163876eabb5313caa54407a6aee79d8bc4ad4218901c8c63854f01d1ba5fba",
+      "test_published_sha256": "909c6dc7ba083aaeb9b59214a0d571a26e497645e4c8e14d8e55179a2d261ba4",
+      "metrics_published_sha256": "f008ee1a4a9af58d81398853ef9c2fac6a238c441a992b8164f89e2c40d3d513"
+    },
+    {
+      "path": "experiments/fold2_tcn_s42",
+      "fold": 2,
+      "model": "tcn",
+      "seed": 42,
+      "split_fingerprint": "e65a6d0218225393649ec4e4e6df30dcb9b04204483f9e5e3b6c4d5c4c949d7c",
+      "cohort_fingerprint": "fea3ef9b846885f60459c385cd4596781f83c875d3bd28edb00a553fda74b44a",
+      "manifest_sha256": "d8953aaf1396995efeab4a3f79bdf314a681145c8db23883ceef0c8c7ff859e7",
+      "validation_sha256": "a5378ed337e46e787957eeda24138f86fa9b9a81035da27843b8f09e42a65aea",
+      "test_published_sha256": "e0df43c31c5e103e6d62c910489d403ee3503bf32d318bde8d926b8d129939a3",
+      "metrics_published_sha256": "73b8282be080a19ddf1854e9c97cffe721cd9b33fe71468f440f8e24344424f5"
+    },
+    {
+      "path": "track_ot_multifold/track_ot_pp_fold2_full_s42",
+      "fold": 2,
+      "model": "track_ot_multifold",
+      "seed": 42,
+      "split_fingerprint": "e65a6d0218225393649ec4e4e6df30dcb9b04204483f9e5e3b6c4d5c4c949d7c",
+      "cohort_fingerprint": "fea3ef9b846885f60459c385cd4596781f83c875d3bd28edb00a553fda74b44a",
+      "manifest_sha256": "d8953aaf1396995efeab4a3f79bdf314a681145c8db23883ceef0c8c7ff859e7",
+      "validation_sha256": "7dd018a135b255883f47368f70af648bf6f4c672c5bab5247662949d9d590dea",
+      "test_published_sha256": "db0484be0e0d0367ca7b408bfeb4f95ea2219d130f571fa0433a191437d6286e",
+      "metrics_published_sha256": "e308131969092d843710b3fc881dea8551daa97a63e4e8c07fa448a3f9eec614"
+    },
+    {
+      "path": "experiments/fold2_rf_s43",
+      "fold": 2,
+      "model": "rf",
+      "seed": 43,
+      "split_fingerprint": "e65a6d0218225393649ec4e4e6df30dcb9b04204483f9e5e3b6c4d5c4c949d7c",
+      "cohort_fingerprint": "fea3ef9b846885f60459c385cd4596781f83c875d3bd28edb00a553fda74b44a",
+      "manifest_sha256": "d8953aaf1396995efeab4a3f79bdf314a681145c8db23883ceef0c8c7ff859e7",
+      "validation_sha256": "2dc8d304c6ba62d883c6d78fb87dec331a048637f7ba41a4080ba8864409eeb6",
+      "test_published_sha256": "0c575e95b57ffe3fbd41df3fa82d1683cd965ce4594c893277ca653c0684d3a8",
+      "metrics_published_sha256": "de00e29a81a463e94fc8a5303f071db8485d8678fdc856a20fb98e3e7f61264c"
+    },
+    {
+      "path": "experiments/fold2_tcn_s43",
+      "fold": 2,
+      "model": "tcn",
+      "seed": 43,
+      "split_fingerprint": "e65a6d0218225393649ec4e4e6df30dcb9b04204483f9e5e3b6c4d5c4c949d7c",
+      "cohort_fingerprint": "fea3ef9b846885f60459c385cd4596781f83c875d3bd28edb00a553fda74b44a",
+      "manifest_sha256": "d8953aaf1396995efeab4a3f79bdf314a681145c8db23883ceef0c8c7ff859e7",
+      "validation_sha256": "4b5d144e1171e517625714204c95dbe1f81c4a10e52721d6415f521f918bb966",
+      "test_published_sha256": "1ab1bc07e9c7404d743e3327420e956e0c1d1db2aac40fb4fb4ea9303e6e389e",
+      "metrics_published_sha256": "409f690fc3e6354866396a8bbbc134c6138d2c51563fc6f6fa949e3627eec369"
+    },
+    {
+      "path": "track_ot_multifold/track_ot_pp_fold2_full_s43",
+      "fold": 2,
+      "model": "track_ot_multifold",
+      "seed": 43,
+      "split_fingerprint": "e65a6d0218225393649ec4e4e6df30dcb9b04204483f9e5e3b6c4d5c4c949d7c",
+      "cohort_fingerprint": "fea3ef9b846885f60459c385cd4596781f83c875d3bd28edb00a553fda74b44a",
+      "manifest_sha256": "d8953aaf1396995efeab4a3f79bdf314a681145c8db23883ceef0c8c7ff859e7",
+      "validation_sha256": "dd2b168dbdce4ed4f37a3cbce53dee49bf67897d6f0539240608af3ff0bd1d57",
+      "test_published_sha256": "cd9e144e37dd44b87ad1d0728f3a6342409b4605acd31e2e04754797c8349bf0",
+      "metrics_published_sha256": "649d3df713726a9db30abc64f998b0603dc2b5aeb8d7871052919712f5888797"
+    },
+    {
+      "path": "experiments/fold2_rf_s44",
+      "fold": 2,
+      "model": "rf",
+      "seed": 44,
+      "split_fingerprint": "e65a6d0218225393649ec4e4e6df30dcb9b04204483f9e5e3b6c4d5c4c949d7c",
+      "cohort_fingerprint": "fea3ef9b846885f60459c385cd4596781f83c875d3bd28edb00a553fda74b44a",
+      "manifest_sha256": "d8953aaf1396995efeab4a3f79bdf314a681145c8db23883ceef0c8c7ff859e7",
+      "validation_sha256": "8ecf3a0f19c13f510803f5b364ee8d7faeb32b2973fc37830435f86a70499731",
+      "test_published_sha256": "dcb4b23a6b23c81ff2385fb16fc026b9e8e7d1ce9e10e80210cd67d17649179c",
+      "metrics_published_sha256": "a971e7428ec3afff40c29747103a95f6b1a2c435818f9ef397c1bc6669bb1ea4"
+    },
+    {
+      "path": "experiments/fold2_tcn_s44",
+      "fold": 2,
+      "model": "tcn",
+      "seed": 44,
+      "split_fingerprint": "e65a6d0218225393649ec4e4e6df30dcb9b04204483f9e5e3b6c4d5c4c949d7c",
+      "cohort_fingerprint": "fea3ef9b846885f60459c385cd4596781f83c875d3bd28edb00a553fda74b44a",
+      "manifest_sha256": "d8953aaf1396995efeab4a3f79bdf314a681145c8db23883ceef0c8c7ff859e7",
+      "validation_sha256": "3f5b9ec3e181ac8749771bb3118a411f6a9fbbb755251ec924e84d8ed857a73d",
+      "test_published_sha256": "58785e7beeab41f9288925b0a2a7a04e90b7d825156cb039622ae62aee5696d2",
+      "metrics_published_sha256": "b3ec8893abde49ea84f62f1dd41cabe0d6a365ca907a0fb180d14673f5aec879"
+    },
+    {
+      "path": "track_ot_multifold/track_ot_pp_fold2_full_s44",
+      "fold": 2,
+      "model": "track_ot_multifold",
+      "seed": 44,
+      "split_fingerprint": "e65a6d0218225393649ec4e4e6df30dcb9b04204483f9e5e3b6c4d5c4c949d7c",
+      "cohort_fingerprint": "fea3ef9b846885f60459c385cd4596781f83c875d3bd28edb00a553fda74b44a",
+      "manifest_sha256": "d8953aaf1396995efeab4a3f79bdf314a681145c8db23883ceef0c8c7ff859e7",
+      "validation_sha256": "0869cb8b800f54180ee851025a31cdc0c70bdd355b6aefa7874d43b7a9398557",
+      "test_published_sha256": "c6f4f7463ea4499cc91c0af99e86e4a33d7528ca5dd1273278b0a9b5a39bec18",
+      "metrics_published_sha256": "15d1c6eb1ae7ee7d6c569a9396ccd72df5f85127a1c762c898d2d86cc46a4506"
+    },
+    {
+      "path": "experiments/fold3_rf_s42",
+      "fold": 3,
+      "model": "rf",
+      "seed": 42,
+      "split_fingerprint": "0753246cb9b162e1b58e83ea510a2042289bec5dacfebd01690761d7e191d4ec",
+      "cohort_fingerprint": "2707228ca4c4f1fab714f65ad7ce3e8f607abfdd932cece985035241836ded52",
+      "manifest_sha256": "8f88ca0f4c1446a277210e36546b735efd3d9328bd4f955a573c693bd85b6692",
+      "validation_sha256": "e61aa10f7e6649d72e83aa38e9de56eb23a307d7b788a64fca36b4cf2adc8570",
+      "test_published_sha256": "0ed078c66e7181f70be158732f3cc5d1ea2d915cbbbd3f6ed629c39b6e3fb4fe",
+      "metrics_published_sha256": "1c3b94db2af1e5716258de3464383357a7010aa43d169ea09210fa47b392b982"
+    },
+    {
+      "path": "experiments/fold3_tcn_s42",
+      "fold": 3,
+      "model": "tcn",
+      "seed": 42,
+      "split_fingerprint": "0753246cb9b162e1b58e83ea510a2042289bec5dacfebd01690761d7e191d4ec",
+      "cohort_fingerprint": "2707228ca4c4f1fab714f65ad7ce3e8f607abfdd932cece985035241836ded52",
+      "manifest_sha256": "8f88ca0f4c1446a277210e36546b735efd3d9328bd4f955a573c693bd85b6692",
+      "validation_sha256": "2958e6fd3fa39354c24892bd7ce1895912fc18b17781da88b7a223003550ca47",
+      "test_published_sha256": "8e492a8c63019fb4ca4123d7a8fb716e7df6db4adfc141f1cd7579fae84559cd",
+      "metrics_published_sha256": "b1758400c11c7188afb2068cec0a301c017b6671dbbbf1a9f7996912efb97d5b"
+    },
+    {
+      "path": "track_ot_multifold/track_ot_pp_fold3_full_s42",
+      "fold": 3,
+      "model": "track_ot_multifold",
+      "seed": 42,
+      "split_fingerprint": "0753246cb9b162e1b58e83ea510a2042289bec5dacfebd01690761d7e191d4ec",
+      "cohort_fingerprint": "2707228ca4c4f1fab714f65ad7ce3e8f607abfdd932cece985035241836ded52",
+      "manifest_sha256": "8f88ca0f4c1446a277210e36546b735efd3d9328bd4f955a573c693bd85b6692",
+      "validation_sha256": "8b000ad3273fc84999cee7b65959c08b218359c8095c886809b9d8d49d12c7ee",
+      "test_published_sha256": "fbffafb1ca0dfb10ec76d12f3faa9786d2aae9f7239fabee4b90e01e482fe161",
+      "metrics_published_sha256": "b00237b1fe71cc0cf2809b79b56976d47bb82e1cd997f21a1631f60bfdb5f427"
+    },
+    {
+      "path": "experiments/fold3_rf_s43",
+      "fold": 3,
+      "model": "rf",
+      "seed": 43,
+      "split_fingerprint": "0753246cb9b162e1b58e83ea510a2042289bec5dacfebd01690761d7e191d4ec",
+      "cohort_fingerprint": "2707228ca4c4f1fab714f65ad7ce3e8f607abfdd932cece985035241836ded52",
+      "manifest_sha256": "8f88ca0f4c1446a277210e36546b735efd3d9328bd4f955a573c693bd85b6692",
+      "validation_sha256": "12ba35965f8dcbae1aa60366d241808228172c18c1817afbc5b8847b0b111468",
+      "test_published_sha256": "6c3c2af06442114b86774c2440fd74c31889c16e1584f3190be0f4ae7523ecce",
+      "metrics_published_sha256": "12238fd78c196549b31616bc06c985f4cc00ce4fbd75b67eadd04b1d8de024a1"
+    },
+    {
+      "path": "experiments/fold3_tcn_s43",
+      "fold": 3,
+      "model": "tcn",
+      "seed": 43,
+      "split_fingerprint": "0753246cb9b162e1b58e83ea510a2042289bec5dacfebd01690761d7e191d4ec",
+      "cohort_fingerprint": "2707228ca4c4f1fab714f65ad7ce3e8f607abfdd932cece985035241836ded52",
+      "manifest_sha256": "8f88ca0f4c1446a277210e36546b735efd3d9328bd4f955a573c693bd85b6692",
+      "validation_sha256": "a29c310ac7d59d0f3c8dcc56e67810b26a695eccb0e212107335b669bd88c60b",
+      "test_published_sha256": "5d8e8b6b157a5de7b8febec4bf457247c0d9b57d5823c45258db94101cfd2f1f",
+      "metrics_published_sha256": "e6a8b030c3c229e34e6908a2f113374e9f3dc2e87bec6b75b50a5f2bbadf71ad"
+    },
+    {
+      "path": "track_ot_multifold/track_ot_pp_fold3_full_s43",
+      "fold": 3,
+      "model": "track_ot_multifold",
+      "seed": 43,
+      "split_fingerprint": "0753246cb9b162e1b58e83ea510a2042289bec5dacfebd01690761d7e191d4ec",
+      "cohort_fingerprint": "2707228ca4c4f1fab714f65ad7ce3e8f607abfdd932cece985035241836ded52",
+      "manifest_sha256": "8f88ca0f4c1446a277210e36546b735efd3d9328bd4f955a573c693bd85b6692",
+      "validation_sha256": "c3b08d92c3f90015469085fa5b71789c24b7cb44d3b87cd7cc6e9a7776a92184",
+      "test_published_sha256": "0ae6597cdf68f45e6299540c7930ab4d042086677d9d4c992a806df6a8956bf0",
+      "metrics_published_sha256": "1b4cb793186be7a4b80bdc345794e6c897f16bde7889092b8395828d34e0cefb"
+    },
+    {
+      "path": "experiments/fold3_rf_s44",
+      "fold": 3,
+      "model": "rf",
+      "seed": 44,
+      "split_fingerprint": "0753246cb9b162e1b58e83ea510a2042289bec5dacfebd01690761d7e191d4ec",
+      "cohort_fingerprint": "2707228ca4c4f1fab714f65ad7ce3e8f607abfdd932cece985035241836ded52",
+      "manifest_sha256": "8f88ca0f4c1446a277210e36546b735efd3d9328bd4f955a573c693bd85b6692",
+      "validation_sha256": "b6c8834e41eff8ac599f4c976ba3a98ffb5609d49e21a1ae6e54cdeb89008f92",
+      "test_published_sha256": "2386a915951af92d472003345531ec0d42ddc9af7b6cb594a7f1afea3331f89a",
+      "metrics_published_sha256": "73e741487d1d85e09fa732b5f5319cb7fbdca8076661ac981d84342518e7068b"
+    },
+    {
+      "path": "experiments/fold3_tcn_s44",
+      "fold": 3,
+      "model": "tcn",
+      "seed": 44,
+      "split_fingerprint": "0753246cb9b162e1b58e83ea510a2042289bec5dacfebd01690761d7e191d4ec",
+      "cohort_fingerprint": "2707228ca4c4f1fab714f65ad7ce3e8f607abfdd932cece985035241836ded52",
+      "manifest_sha256": "8f88ca0f4c1446a277210e36546b735efd3d9328bd4f955a573c693bd85b6692",
+      "validation_sha256": "d27a9de4c64bc5015dc5a6f367594dec9fd2848973f74e25e350a17ffffa3d36",
+      "test_published_sha256": "605f1941ff233ff50a2426c0f8bef1ffb67f7e7aa3c32210547e7dabfb8e8f17",
+      "metrics_published_sha256": "52b6df6e0d15be2719cd95ada40b5e8d20e1212f888d4342d3aa0ada3c162b0f"
+    },
+    {
+      "path": "track_ot_multifold/track_ot_pp_fold3_full_s44",
+      "fold": 3,
+      "model": "track_ot_multifold",
+      "seed": 44,
+      "split_fingerprint": "0753246cb9b162e1b58e83ea510a2042289bec5dacfebd01690761d7e191d4ec",
+      "cohort_fingerprint": "2707228ca4c4f1fab714f65ad7ce3e8f607abfdd932cece985035241836ded52",
+      "manifest_sha256": "8f88ca0f4c1446a277210e36546b735efd3d9328bd4f955a573c693bd85b6692",
+      "validation_sha256": "9f0d1190c3a7b655c362a0c54bbc61be967e2bb1f894d3776764b831db7bc4f9",
+      "test_published_sha256": "fca5561efc88c3db80baa0b2aeadbc56fd48316640abe7c383cca55f8fcf71ce",
+      "metrics_published_sha256": "d2336e7122c3c420c971daf42beab2c170e946510f96ee618b7c0bce1759ae26"
+    }
+  ],
+  "shared_covered_sites": {
+    "1": [
+      1,
+      2,
+      3
+    ],
+    "2": [
+      4,
+      5,
+      6
+    ],
+    "3": [
+      7,
+      8,
+      9
+    ]
+  },
+  "runner_sha256": "93c7de7c439adcb5e9664085dc28cd8dde036cc3f061a35fc571967279c7e580",
+  "outputs": {
+    "by_site.csv": "baff849b7f67bf0f4f202147b0399330fa5cee2c892c93d9d8cafb4ad880532c",
+    "speed_direction.csv": "4d7a9d28c575d429295fddc4bb93761abf82766f70175ecf91f29a2612031c50",
+    "summary.csv": "08ff221257b892b50608cf53abd3befd8cf48269979475a0e00ac15a835731df"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "status": "BLOCKED_PENDING_INDEPENDENT_TRAINING_ANNOTATIONS",
+  "reason": "Rail-VIVID contains zero pixel-level bounding-box or segmentation annotations for traffic cones or rail beds; geometric lower crop x=[0.18,0.92], y=[0.48,1.0] retains cones at close range (e.g. site 6 cone at x=0.87, y=0.55) while missing distant/mid-track switch anomalies (e.g. site 9 y=0.25..0.32).",
+  "training_only_probe_fold1": {
+    "pos_near_frames_le5m": 107,
+    "strict_hsv_pos_detected": 6,
+    "strict_hsv_pos_recall": 0.056074766355140186,
+    "strict_hsv_pos_in_lower_crop": 3,
+    "neg_far_frames_gt80m": 100,
+    "strict_hsv_neg_false_triggers": 6,
+    "strict_hsv_neg_fp_rate": 0.06,
+    "strict_hsv_neg_in_lower_crop": 1
+  },
+  "non_misrepresentation_guarantee": "Geometric crop is reported strictly as crop sensitivity; never labeled as cone removal."
+}

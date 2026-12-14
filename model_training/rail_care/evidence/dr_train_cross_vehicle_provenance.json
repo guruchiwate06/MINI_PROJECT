@@ -1,0 +1,105 @@
+{
+  "dataset_record": "https://zenodo.org/records/5816232",
+  "scope": "Read-only SHA-256 cross-vehicle file comparison and limited MAT variable metadata check via scipy.io.whosmat. No raw paths, filenames, or per-file hashes exported.",
+  "lrv4306_total_acc_files": 5500,
+  "lrv4313_total_acc_files": 5500,
+  "lrv4306_anomalous_channels_6_8": {
+    "by_channel": {
+      "6": {
+        "total_files": 249,
+        "same_filename_matches_in_lrv4313": 249,
+        "exact_byte_identical_matches": 249,
+        "same_name_differing_bytes": 0,
+        "unmatched_files_unverified_vehicle_provenance": 0,
+        "unmatched_same_traversal_channel_diff_serial": 0
+      },
+      "7": {
+        "total_files": 249,
+        "same_filename_matches_in_lrv4313": 249,
+        "exact_byte_identical_matches": 249,
+        "same_name_differing_bytes": 0,
+        "unmatched_files_unverified_vehicle_provenance": 0,
+        "unmatched_same_traversal_channel_diff_serial": 0
+      },
+      "8": {
+        "total_files": 251,
+        "same_filename_matches_in_lrv4313": 251,
+        "exact_byte_identical_matches": 251,
+        "same_name_differing_bytes": 0,
+        "unmatched_files_unverified_vehicle_provenance": 0,
+        "unmatched_same_traversal_channel_diff_serial": 0
+      }
+    },
+    "total": {
+      "total_files": 749,
+      "same_filename_matches_in_lrv4313": 749,
+      "exact_byte_identical_matches": 749,
+      "same_name_differing_bytes": 0,
+      "unmatched_files_unverified_vehicle_provenance": 0,
+      "unmatched_same_traversal_channel_diff_serial": 0
+    }
+  },
+  "lrv4306_anomalous_mat_header_check": {
+    "files_inspected": 749,
+    "valid_save_var_headers": 749,
+    "unreadable_files": 0,
+    "missing_save_var_header": 0,
+    "unexpected_extra_variables": 0,
+    "save_var_dtypes": {
+      "double": 749
+    },
+    "save_var_ndims": {
+      "2": 749
+    },
+    "min_save_var_samples": 2049,
+    "max_save_var_samples": 28624834
+  },
+  "channels_1_5_cross_vehicle_check": {
+    "by_channel": {
+      "1": {
+        "lrv4306_files": 950,
+        "lrv4313_files": 688,
+        "same_filename_matches": 250,
+        "same_name_byte_identical": 250,
+        "same_name_differing_bytes": 0
+      },
+      "2": {
+        "lrv4306_files": 951,
+        "lrv4313_files": 689,
+        "same_filename_matches": 251,
+        "same_name_byte_identical": 251,
+        "same_name_differing_bytes": 0
+      },
+      "3": {
+        "lrv4306_files": 948,
+        "lrv4313_files": 689,
+        "same_filename_matches": 249,
+        "same_name_byte_identical": 249,
+        "same_name_differing_bytes": 0
+      },
+      "4": {
+        "lrv4306_files": 952,
+        "lrv4313_files": 687,
+        "same_filename_matches": 250,
+        "same_name_byte_identical": 250,
+        "same_name_differing_bytes": 0
+      },
+      "5": {
+        "lrv4306_files": 950,
+        "lrv4313_files": 687,
+        "same_filename_matches": 249,
+        "same_name_byte_identical": 249,
+        "same_name_differing_bytes": 0
+      }
+    },
+    "total": {
+      "lrv4306_files": 4751,
+      "lrv4313_files": 3440,
+      "same_filename_matches": 1249,
+      "same_name_byte_identical": 1249,
+      "same_name_differing_bytes": 0
+    },
+    "same_traversal_channel_pairs_tested": 1249,
+    "same_traversal_channel_byte_identical": 1249
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "scorer": "bounded-chainage-v1",
+  "rule": {
+    "threshold": "false_alarm_budget",
+    "false_alarm_budget_per_km": 1.0,
+    "event_tolerance_m": 10.0,
+    "event_merge_gap_m": 5.0
+  },
+  "sklearn": "1.7.1",
+  "score": "Uncalibrated RF probabilities, identical for both arms on the locked outer test cohort.",
+  "reserved_calibration": "Among outer train data only, reserve two runs and two sites with the largest minimum class count per run-site stratum. Remove both runs and both sectors from all RF fitting and trim ten meters at each internal sector boundary for the train-derived rows.",
+  "inputs": [
+    {
+      "fold": 1,
+      "split_fingerprint": "c66b7fbb67e3fe83bdcfb4dd670dc161ef6ce3e222f15db24e29317953aebc56",
+      "extra_sites": [
+        5,
+        7
+      ],
+      "extra_runs": [
+        "AtoB_20_1",
+        "AtoB_20_2"
+      ],
+      "rows": {
+        "train": 3040,
+        "one_site": 127,
+        "three_sites": 687,
+        "test": 680
+      }
+    },
+    {
+      "fold": 2,
+      "split_fingerprint": "e65a6d0218225393649ec4e4e6df30dcb9b04204483f9e5e3b6c4d5c4c949d7c",
+      "extra_sites": [
+        1,
+        2
+      ],
+      "extra_runs": [
+        "AtoB_20_1",
+        "AtoB_20_2"
+      ],
+      "rows": {
+        "train": 1560,
+        "one_site": 465,
+        "three_sites": 975,
+        "test": 800
+      }
+    },
+    {
+      "fold": 3,
+      "split_fingerprint": "0753246cb9b162e1b58e83ea510a2042289bec5dacfebd01690761d7e191d4ec",
+      "extra_sites": [
+        1,
+        2
+      ],
+      "extra_runs": [
+        "AtoB_20_1",
+        "AtoB_20_2"
+      ],
+      "rows": {
+        "train": 991,
+        "one_site": 493,
+        "three_sites": 1003,
+        "test": 949
+      }
+    }
+  ],
+  "features_sha256": "a0e85f789c94f3f81bba6c74b4bfc0475d1b15dc7b521594a92647127824eb18",
+  "output_sha256": {
+    "runs.csv": "73842b27655accc4d73c822eef0aaeea17c8ffba02f4066eed6f537bbde75c81",
+    "summary.csv": "ba051c4f99199aae4e0ed2f8b8dd00a78185db64236a6aed0355e41945c6ecb8"
+  },
+  "interpretation": "Same detector per pair. Additional validation sites and distance change together; previously reviewed outer test sites remain exploratory."
+}

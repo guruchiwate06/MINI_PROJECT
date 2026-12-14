@@ -1,0 +1,33 @@
+name: Continuous Physics-Aware Referral Ranking (CPRR) checks
+
+on:
+  push:
+    branches: [research/continuous-physics-referral-ranking]
+  pull_request:
+    paths:
+      - 'model_training/cprr/**'
+      - 'model_training/rail_care/test_cprr.py'
+      - 'research/continuous_physics_referral_ranking/**'
+      - '.github/workflows/cprr.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  cprr-checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy pandas scipy scikit-learn
+      - run: python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: python research/continuous_physics_referral_ranking/scripts/verify_cprr_evidence.py
+      - run: python -m unittest discover -s model_training/rail_care -p test_cprr.py -v
+      - run: python -m unittest discover -s model_training/rail_care -p test_deep_diagnosis.py -v
+      - run: python -m unittest discover -s model_training/rail_care -p test_v2_temporal_repair.py -v

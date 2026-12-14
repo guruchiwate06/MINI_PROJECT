@@ -1,0 +1,10 @@
+{
+  "synthetic_offset_test": {
+    "expected_shift_m": 1.5625,
+    "atob_zero_err_m": 0.0,
+    "atob_observed_shift_m": 1.5625,
+    "btoa_zero_err_m": 0.0,
+    "btoa_observed_shift_m": -1.5625
+  },
+  "elapsed_seconds": 69.5792
+}

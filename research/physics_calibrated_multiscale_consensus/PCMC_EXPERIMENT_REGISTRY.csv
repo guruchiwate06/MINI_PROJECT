@@ -1,0 +1,13 @@
+arm,phase,role,base_detector,pool,centroid_m,shift_mode,utility_rule,val_k1_hits,val_k1_mae_m,val_k3_greedy,oof_k3_greedy,oof_k3_opps,oof_fold_seed_std,test_1p_k3_t5_greedy,test_1p_k3_t5_exact,test_1p_k3_t5_opps,test_own_mae_m,test_2p_k3_greedy,loso_min_delta_vs_c25,selected_frozen
+PCMC-0_ref50_c0,Phase_A_J_K,Baseline CPRR-0,ref50,box10,0.0,none,raw_peak,21,1.4850,27,276,585,0.06765,50,50,81,2.5754,47,0,0
+PCMC-0b_ref50_c25,Phase_A_J_K,Baseline CPRR-1,ref50,box10,2.5,none,raw_peak,21,1.4889,27,278,585,0.05777,50,50,81,2.4606,47,0,0
+PCMC-1_ens9_base,Phase_C_J_K,9-seed RF18 stabilizer,ens9,box10,2.5,none,raw_peak,21,1.7913,27,279,585,0.04411,54,54,81,2.3459,47,2,0
+PCMC-2_perm5_base,Phase_C_J_K,5-perm symmetric RF18 winner,perm5,box10,2.5,none,raw_peak,21,1.7541,27,286,585,0.04023,53,53,81,2.4132,45,1,1
+PCMC-3_ens9_reg_b1,Phase_B_J_K,Unlabeled dir half-shift + ens9,ens9,box10,2.5,unlabeled_sym,raw_peak,21,1.7040,27,279,585,0.04411,54,54,81,2.1862,49,2,0
+PCMC-4_ens9_ms_pers,Phase_D_J_K,Multi-scale persistence weighting,ens9,box10,2.5,none,ms_pers_peak,21,1.8715,27,278,585,0.03868,50,50,81,2.3993,46,-4,0
+PCMC-5_ens9_ms_coinc,Phase_F_J_K,Persistence + clean coincidence,ens9,box10,2.5,none,ms_plus_coinc,22,1.9218,27,283,585,0.03913,50,50,81,2.4178,51,-4,0
+PCMC-6_perm5_raw_coinc,Phase_F_J_K,5-perm + clean coincidence,perm5,box10,2.5,none,raw_plus_coinc,21,1.9053,27,284,585,0.03845,52,52,81,2.5013,46,-1,0
+PCMC-6b_perm5_ms_coinc,Phase_F_J_K,5-perm + pers + coincidence,perm5,box10,2.5,none,ms_plus_coinc,22,1.9362,27,280,585,0.03029,50,50,81,2.5786,48,-3,0
+PCMC-6c_perm5_union_coinc,Phase_D_F_J_K,Union5+10 + pers + coincidence,perm5,union_5_10,2.5,none,ms_plus_coinc,22,1.9362,27,245,585,0.07904,30,30,81,3.1090,47,-22,0
+PCMC-7_ens9_ms_hf_coinc,Phase_E_F_J_K,250-450Hz bogie + Ch2 pen,ens9,box10,2.5,none,ms_plus_hf_coinc,21,1.9547,27,278,585,0.04002,48,48,81,2.3740,47,-7,0
+PCMC-G_ssl_probe_dev,Phase_G,Unlabeled Conv1D SSL DEV probe,ssl_blend,box10,2.5,none,dev_only,21,,27,273,585,,,0,,,0,0

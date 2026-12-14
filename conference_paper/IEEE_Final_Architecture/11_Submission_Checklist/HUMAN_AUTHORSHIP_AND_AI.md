@@ -1,0 +1,11 @@
+# Human authorship and originality checklist
+
+- [ ] Confirm the exact conference edition and applicable AI, originality and anonymization rules through official sources. Ask the venue via an authorized author if restrictions are unclear.
+- [ ] The five authors independently compose the final title choice and prose from evidence. Use this material as internal notes. Avoid copying sentences from architecture notes, AI-assisted journal drafts or earlier manuscripts where genuine independent authorship is required.
+- [ ] Review the recorded assistance by artifact. This package used OpenAI Codex to inspect the archival documents, check numeric and mathematical evidence, write internal planning material and generate figure/table scripts and the placeholder template. Earlier project phases used OpenAI Codex and Google Antigravity for relevant code, computation, debugging and reproduction. Confirm which systems and assistance contribute to the actual submission.
+- [ ] If the event allows generated figure/code content with disclosure, identify the system, affected figures or methods sections and extent of assistance in the required location. If the event prohibits that artifact type, recreate independently or omit it. If acknowledgments are restricted for blind review, follow the venue on where and when to disclose.
+- [ ] Distinguish research computation, assisted coding, figure generation, editing and authorship in the actual disclosure. Never declare complete AI-free preparation if assisted materials are carried forward.
+- [ ] Check input licenses, prior dissemination, overlapping submissions, citation placement and citation accuracy. Any similarity review must be authorized and scoped. Confirm overlap by content and source; an automated score does not certify authorship.
+- [ ] Confirm all five authors' identities, order, affiliation and current email under the venue rules. Record individual review of methods, results and limitations. All authors sign off on final title, prose, disclosures and proof before the corresponding author submits.
+
+[IEEE conference author guidance](https://conferences.ieeeauthorcenter.ieee.org/author-ethics/guidelines-and-policies/submission-policies/)

@@ -1,0 +1,8 @@
+pair,direction,speed_kmh,n,median_lag_ms,median_abs_lag_ms,median_implied_dist_m,mean_corr
+Ch1_FBogie_to_Ch3_BBogie,AtoB,20.0,24,5.0,177.75,0.9875,0.49174999999999996
+Ch1_FBogie_to_Ch3_BBogie,AtoB,22.5,22,4.75,136.25,0.8515,0.56885
+Ch1_FBogie_to_Ch3_BBogie,BtoA,22.5,26,61.5,195.75,1.2235,0.4639653846153846
+Ch1_FBogie_to_Ch3_BBogie,BtoA,25.0,14,-5.5,185.0,1.2845,0.5088071428571428
+Ch1_FBogie_to_Ch3_BBogie,BtoA,27.5,16,-9.75,124.5,0.9510000000000001,0.4590875
+Ch2_FAxle_to_Ch4_BAxle,AtoB,22.5,2,2.0,2.0,0.0125,0.76415
+Ch2_FAxle_to_Ch4_BAxle,BtoA,27.5,1,-8.0,8.0,0.061,0.7663

@@ -1,0 +1,27 @@
+{
+  "provenance_manifest_sha256": "ce961d06ce59f2281957a56d24e63aa2b207859d06e53712bfcc50fbfba3e9b2",
+  "candidate_count": 1380,
+  "tried_count": 12,
+  "full_candidate_coverage": false,
+  "outcomes": [
+    {
+      "vehicle": "LRV4306",
+      "status": "numeric_qc_pass",
+      "count": 6
+    },
+    {
+      "vehicle": "LRV4313",
+      "status": "numeric_qc_pass",
+      "count": 5
+    },
+    {
+      "vehicle": "LRV4313",
+      "status": "review",
+      "count": 1
+    }
+  ],
+  "blockers": {
+    "waveform_decode_or_integrity_error": 1
+  },
+  "crosswalk_validated": false
+}

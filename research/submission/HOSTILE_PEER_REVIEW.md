@@ -1,0 +1,11 @@
+# Final adversarial review
+
+| Perspective | Strongest rejection reason | Disposition and manuscript action |
+| --- | --- | --- |
+| Railway engineering | Nine known features on one corridor cannot establish defect detection, crew efficiency or transfer. CITEF shows only two symptom-selected positive intervals. | Requires narrowing and external data. Scope revised to documented-site workload recovery. CITEF has a separate measured response endpoint, and real access and labor cost are unobserved. Potentially fatal if the venue requires multi-corridor validation. |
+| Machine learning | The exact tie removes a superiority story. Legacy test exposure, missing outputs and possible marker shortcuts undermine any broad architecture claim. | Resolved by revision for the benchmark claim. The tie, 32 unavailable prediction bundles and lack of camera attribution are explicit. Human annotations and original lineage are required for the attribution claim. |
+| Statistics | The 81 opportunities and 25 arms are highly dependent. Tolerance changes the top-ranked method and retrospective search exaggerates selective patterns. | Resolved by descriptive framing for this archive. Paired site deletion, completion of all six rank settings and exact/grid tables show fragility. Population uncertainty requires recruited corridors. |
+| Applied mathematics | The DP, matching and fixed budget are known, and exact score optimization does not guarantee field recovery. | Resolved through claim narrowing and independent enumeration. Novelty rests on evaluation specification and reproducible empirical result. The proof checks implementation objectives. |
+| Scientific reproducibility | Public aggregates alone cannot recreate all historical models. DR-Train and CITEF could distract from the central paper. | Public and archived-prediction reproduction levels are recorded. The main narrative retains brief supporting endpoints and keeps their full analyses in the supplement. Original checkpoints and artifacts would be required for complete re-inference. |
+
+**Recommendation:** Ready for coauthor review. A narrowly framed Original Article can be submitted after author and declaration approval. Independent replication strengthens any transfer claim. Model and maintenance claims retain their evidence gates.

@@ -1,0 +1,7 @@
+weak_label_strategy,val_ap_mean,val_auc_mean,val_k1_hits,val_k3_greedy,val_k3_exact,oof_ap_mean,oof_auc_mean,oof_k3_greedy,oof_k3_exact,oof_k3_opps,oof_k3_mae_m
+hard_binary_baseline,0.4689,0.9048,18,27,17,0.5479,0.8954,262,260,585,1.7311
+include_ambig_soft_weight_gaussian4m,0.4692,0.9099,18,27,15,0.556,0.9024,271,268,585,1.5729
+site_balanced_pos_weights,0.4601,0.9038,17,27,18,0.545,0.8939,266,264,585,1.7207
+drop_low_kurt_positives_q25,0.434,0.9111,17,27,17,0.5512,0.8931,269,266,585,1.6373
+downweight_unlabeled_kurt_top5_neg,0.4651,0.9053,16,27,18,0.538,0.8911,268,267,585,1.7167
+upweight_local_bg_hard_neg_2x,0.4533,0.905,17,27,18,0.5477,0.8952,264,262,585,1.6837

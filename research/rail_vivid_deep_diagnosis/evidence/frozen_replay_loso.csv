@@ -1,0 +1,9 @@
+arm,primary_hits,delta_vs_rf18,loso_min_delta,loso_max_delta,loso_by_dropped_site
+baseline_rf18_lts,47,0,0,0,S1:+0;S2:+0;S3:+0;S4:+0;S5:+0;S6:+0;S7:+0;S8:+0;S9:+0
+baseline_blend25_narrow_lts,44,-3,-5,-1,S1:-2;S2:-2;S3:-3;S4:-3;S5:-2;S6:-3;S7:-3;S8:-1;S9:-5
+baseline_archive_lts,44,-3,-6,2,S1:-5;S2:+1;S3:-3;S4:-4;S5:-4;S6:-1;S7:+2;S8:-4;S9:-6
+expA_rf18_cont_box10,47,0,-3,5,S1:+1;S2:+0;S3:+0;S4:-1;S5:+2;S6:-2;S7:+5;S8:-3;S9:-2
+expB_hgb18_lts,39,-8,-11,-1,S1:-8;S2:-7;S3:-8;S4:-6;S5:-1;S6:-10;S7:-8;S8:-5;S9:-11
+expD_logit_blend25_cont_box10,49,2,-1,7,S1:+2;S2:+2;S3:+2;S4:+1;S5:+3;S6:+0;S7:+7;S8:+0;S9:-1
+dev_winner_p_hgb12_cont_box10,48,1,-2,4,S1:+1;S2:+2;S3:+1;S4:+0;S5:+2;S6:-1;S7:+4;S8:+1;S9:-2
+dev_winner_p_rf18_softambig_cont_box10,50,3,0,7,S1:+2;S2:+3;S3:+3;S4:+2;S5:+6;S6:+0;S7:+7;S8:+0;S9:+1

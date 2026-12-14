@@ -1,0 +1,5 @@
+intervention,val_k1_hits,val_k1_opps,val_k1_mae_m,val_k3_greedy,val_k3_exact,oof_k3_greedy,oof_k3_exact,oof_k3_opps,oof_k3_mae_m
+B0_unshifted,21,27,1.4889,27,24,278,278,585,1.9329
+B1_unlabeled_sym_halfshift,21,27,1.3638,27,24,279,279,585,1.9395
+B2_train_const_dx,21,27,1.4675,27,26,214,214,455,2.219
+B3_train_speed_dt,21,27,1.5617,27,26,213,213,455,2.1968

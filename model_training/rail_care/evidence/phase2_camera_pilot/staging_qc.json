@@ -1,0 +1,32 @@
+{
+  "seed": 73139,
+  "protocol": "One random eligible JPEG per development run per declared nearest-reference stratum.",
+  "train_runs": 13,
+  "held_out_runs": 6,
+  "unique_frames": 26,
+  "counts": [
+    {
+      "direction": "AtoB",
+      "stratum": "away",
+      "frames": 5
+    },
+    {
+      "direction": "AtoB",
+      "stratum": "near",
+      "frames": 5
+    },
+    {
+      "direction": "BtoA",
+      "stratum": "away",
+      "frames": 8
+    },
+    {
+      "direction": "BtoA",
+      "stratum": "near",
+      "frames": 8
+    }
+  ],
+  "mask_labels": "Pending two independent human reviewers",
+  "source_manifest_sha256": "94f42333faf2f9b1a4b76d968046f8c3bf10c2c1ea57bc8efc49484b5dbe8d9c",
+  "staging_script_sha256": "80cdd4154609158117560a6dd6b1c7decb94486f4b4fddebc43e38115d928a81"
+}

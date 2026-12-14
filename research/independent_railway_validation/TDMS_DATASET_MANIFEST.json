@@ -1,0 +1,100 @@
+{
+  "generated_utc": "2026-12-14T09:50:42.058922+00:00",
+  "storage_architecture": {
+    "tdms_data_layout": "Centralized external HDD exFAT directory outside git; large historical archives reused in place without duplication",
+    "free_bytes_remaining": 249433554944,
+    "free_gib_remaining": 232.303
+  },
+  "reused_external_archives": {
+    "rail_vivid": {
+      "files": 106485,
+      "bytes": 114507367213,
+      "gib": 106.643
+    },
+    "dr_train_canonical": {
+      "files": 274,
+      "bytes": 139110430583,
+      "gib": 129.557,
+      "md5": "4162d8050b97c3b0a9618676d87e2e6e"
+    },
+    "dr_train_support": {
+      "files": 105,
+      "bytes": 249555102,
+      "gib": 0.232
+    },
+    "citef_zenodo_16569018": {
+      "files": 5,
+      "bytes": 607168409,
+      "gib": 0.565
+    },
+    "onboardeu_exposed_10": {
+      "files": 14,
+      "bytes": 3212397038,
+      "gib": 2.992
+    }
+  },
+  "tdms_data_verified": {
+    "file_count": 14144,
+    "total_bytes": 15694620971,
+    "total_gib": 14.617,
+    "html_error_suspects": [],
+    "duplicate_sha256_groups": 390,
+    "subsets": {
+      "onboard_eu_sealed": {
+        "files": 15,
+        "bytes": 7651893683,
+        "expected_bytes": 7651893683
+      },
+      "onboard_eu_companion": {
+        "files": 9,
+        "bytes": 72751076
+      },
+      "syaifudin_v4": {
+        "files": 59,
+        "bytes": 3545163703,
+        "expected_bytes": 3545163703
+      },
+      "figshare_24973911": {
+        "files": 70,
+        "bytes": 8044604
+      },
+      "nwr_88sh5y3tmj_v2": {
+        "files": 1,
+        "bytes": 479817577
+      },
+      "crack_9ht2zvs795_v1": {
+        "files": 13896,
+        "bytes": 3549245033,
+        "expected_bytes": 3549245033
+      },
+      "iitm_ponneri_v2": {
+        "files": 1,
+        "bytes": 4374658
+      },
+      "indian_prototypes_and_laser": {
+        "files": 10,
+        "bytes": 7167038
+      },
+      "gov_and_maharashtra_docs": {
+        "files": 5,
+        "bytes": 132395791
+      },
+      "india_geospatial": {
+        "files": 18,
+        "bytes": 167905237
+      },
+      "india_government_open_data": {
+        "files": 4,
+        "bytes": 169356
+      },
+      "indian_research_docs": {
+        "files": 2,
+        "bytes": 11310253
+      },
+      "restricted_lead_docs_code": {
+        "files": 4,
+        "bytes": 23761963
+      }
+    }
+  }
+}

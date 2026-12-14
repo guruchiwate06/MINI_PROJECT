@@ -1,0 +1,183 @@
+{
+  "feature_ready_sha256": "87ae6ba6471b5811739d87382d12f2e24b1394065aaad5303cd4f22806191598",
+  "features_sha256": "a0e85f789c94f3f81bba6c74b4bfc0475d1b15dc7b521594a92647127824eb18",
+  "extractor_sha256": "c2575dda97558b3636149019eb82ee14db0182ba2daf0417b1380ca35fec5048",
+  "archive_protocol_sha256": "ed55d1bfe743640892f99bc11ff507a151656a79432f1c1ae2e5cdba5a34be1e",
+  "sites_sha256": "c7e079898333d7952a9eddfa9133081031da691dd20cd7ccd578f4b0f1ef7242",
+  "runner_sha256": "ac0d1ae24ec7b0b1670caa8b39c5fc2c815f6289bdb6aadf450073663568eaad",
+  "fold_inputs": {
+    "1": {
+      "manifest_sha256": "5122dae9f74cf08e5f560cece6e50dca33afc1e42c21e39e52db9978b9a1a598",
+      "rf_test_sha256": "c6efa7d88894aea46f2310c2a19a49fef2a35385ba90373ead4b89cacaae8519",
+      "supervised_train_windows": 6972,
+      "unsupervised_train_windows": 7897,
+      "scalar_calibration": {
+        "axle_rms": {
+          "center": 0.4762652186667686,
+          "interquartile_range": 0.10515473624792815
+        },
+        "bogie_rms": {
+          "center": 0.27740156606184435,
+          "interquartile_range": 0.21600266994215345
+        },
+        "body_rms": {
+          "center": 0.02090931555445364,
+          "interquartile_range": 0.018039104963803423
+        },
+        "axle_peak_to_peak": {
+          "center": 3.166812300682068,
+          "interquartile_range": 0.49181413650512695
+        },
+        "axle_bogie_crest": {
+          "center": 4.423793707114202,
+          "interquartile_range": 0.5335715136161552
+        },
+        "axle_high_band_fraction": {
+          "center": 0.28718299251893353,
+          "interquartile_range": 0.12106232868774047
+        }
+      }
+    },
+    "2": {
+      "manifest_sha256": "d8953aaf1396995efeab4a3f79bdf314a681145c8db23883ceef0c8c7ff859e7",
+      "rf_test_sha256": "909c6dc7ba083aaeb9b59214a0d571a26e497645e4c8e14d8e55179a2d261ba4",
+      "supervised_train_windows": 4486,
+      "unsupervised_train_windows": 5402,
+      "scalar_calibration": {
+        "axle_rms": {
+          "center": 0.4313188168014734,
+          "interquartile_range": 0.28486790029070064
+        },
+        "bogie_rms": {
+          "center": 0.2289523462512582,
+          "interquartile_range": 0.2921445735914449
+        },
+        "body_rms": {
+          "center": 0.01764094319882474,
+          "interquartile_range": 0.02075365327305073
+        },
+        "axle_peak_to_peak": {
+          "center": 3.0004607439041138,
+          "interquartile_range": 1.297784648835659
+        },
+        "axle_bogie_crest": {
+          "center": 4.431083329444407,
+          "interquartile_range": 0.5656631473923257
+        },
+        "axle_high_band_fraction": {
+          "center": 0.2741503207112948,
+          "interquartile_range": 0.13813623828186344
+        }
+      }
+    },
+    "3": {
+      "manifest_sha256": "8f88ca0f4c1446a277210e36546b735efd3d9328bd4f955a573c693bd85b6692",
+      "rf_test_sha256": "0ed078c66e7181f70be158732f3cc5d1ea2d915cbbbd3f6ed629c39b6e3fb4fe",
+      "supervised_train_windows": 3993,
+      "unsupervised_train_windows": 4894,
+      "scalar_calibration": {
+        "axle_rms": {
+          "center": 0.4359649247113602,
+          "interquartile_range": 0.1612380123596614
+        },
+        "bogie_rms": {
+          "center": 0.25255803428556134,
+          "interquartile_range": 0.271169733603295
+        },
+        "body_rms": {
+          "center": 0.020014997138084207,
+          "interquartile_range": 0.021208845857047555
+        },
+        "axle_peak_to_peak": {
+          "center": 3.043157696723938,
+          "interquartile_range": 1.160823754966259
+        },
+        "axle_bogie_crest": {
+          "center": 4.427861562370264,
+          "interquartile_range": 0.49841333043630875
+        },
+        "axle_high_band_fraction": {
+          "center": 0.2801541790145722,
+          "interquartile_range": 0.12209592006165124
+        }
+      }
+    }
+  },
+  "physical_arms": {
+    "axle_rms": [
+      [
+        2,
+        4
+      ],
+      "rms",
+      "mean"
+    ],
+    "bogie_rms": [
+      [
+        1,
+        3
+      ],
+      "rms",
+      "mean"
+    ],
+    "body_rms": [
+      [
+        5,
+        6
+      ],
+      "rms",
+      "mean"
+    ],
+    "axle_peak_to_peak": [
+      [
+        2,
+        4
+      ],
+      "peak_to_peak",
+      "max"
+    ],
+    "axle_bogie_crest": [
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      "crest_factor",
+      "max"
+    ],
+    "axle_high_band_fraction": [
+      [
+        2,
+        4
+      ],
+      "band_energy_high",
+      "mean"
+    ]
+  },
+  "scalar_rule": "Training-window median and IQR, logistic transform, fixed high-tail priority",
+  "logistic_rule": "Training eligible binary windows only, standardized 66 features, balanced C=1",
+  "acquisition": "All subsets of each three-pass held-out pool with common eligible support",
+  "segment_m": 5.0,
+  "origin_m": 0,
+  "separation_m": 20,
+  "rf_seed": 42,
+  "budgets": [
+    1,
+    2,
+    3,
+    5,
+    10
+  ],
+  "tolerances_m": [
+    5.0,
+    10.0,
+    15.0
+  ],
+  "interpretation": "One deterministic physical fit per fold. No model-seed replication.",
+  "outputs": {
+    "by_site.csv": "1d2a9c476719d60ea200abe6735d7972af38e7c940a98676e74ca4a5fefe521d",
+    "summary.csv": "9a8c5c33d42a29db75fafd52104743ef60f58b4e67a0bce96c68a7fca80111cd",
+    "window_ap.csv": "7dbacc6e37452ada8e449d45a2f98bc0fc04d3f4e5a65647feec60c654196bce"
+  }
+}

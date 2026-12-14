@@ -1,0 +1,36 @@
+{
+  "protocol_dates": {
+    "purged_train_pass_cutoff": "2015-05-01",
+    "held_out_test_start": "2015-08-01",
+    "exploratory_train_max_date": "2015-06-30",
+    "gap_days_minimum": 92
+  },
+  "source_reconstruction_summary_sha256": "4ca140c0d454ff7f128f63fe4b1b8185d49eda63dff8495766d11086e3b0f668",
+  "scope": "Aggregate date-bin counts of cross-folder duplicate accelerometer traversals (local_vehicle != canonical_vehicle) with protocol dates and counts only. Raw paths, filenames, and file hashes omitted.",
+  "total_duplicate_traversals": 254,
+  "duplicate_traversal_min_date": "2015-06-18",
+  "duplicate_traversal_max_date": "2016-05-19",
+  "bins": {
+    "purged_train_le_2015_05_01": {
+      "traversals": 0,
+      "layout_backed_regions_1_2_3_5_6_7_8": 0,
+      "region_4_excluded": 0,
+      "manifest_candidate": 0,
+      "manifest_review": 0
+    },
+    "purged_gap_2015_05_02_to_2015_07_31": {
+      "traversals": 47,
+      "layout_backed_regions_1_2_3_5_6_7_8": 43,
+      "region_4_excluded": 4,
+      "manifest_candidate": 44,
+      "manifest_review": 3
+    },
+    "held_out_test_ge_2015_08_01": {
+      "traversals": 207,
+      "layout_backed_regions_1_2_3_5_6_7_8": 206,
+      "region_4_excluded": 1,
+      "manifest_candidate": 206,
+      "manifest_review": 1
+    }
+  }
+}

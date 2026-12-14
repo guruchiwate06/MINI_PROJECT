@@ -1,0 +1,12 @@
+run_id,status,site_id,position_m,error_m
+AtoB_20_4,false_positive,,828.7170676125837,
+AtoB_20_4,false_negative,4.0,441.00837005432777,
+AtoB_20_4,false_negative,5.0,556.1654963548706,
+AtoB_20_4,false_negative,6.0,702.316114606405,
+BtoA_25_4,false_positive,,467.09739262309074,
+BtoA_25_4,false_negative,4.0,441.00837005432777,
+BtoA_25_4,false_negative,5.0,556.1654963548706,
+BtoA_25_4,false_negative,6.0,702.316114606405,
+BtoA_27.5_4,true_positive,4.0,445.8080637433837,4.799693689055914
+BtoA_27.5_4,false_negative,5.0,556.1654963548706,
+BtoA_27.5_4,false_negative,6.0,702.316114606405,

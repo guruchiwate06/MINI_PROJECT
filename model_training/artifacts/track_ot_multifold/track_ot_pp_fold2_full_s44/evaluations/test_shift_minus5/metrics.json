@@ -1,0 +1,102 @@
+{
+  "observations": 687,
+  "ignored_ambiguous": 113,
+  "positive": 56,
+  "prevalence": 0.08151382823871907,
+  "precision": 0.08151382823871907,
+  "recall": 1.0,
+  "f1": 0.15074024226110364,
+  "roc_auc": 0.8699060448268056,
+  "average_precision": 0.4197060598305892,
+  "threshold": 0.19404511968793026,
+  "confusion_matrix": [
+    [
+      0,
+      631
+    ],
+    [
+      0,
+      56
+    ]
+  ],
+  "brier": 0.18449956658972577,
+  "negative_log_likelihood": 0.5502018159185745,
+  "ece": 0.334521265542845,
+  "reliability_bins": [
+    {
+      "bin": 2,
+      "count": 298,
+      "mean_probability": 0.2320576553212271,
+      "positive_fraction": 0.013422818791946308
+    },
+    {
+      "bin": 3,
+      "count": 82,
+      "mean_probability": 0.3504481871183874,
+      "positive_fraction": 0.036585365853658534
+    },
+    {
+      "bin": 4,
+      "count": 71,
+      "mean_probability": 0.4505486300470358,
+      "positive_fraction": 0.014084507042253521
+    },
+    {
+      "bin": 5,
+      "count": 73,
+      "mean_probability": 0.5582376008941843,
+      "positive_fraction": 0.0273972602739726
+    },
+    {
+      "bin": 6,
+      "count": 64,
+      "mean_probability": 0.6556712752860532,
+      "positive_fraction": 0.09375
+    },
+    {
+      "bin": 7,
+      "count": 99,
+      "mean_probability": 0.7396254301169566,
+      "positive_fraction": 0.40404040404040403
+    }
+  ],
+  "aurc_classification_error": 0.9331768825942074,
+  "events": {
+    "true_positive_events": 2,
+    "false_positive_events": 1,
+    "false_negative_events": 7,
+    "covered_site_traversals": 9,
+    "evaluated_distance_km": 1.5510805166310173,
+    "event_recall": 0.2222222222222222,
+    "event_precision": 0.6666666666666666,
+    "false_alarms_per_km": 0.6447118568493292,
+    "localization_mae_m": 7.607668410921406,
+    "localization_p95_m": 7.66572111388408,
+    "target_semantics": "nominal documented site proximity, not independently adjudicated frame defects"
+  },
+  "ap_interval": {
+    "lower": 0.20962366087761836,
+    "upper": 0.9777777777777777,
+    "valid_draws": 1000,
+    "run_clusters": 3,
+    "spatial_clusters": 3,
+    "method": "two-way pigeonhole resampling; small-cluster exploratory interval, not independent-defect certainty"
+  },
+  "selective": {
+    "coverage": 0.0,
+    "accepted": 0,
+    "error": null,
+    "rule_source": "frozen validation calibration; abstained windows remain in primary event/FA metrics"
+  },
+  "inference": {
+    "seconds_including_loader": 8.88409559999127,
+    "windows": 800,
+    "windows_per_second": 90.04855823487381,
+    "device": "cuda",
+    "peak_cuda_allocated_bytes": 65598976
+  },
+  "physical_alignment_validated": false,
+  "stress": {
+    "alignment_prior_shift_m": -5
+  }
+}

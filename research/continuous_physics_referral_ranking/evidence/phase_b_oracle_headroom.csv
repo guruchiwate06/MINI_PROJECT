@@ -1,0 +1,10 @@
+oracle_pool,note,oracle_max_hits,opportunities,headroom_above_50
+ref50_cont_box10_r5,NONDEPLOYABLE_ORACLE,63,81,13
+ref50_cont_box10_r10,NONDEPLOYABLE_ORACLE,64,81,14
+ref50_cont_box10_all_peaks,NONDEPLOYABLE_ORACLE,74,81,24
+ref50_cont_box10_nms_r3,NONDEPLOYABLE_ORACLE,50,81,0
+ref50_cont_box10_nms_r5,NONDEPLOYABLE_ORACLE,63,81,13
+ref50_cont_box10_nms_r10,NONDEPLOYABLE_ORACLE,64,81,14
+ref50_cont_box10_nms_all,NONDEPLOYABLE_ORACLE,64,81,14
+multiscale_box0_5_10_all_peaks,NONDEPLOYABLE_ORACLE,81,81,31
+rf18_orig_cont_box10_all_peaks,NONDEPLOYABLE_ORACLE,74,81,24

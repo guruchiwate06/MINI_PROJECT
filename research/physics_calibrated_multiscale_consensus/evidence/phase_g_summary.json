@@ -1,0 +1,17 @@
+{
+  "device": "cuda",
+  "prior_phase_ef_gate": {
+    "low_det_high_phys_oof_pos_peaks": 197.0,
+    "low_det_low_phys_oof_pos_peaks": 119.0,
+    "elapsed_seconds": 16.4151
+  },
+  "gpu_telemetry": {
+    "gpu_name": "NVIDIA GeForce RTX 5070 Laptop GPU",
+    "vram_used_mib": 1033,
+    "vram_free_mib": 6859,
+    "vram_total_mib": 8151,
+    "gpu_util_pct": 0,
+    "gpu_temp_c": 40
+  },
+  "elapsed_seconds": 34.5535
+}

@@ -1,0 +1,124 @@
+{
+  "files": [
+    {
+      "file": "Y617_3285050.h5",
+      "bytes": 13975463,
+      "size_ok": true,
+      "md5_ok": true,
+      "md5": "1c318e3c461aeedc0a898699925fb201",
+      "n_vehicles": 1,
+      "n_journeys_total": 2,
+      "sample_fs_hz": 4000.0,
+      "sample_nans": 0,
+      "sample_speed_mps": 2.6
+    },
+    {
+      "file": "Y27_1545050.h5",
+      "bytes": 262197856,
+      "size_ok": true,
+      "md5_ok": true,
+      "md5": "bcf0c5c988159d6f6b28cd3cab50e1cc",
+      "n_vehicles": 2,
+      "n_journeys_total": 146,
+      "sample_fs_hz": 4000.0,
+      "sample_nans": 0,
+      "sample_speed_mps": 11.06
+    },
+    {
+      "file": "X1666_175050.h5",
+      "bytes": 265522724,
+      "size_ok": true,
+      "md5_ok": true,
+      "md5": "83f0dc32ac0863b373fad45dc7b5ae2f",
+      "n_vehicles": 1,
+      "n_journeys_total": 45,
+      "sample_fs_hz": 4000.0,
+      "sample_nans": 0,
+      "sample_speed_mps": 3.54
+    },
+    {
+      "file": "Y457_545050.h5",
+      "bytes": 288157075,
+      "size_ok": true,
+      "md5_ok": true,
+      "md5": "53cff47c424fa86149813967bae1cd50",
+      "n_vehicles": 2,
+      "n_journeys_total": 144,
+      "sample_fs_hz": 4000.0,
+      "sample_nans": 0,
+      "sample_speed_mps": 11.23
+    },
+    {
+      "file": "Y1066_1765050.h5",
+      "bytes": 331108634,
+      "size_ok": true,
+      "md5_ok": true,
+      "md5": "201a1811e4b67474d177ad7ee2f40589",
+      "n_vehicles": 1,
+      "n_journeys_total": 131,
+      "sample_fs_hz": 4000.0,
+      "sample_nans": 0,
+      "sample_speed_mps": 9.53
+    },
+    {
+      "file": "Y1066_1625050.h5",
+      "bytes": 334799569,
+      "size_ok": true,
+      "md5_ok": true,
+      "md5": "b61065e8fea3930a11f836ac454495d1",
+      "n_vehicles": 1,
+      "n_journeys_total": 131,
+      "sample_fs_hz": 4000.0,
+      "sample_nans": 0,
+      "sample_speed_mps": 9.6
+    },
+    {
+      "file": "Y1066_1475050.h5",
+      "bytes": 345799518,
+      "size_ok": true,
+      "md5_ok": true,
+      "md5": "cb2d89c204a90d77770503f5a0a91432",
+      "n_vehicles": 1,
+      "n_journeys_total": 131,
+      "sample_fs_hz": 4000.0,
+      "sample_nans": 0,
+      "sample_speed_mps": 9.54
+    },
+    {
+      "file": "Y43_15050.h5",
+      "bytes": 418312886,
+      "size_ok": true,
+      "md5_ok": true,
+      "md5": "852893a2b7ed844e30192b708b5b21ca",
+      "n_vehicles": 2,
+      "n_journeys_total": 146,
+      "sample_fs_hz": 4000.0,
+      "sample_nans": 0,
+      "sample_speed_mps": 6.8
+    },
+    {
+      "file": "Y596_4325050.h5",
+      "bytes": 447159746,
+      "size_ok": true,
+      "md5_ok": true,
+      "md5": "796484dcfab02065ad2dde6f5f17a430",
+      "n_vehicles": 1,
+      "n_journeys_total": 133,
+      "sample_fs_hz": 4000.0,
+      "sample_nans": 0,
+      "sample_speed_mps": 7.81
+    },
+    {
+      "file": "Y42_235050.h5",
+      "bytes": 505337350,
+      "size_ok": true,
+      "md5_ok": true,
+      "md5": "6ac985410f9c4acea8bc720a724d9a05",
+      "n_vehicles": 1,
+      "n_journeys_total": 141,
+      "sample_fs_hz": 4000.0,
+      "sample_nans": 0,
+      "sample_speed_mps": 6.46
+    }
+  ]
+}

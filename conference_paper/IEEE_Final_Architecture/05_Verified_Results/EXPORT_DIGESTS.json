@@ -1,0 +1,44 @@
+[
+  {
+    "bytes": 23255,
+    "normalization": "binary",
+    "path": "06_Figures/fig1_architecture.pdf",
+    "sha256": "1765919dbce0e93c90bb993a8613c49b99c90cf7ef64be6628f416c41ff000ab"
+  },
+  {
+    "bytes": 11062,
+    "normalization": "LF",
+    "path": "06_Figures/fig1_architecture.svg",
+    "sha256": "46082696ce64efa4fcf3dabba639f241ec715aab7acd2a0887839d8ee1cf074e"
+  },
+  {
+    "bytes": 22287,
+    "normalization": "binary",
+    "path": "06_Figures/fig2_ap_recovery.pdf",
+    "sha256": "264edbb248c06affd6eb403a8169f1af77b89da70955ec6e2c7f5a958b38059e"
+  },
+  {
+    "bytes": 45477,
+    "normalization": "LF",
+    "path": "06_Figures/fig2_ap_recovery.svg",
+    "sha256": "ba3463e96e4e4c43bec897a4c6db57dbb6b9ba089d5abdb35b992bff26a5a810"
+  },
+  {
+    "bytes": 14388,
+    "normalization": "binary",
+    "path": "06_Figures/fig3_sensitivity.pdf",
+    "sha256": "8973e9144d677bcd66b1a7cf513f0a2f8c47f6142461142233d17e791ed17585"
+  },
+  {
+    "bytes": 17384,
+    "normalization": "LF",
+    "path": "06_Figures/fig3_sensitivity.svg",
+    "sha256": "108def5560fe694e0637268a9c5a25f5490135b289c5ce4086321e27b59fd4b7"
+  },
+  {
+    "bytes": 80715,
+    "normalization": "binary",
+    "path": "10_IEEE_Template/ieee_layout_preview.pdf",
+    "sha256": "1b69825995f475eee2d79a0359bd1babb16f5d5e7312b8ae2f0034d4e15a29bb"
+  }
+]

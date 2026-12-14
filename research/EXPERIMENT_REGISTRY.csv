@@ -1,0 +1,34 @@
+id,experiment,status,deliverable,evidence
+E01,Reproduce published tables,VERIFIED_COMPLETE,Archived checks and matched history replay,STATISTICAL_ANALYSIS.md
+E02,Integrate archived 45-fit ablations,VERIFIED_COMPLETE,Paired archived ablation aggregate,../model_training/followup/ablation_multifold_evidence/completed_summary.csv
+E03,Frozen physical scalars and logistic reference,VERIFIED_COMPLETE,Seven deterministic controls on the seed-matched archive,PHYSICS_AWARE_RESULTS.md
+E04,Observed speed and direction strata,VERIFIED_COMPLETE,Descriptive strata from the guarded study,../model_training/rail_care/evidence/spatial_benchmark/speed_direction.csv
+E05,Independently verified cone masking,BLOCKED_ANNOTATION,Manual annotation and held-out verification required,MULTIMODAL_CONTROL_RESULTS.md
+E06,Landmark alignment,BLOCKED_ANNOTATION,Independent correspondence coordinates required,MULTIMODAL_CONTROL_RESULTS.md
+E07,Reliability-aware fusion,COMPLETE_NEGATIVE_RESULT,No adaptive gain over matched controls,RAIL_CARE_CONTROL_RESULTS.md
+E08,Reliability gate controls,VERIFIED_COMPLETE,Frozen average availability and shuffled weights,RAIL_CARE_CONTROL_RESULTS.md
+E09,Budget and tolerance sensitivity,VERIFIED_COMPLETE,Staged workload sweeps and common support,WORKLOAD_RECOVERY_RESULTS.md
+E10,Sequential online pass acquisition,BLOCKED_DATA,Independent route mask and collection logs required,WORKLOAD_RECOVERY_RESULTS.md
+E11,Missing sensor full-model robustness,VERIFIED_COMPLETE,Published matched missing sensor stress,MULTIMODAL_CONTROL_RESULTS.md
+E12,Nominal camera shift sensitivity,VERIFIED_COMPLETE,Matched archived signed shifts,MULTIMODAL_CONTROL_RESULTS.md
+E13,Independent same-endpoint validation,BLOCKED_EXTERNAL_ACCESS,Untouched surveyed corridors and field measurements required,EXTERNAL_VALIDATION_REPORT.md
+E14,Paired physical site effects and influence,VERIFIED_COMPLETE,Site and fold effects with retention of repeated units,STATISTICAL_ANALYSIS.md
+E15,Selector and eligible acquisition runtime reporting,VERIFIED_COMPLETE,Selection-time and repeated eligible-route distance proxies,OPTIMIZATION_RESULTS.md
+E16,Exact additive versus greedy selection,VERIFIED_COMPLETE,Three policies on identical matched geometry,OPTIMIZATION_RESULTS.md
+E17,Random and spatially uniform control,VERIFIED_COMPLETE,Uniformly sampled feasible sets and uniform quantiles,OPTIMIZATION_RESULTS.md
+E18,Full wider-grid ablation and camera panel,BLOCKED_DATA,Missing 32 ablation-fit prediction snapshots and original vision score trace,WORKLOAD_RECOVERY_RESULTS.md
+E19,Wider-grid replay for complete detector families,VERIFIED_COMPLETE,585 matched cells with 78 historical checks,../model_training/rail_care/evidence/frozen_workload_available/protocol.json
+E20,Verified speed normalization and distance spectra,BLOCKED_DATA,Measured speed and independent distance reference needed,PHYSICS_AWARE_RESULTS.md
+E21,Matched sensor failure across all model families,BLOCKED_COMPUTE,Pinned CUDA environment and checkpoint/input caches required,MULTIMODAL_CONTROL_RESULTS.md
+E22,DR-Train waveform and GPS numeric QC,VERIFIED_COMPLETE,1380 of 1380 candidates checked with 46 flagged,DATASET_PROVENANCE_REPORT.md
+E23,DR-Train full publisher ZIP checksum,IN_PROGRESS,Dependent verifier waiting for the active official archive transfer,DATASET_PROVENANCE_REPORT.md
+E24,DR-Train valid maintenance crosswalk,BLOCKED_ANNOTATION,Needs historical layout and episode adjudication,DATASET_PROVENANCE_REPORT.md
+E25,Training-side duplicate versus deduplicated B02,NOT_SCIENTIFICALLY_JUSTIFIED,No implicated training traversals at the frozen cutoff,DATASET_PROVENANCE_REPORT.md
+E26,Controlled guard and scorer verification,VERIFIED_COMPLETE,Synthetic oracle parity and hash-tested split audit,LEAKAGE_AUDIT.md
+E27,Prior contaminated DR-Train external result,FAILED_INTEGRITY_CHECK,Retired external-efficacy inference,DATASET_PROVENANCE_REPORT.md
+E28,Measured crew travel and practical operating costs,BLOCKED_DATA,Field dispatch effort and route lengths needed,WORKLOAD_RECOVERY_RESULTS.md
+E29,Nuisance and mounting groups control,VERIFIED_COMPLETE,Six guarded train-only metadata and sensor subset fits per fold,PHYSICS_AWARE_RESULTS.md
+E30,Clean reliability shuffle precision,VERIFIED_COMPLETE,Reproduced all 20 historical clean draws and extended to 1000,../model_training/rail_care/evidence/clean_block_permutations/protocol.json
+E31,CITEF independent vibration interval component,IN_PROGRESS,Four pinned MAT files acquiring on the RTX 5070,CITEF_INTERVAL_PROTOCOL.md
+E32,Prospective independent corridor protocol,VERIFIED_COMPLETE,Primary comparison and admission requirements prespecified,PROSPECTIVE_PROTOCOL.md
+E33,Dated DR-Train station anchor audit,VERIFIED_COMPLETE,Three checksum-pinned PRT feeds verified on the RTX 5070,DR_TRAIN_HISTORICAL_GTFS.md

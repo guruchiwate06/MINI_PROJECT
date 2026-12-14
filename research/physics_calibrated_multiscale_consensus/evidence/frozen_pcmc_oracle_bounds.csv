@@ -1,0 +1,9 @@
+split,base,pool,opportunities,tier1_availability_NONDEPLOYABLE,tier2_feasible_k3_exact_NONDEPLOYABLE,tier3_operational_raw_peak
+heldout_test,ref50,box10,81,76,76,50
+heldout_test,perm5,box10,81,75,75,53
+heldout_test,ref50,box5,81,70,70,29
+heldout_test,perm5,box5,81,70,70,27
+heldout_test,ref50,union_5_10,81,79,79,30
+heldout_test,perm5,union_5_10,81,77,77,29
+heldout_test,ref50,union_3_5_10,81,81,81,24
+heldout_test,perm5,union_3_5_10,81,80,80,26

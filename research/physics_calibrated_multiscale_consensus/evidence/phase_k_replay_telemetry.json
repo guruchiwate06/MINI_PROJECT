@@ -1,0 +1,15 @@
+{
+  "test_exposure_count": 1,
+  "frozen_model_name": "PCMC-2_perm5_base",
+  "pcmc_frozen_model_sha256": "0ce0b22d26abc026efe63e5c6dd8011893061c5b4f8d0fddd8d050b4e561f321",
+  "elapsed_seconds": 179.9316,
+  "peak_rss_mib": 0.0,
+  "gpu_telemetry": {
+    "gpu_name": "NVIDIA GeForce RTX 5070 Laptop GPU",
+    "vram_used_mib": 298,
+    "vram_free_mib": 7594,
+    "vram_total_mib": 8151,
+    "gpu_util_pct": 0,
+    "gpu_temp_c": 36
+  }
+}

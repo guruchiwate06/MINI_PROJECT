@@ -1,0 +1,103 @@
+{
+  "freeze": {
+    "protocol_version": "ONBOARDEU_TIER_B_FROZEN_V1",
+    "script_sha256": "02ca14e60ef4dd46aa6799cf3599d451be7ed408a7bd574d8384c18dd4aaafea",
+    "frozen_pkl": "indep_val_frozen_models.pkl",
+    "frozen_pkl_sha256": "d834a4600273f9f10a010477604c2439ddcb65e9a5c76259fa3c965e1fa98e40",
+    "n_arm_a1_models": 45,
+    "n_arm_a2_models": 9,
+    "ch4_dev_auc_mean": 0.6567,
+    "dev_stats": [
+      {
+        "fold": 1,
+        "seed": 42,
+        "dev_ch4_window_auc": 0.7031
+      },
+      {
+        "fold": 1,
+        "seed": 43,
+        "dev_ch4_window_auc": 0.6769
+      },
+      {
+        "fold": 1,
+        "seed": 44,
+        "dev_ch4_window_auc": 0.7031
+      },
+      {
+        "fold": 2,
+        "seed": 42,
+        "dev_ch4_window_auc": 0.7435
+      },
+      {
+        "fold": 2,
+        "seed": 43,
+        "dev_ch4_window_auc": 0.7221
+      },
+      {
+        "fold": 2,
+        "seed": 44,
+        "dev_ch4_window_auc": 0.731
+      },
+      {
+        "fold": 3,
+        "seed": 42,
+        "dev_ch4_window_auc": 0.5373
+      },
+      {
+        "fold": 3,
+        "seed": 43,
+        "dev_ch4_window_auc": 0.5449
+      },
+      {
+        "fold": 3,
+        "seed": 44,
+        "dev_ch4_window_auc": 0.548
+      }
+    ],
+    "preprocessing": {
+      "downsample": "resample_poly(1, 2) 4000->2000 Hz",
+      "lpf": "4th-order Butterworth 500 Hz zero-phase sosfiltfilt",
+      "unit_scale": "1 / 9.80665 (m/s^2 -> g)",
+      "dc_removal": "per-window mean subtraction",
+      "win_len": 1000,
+      "step_m": 0.5,
+      "speed_min_mps": 1.5,
+      "edge_guard_m": 5.0,
+      "smooth_radius_m": 2.5,
+      "nms_min_dist_m": 10.0
+    }
+  },
+  "y617_schema_dev_only": {
+    "loc": "Y617_3285050",
+    "cls": "corrugation_dev",
+    "match_r_m": 15.0,
+    "n_valid_journeys": 2,
+    "arms": {
+      "Arm_A1_PCMC2_6ch": {
+        "mean_auc": 0.8177,
+        "top1_hit_rate": 1.0,
+        "uniform_chance_rate": 0.3516,
+        "enrichment_over_chance_pp": 64.84,
+        "p90_vs_flank_median_ratio": 1.297,
+        "median_abs_err_m": 5.75
+      },
+      "Arm_A2_RF_Axle_Ch4": {
+        "mean_auc": 0.7832,
+        "top1_hit_rate": 1.0,
+        "uniform_chance_rate": 0.3516,
+        "enrichment_over_chance_pp": 64.84,
+        "p90_vs_flank_median_ratio": 1.863,
+        "median_abs_err_m": 2.75
+      },
+      "Arm_B_PCMC_PhysNorm": {
+        "mean_auc": 0.8442,
+        "top1_hit_rate": 1.0,
+        "uniform_chance_rate": 0.3516,
+        "enrichment_over_chance_pp": 64.84,
+        "p90_vs_flank_median_ratio": 12.669,
+        "median_abs_err_m": 4.25
+      }
+    }
+  },
+  "elapsed_s": 45.41
+}

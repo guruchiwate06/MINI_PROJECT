@@ -1,0 +1,10 @@
+site_id,fold,feature_type,opportunities,hits_ref50,misses_ref50,hits_rf18_47,miss_detectable_rms_ge_1_05,miss_has_nms_peak_within5,miss_in_nms_rank_4_5,miss_in_nms_rank_6_10,miss_nms_rank_gt10_or_missing,miss_blocked_by_20m_spacing,miss_suppressed_by_box10,miss_recovered_at_box5,miss_recovered_at_tol10,miss_recovered_at_k5,miss_recovered_at_k10,miss_median_nms_rank,miss_mean_margin_to_r3,miss_mean_nearest_pk_err_m
+1,1,Joints,9,4,5,3,1,1,0,0,4,3,1,1,2,2,2,999.0,-0.2713,7.309
+2,1,Joints,9,4,5,4,3,0,0,0,5,3,0,0,0,0,0,999.0,-0.3236,5.78
+3,1,Joints,9,9,0,9,0,0,0,0,0,0,0,0,0,0,0,,,
+4,2,Divergence,9,6,3,5,2,3,3,0,0,0,2,2,0,3,3,4.0,-0.0215,0.419
+5,2,Convergence,9,4,5,7,2,5,5,0,0,0,0,0,0,5,5,5.0,-0.0143,1.451
+6,2,Joints,9,7,2,4,2,0,0,0,2,0,0,0,0,0,0,999.0,-0.496,5.566
+7,3,Joints,9,2,7,6,4,4,4,0,3,0,2,0,0,4,4,4.0,-0.171,2.638
+8,3,Joints,9,6,3,3,3,1,0,1,2,0,0,0,0,0,0,999.0,-0.2903,1.699
+9,3,Joints,9,8,1,6,0,1,1,0,0,0,0,0,0,1,1,4.0,-0.0562,1.26

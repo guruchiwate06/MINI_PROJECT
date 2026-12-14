@@ -1,0 +1,348 @@
+{
+  "protocol_version": "ONBOARDEU_TIER_B_FROZEN_V1",
+  "script_sha256": "02ca14e60ef4dd46aa6799cf3599d451be7ed408a7bd574d8384c18dd4aaafea",
+  "frozen_pkl_sha256": "d834a4600273f9f10a010477604c2439ddcb65e9a5c76259fa3c965e1fa98e40",
+  "elapsed_seconds": 477.76,
+  "heldout_site_count": 9,
+  "site_level_aggregate": {
+    "Arm_A1_PCMC2_6ch": {
+      "n_sites": 9,
+      "site_mean_auc": 0.6152,
+      "site_min_max_auc": [
+        0.2245,
+        0.9506
+      ],
+      "site_mean_top1_hit_rate_pct": 20.93,
+      "site_mean_uniform_chance_pct": 14.73,
+      "site_mean_enrichment_pp": 6.2,
+      "exact_sign_flip_p_vs_chance": 0.57031,
+      "sites_beating_chance": 3
+    },
+    "Arm_A2_RF_Axle_Ch4": {
+      "n_sites": 9,
+      "site_mean_auc": 0.6525,
+      "site_min_max_auc": [
+        0.4174,
+        0.8096
+      ],
+      "site_mean_top1_hit_rate_pct": 22.69,
+      "site_mean_uniform_chance_pct": 14.73,
+      "site_mean_enrichment_pp": 7.96,
+      "exact_sign_flip_p_vs_chance": 0.39062,
+      "sites_beating_chance": 5
+    },
+    "Arm_B_PCMC_PhysNorm": {
+      "n_sites": 9,
+      "site_mean_auc": 0.7065,
+      "site_min_max_auc": [
+        0.4128,
+        0.9643
+      ],
+      "site_mean_top1_hit_rate_pct": 47.01,
+      "site_mean_uniform_chance_pct": 14.73,
+      "site_mean_enrichment_pp": 32.28,
+      "exact_sign_flip_p_vs_chance": 0.02344,
+      "sites_beating_chance": 7
+    }
+  },
+  "per_site_results": [
+    {
+      "loc": "Y27_1545050",
+      "cls": "corrugation",
+      "match_r_m": 5.0,
+      "n_valid_journeys": 80,
+      "arms": {
+        "Arm_A1_PCMC2_6ch": {
+          "mean_auc": 0.9031,
+          "top1_hit_rate": 0.675,
+          "uniform_chance_rate": 0.1166,
+          "enrichment_over_chance_pp": 55.84,
+          "p90_vs_flank_median_ratio": 1.192,
+          "median_abs_err_m": 3.0
+        },
+        "Arm_A2_RF_Axle_Ch4": {
+          "mean_auc": 0.7167,
+          "top1_hit_rate": 0.075,
+          "uniform_chance_rate": 0.1166,
+          "enrichment_over_chance_pp": -4.16,
+          "p90_vs_flank_median_ratio": 1.416,
+          "median_abs_err_m": 23.75
+        },
+        "Arm_B_PCMC_PhysNorm": {
+          "mean_auc": 0.5884,
+          "top1_hit_rate": 0.45,
+          "uniform_chance_rate": 0.1166,
+          "enrichment_over_chance_pp": 33.34,
+          "p90_vs_flank_median_ratio": 4.058,
+          "median_abs_err_m": 34.25
+        }
+      }
+    },
+    {
+      "loc": "Y457_545050",
+      "cls": "corrugation",
+      "match_r_m": 7.0,
+      "n_valid_journeys": 80,
+      "arms": {
+        "Arm_A1_PCMC2_6ch": {
+          "mean_auc": 0.8838,
+          "top1_hit_rate": 0.05,
+          "uniform_chance_rate": 0.1612,
+          "enrichment_over_chance_pp": -11.12,
+          "p90_vs_flank_median_ratio": 1.155,
+          "median_abs_err_m": 15.5
+        },
+        "Arm_A2_RF_Axle_Ch4": {
+          "mean_auc": 0.8096,
+          "top1_hit_rate": 0.775,
+          "uniform_chance_rate": 0.1612,
+          "enrichment_over_chance_pp": 61.38,
+          "p90_vs_flank_median_ratio": 2.1,
+          "median_abs_err_m": 1.0
+        },
+        "Arm_B_PCMC_PhysNorm": {
+          "mean_auc": 0.8943,
+          "top1_hit_rate": 0.425,
+          "uniform_chance_rate": 0.1612,
+          "enrichment_over_chance_pp": 26.38,
+          "p90_vs_flank_median_ratio": 12.007,
+          "median_abs_err_m": 19.5
+        }
+      }
+    },
+    {
+      "loc": "X1666_175050",
+      "cls": "broken_rail",
+      "match_r_m": 15.0,
+      "n_valid_journeys": 45,
+      "arms": {
+        "Arm_A1_PCMC2_6ch": {
+          "mean_auc": 0.4685,
+          "top1_hit_rate": 0.1333,
+          "uniform_chance_rate": 0.3478,
+          "enrichment_over_chance_pp": -21.44,
+          "p90_vs_flank_median_ratio": 1.105,
+          "median_abs_err_m": 24.5
+        },
+        "Arm_A2_RF_Axle_Ch4": {
+          "mean_auc": 0.423,
+          "top1_hit_rate": 0.2667,
+          "uniform_chance_rate": 0.3478,
+          "enrichment_over_chance_pp": -8.11,
+          "p90_vs_flank_median_ratio": 1.15,
+          "median_abs_err_m": 27.5
+        },
+        "Arm_B_PCMC_PhysNorm": {
+          "mean_auc": 0.5832,
+          "top1_hit_rate": 0.9556,
+          "uniform_chance_rate": 0.3478,
+          "enrichment_over_chance_pp": 60.78,
+          "p90_vs_flank_median_ratio": 8.05,
+          "median_abs_err_m": 11.0
+        }
+      }
+    },
+    {
+      "loc": "Y1066_1475050",
+      "cls": "rail_joint",
+      "match_r_m": 5.0,
+      "n_valid_journeys": 80,
+      "arms": {
+        "Arm_A1_PCMC2_6ch": {
+          "mean_auc": 0.3012,
+          "top1_hit_rate": 0.0,
+          "uniform_chance_rate": 0.1162,
+          "enrichment_over_chance_pp": -11.62,
+          "p90_vs_flank_median_ratio": 1.003,
+          "median_abs_err_m": 17.25
+        },
+        "Arm_A2_RF_Axle_Ch4": {
+          "mean_auc": 0.7821,
+          "top1_hit_rate": 0.125,
+          "uniform_chance_rate": 0.1162,
+          "enrichment_over_chance_pp": 0.88,
+          "p90_vs_flank_median_ratio": 1.875,
+          "median_abs_err_m": 11.5
+        },
+        "Arm_B_PCMC_PhysNorm": {
+          "mean_auc": 0.616,
+          "top1_hit_rate": 0.0,
+          "uniform_chance_rate": 0.1162,
+          "enrichment_over_chance_pp": -11.62,
+          "p90_vs_flank_median_ratio": 7.064,
+          "median_abs_err_m": 15.0
+        }
+      }
+    },
+    {
+      "loc": "Y1066_1625050",
+      "cls": "rail_joint",
+      "match_r_m": 5.0,
+      "n_valid_journeys": 80,
+      "arms": {
+        "Arm_A1_PCMC2_6ch": {
+          "mean_auc": 0.7225,
+          "top1_hit_rate": 0.45,
+          "uniform_chance_rate": 0.1168,
+          "enrichment_over_chance_pp": 33.32,
+          "p90_vs_flank_median_ratio": 1.101,
+          "median_abs_err_m": 32.5
+        },
+        "Arm_A2_RF_Axle_Ch4": {
+          "mean_auc": 0.7701,
+          "top1_hit_rate": 0.1375,
+          "uniform_chance_rate": 0.1168,
+          "enrichment_over_chance_pp": 2.07,
+          "p90_vs_flank_median_ratio": 1.946,
+          "median_abs_err_m": 25.25
+        },
+        "Arm_B_PCMC_PhysNorm": {
+          "mean_auc": 0.9643,
+          "top1_hit_rate": 0.9375,
+          "uniform_chance_rate": 0.1168,
+          "enrichment_over_chance_pp": 82.07,
+          "p90_vs_flank_median_ratio": 8.537,
+          "median_abs_err_m": 1.0
+        }
+      }
+    },
+    {
+      "loc": "Y1066_1765050",
+      "cls": "rail_joint",
+      "match_r_m": 5.0,
+      "n_valid_journeys": 80,
+      "arms": {
+        "Arm_A1_PCMC2_6ch": {
+          "mean_auc": 0.4762,
+          "top1_hit_rate": 0.0,
+          "uniform_chance_rate": 0.1168,
+          "enrichment_over_chance_pp": -11.68,
+          "p90_vs_flank_median_ratio": 1.032,
+          "median_abs_err_m": 17.75
+        },
+        "Arm_A2_RF_Axle_Ch4": {
+          "mean_auc": 0.4174,
+          "top1_hit_rate": 0.0,
+          "uniform_chance_rate": 0.1168,
+          "enrichment_over_chance_pp": -11.68,
+          "p90_vs_flank_median_ratio": 1.186,
+          "median_abs_err_m": 38.75
+        },
+        "Arm_B_PCMC_PhysNorm": {
+          "mean_auc": 0.5065,
+          "top1_hit_rate": 0.0,
+          "uniform_chance_rate": 0.1168,
+          "enrichment_over_chance_pp": -11.68,
+          "p90_vs_flank_median_ratio": 3.667,
+          "median_abs_err_m": 14.5
+        }
+      }
+    },
+    {
+      "loc": "Y43_15050",
+      "cls": "worn_frog",
+      "match_r_m": 5.0,
+      "n_valid_journeys": 80,
+      "arms": {
+        "Arm_A1_PCMC2_6ch": {
+          "mean_auc": 0.9506,
+          "top1_hit_rate": 0.575,
+          "uniform_chance_rate": 0.1167,
+          "enrichment_over_chance_pp": 45.83,
+          "p90_vs_flank_median_ratio": 1.245,
+          "median_abs_err_m": 5.0
+        },
+        "Arm_A2_RF_Axle_Ch4": {
+          "mean_auc": 0.7927,
+          "top1_hit_rate": 0.3625,
+          "uniform_chance_rate": 0.1167,
+          "enrichment_over_chance_pp": 24.58,
+          "p90_vs_flank_median_ratio": 1.956,
+          "median_abs_err_m": 5.5
+        },
+        "Arm_B_PCMC_PhysNorm": {
+          "mean_auc": 0.8822,
+          "top1_hit_rate": 0.2875,
+          "uniform_chance_rate": 0.1167,
+          "enrichment_over_chance_pp": 17.08,
+          "p90_vs_flank_median_ratio": 41.37,
+          "median_abs_err_m": 6.0
+        }
+      }
+    },
+    {
+      "loc": "Y596_4325050",
+      "cls": "squat",
+      "match_r_m": 5.0,
+      "n_valid_journeys": 80,
+      "arms": {
+        "Arm_A1_PCMC2_6ch": {
+          "mean_auc": 0.6062,
+          "top1_hit_rate": 0.0,
+          "uniform_chance_rate": 0.1167,
+          "enrichment_over_chance_pp": -11.67,
+          "p90_vs_flank_median_ratio": 1.033,
+          "median_abs_err_m": 18.25
+        },
+        "Arm_A2_RF_Axle_Ch4": {
+          "mean_auc": 0.7211,
+          "top1_hit_rate": 0.05,
+          "uniform_chance_rate": 0.1167,
+          "enrichment_over_chance_pp": -6.67,
+          "p90_vs_flank_median_ratio": 1.207,
+          "median_abs_err_m": 23.5
+        },
+        "Arm_B_PCMC_PhysNorm": {
+          "mean_auc": 0.9107,
+          "top1_hit_rate": 0.8875,
+          "uniform_chance_rate": 0.1167,
+          "enrichment_over_chance_pp": 77.08,
+          "p90_vs_flank_median_ratio": 24.228,
+          "median_abs_err_m": 1.75
+        }
+      }
+    },
+    {
+      "loc": "Y42_235050",
+      "cls": "slab_ballast_transition",
+      "match_r_m": 5.0,
+      "n_valid_journeys": 80,
+      "arms": {
+        "Arm_A1_PCMC2_6ch": {
+          "mean_auc": 0.2245,
+          "top1_hit_rate": 0.0,
+          "uniform_chance_rate": 0.1167,
+          "enrichment_over_chance_pp": -11.67,
+          "p90_vs_flank_median_ratio": 1.003,
+          "median_abs_err_m": 31.0
+        },
+        "Arm_A2_RF_Axle_Ch4": {
+          "mean_auc": 0.4401,
+          "top1_hit_rate": 0.25,
+          "uniform_chance_rate": 0.1167,
+          "enrichment_over_chance_pp": 13.33,
+          "p90_vs_flank_median_ratio": 1.235,
+          "median_abs_err_m": 34.0
+        },
+        "Arm_B_PCMC_PhysNorm": {
+          "mean_auc": 0.4128,
+          "top1_hit_rate": 0.2875,
+          "uniform_chance_rate": 0.1167,
+          "enrichment_over_chance_pp": 17.08,
+          "p90_vs_flank_median_ratio": 1.73,
+          "median_abs_err_m": 31.0
+        }
+      }
+    }
+  ],
+  "y1066_stitched_3joint_corridor": {
+    "n_stitched_journeys": 47,
+    "joint_targets": 3,
+    "k3_tol5m_spacing10m_hits_Arm_A2": 1.532,
+    "k3_tol5m_spacing10m_hits_Arm_B": 1.298,
+    "k3_total_hits_Arm_A2": 72,
+    "k3_total_hits_Arm_B": 61,
+    "k3_total_opps": 141,
+    "approx_uniform_k3_chance_hits": 0.735
+  }
+}

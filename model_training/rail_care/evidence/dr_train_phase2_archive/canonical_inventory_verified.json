@@ -1,0 +1,36 @@
+{
+  "publisher_record": "https://zenodo.org/records/5816232",
+  "archive_bytes": 138788359897,
+  "publisher_md5": "4162d8050b97c3b0a9618676d87e2e6e",
+  "mode": "full archive size and publisher MD5 verified",
+  "http_bytes_read": 0,
+  "vehicles": {
+    "LRV4306": {
+      "accelerometer_files": 30094,
+      "gps_files": 6019,
+      "accelerometer_channels": {
+        "1": 6018,
+        "2": 6019,
+        "3": 6019,
+        "4": 6019,
+        "5": 6019
+      }
+    },
+    "LRV4313": {
+      "accelerometer_files": 11648,
+      "gps_files": 1456,
+      "accelerometer_channels": {
+        "1": 1456,
+        "2": 1456,
+        "3": 1456,
+        "4": 1456,
+        "5": 1456,
+        "6": 1456,
+        "7": 1456,
+        "8": 1456
+      }
+    }
+  },
+  "cross_vehicle_same_accelerometer_name": 0,
+  "cross_vehicle_same_name_size_and_crc": 0
+}

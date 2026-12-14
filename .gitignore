@@ -4,11 +4,14 @@ __pycache__/
 *$py.class
 *.so
 
-# Environments
+# Environments & Node
 .venv/
 env/
 venv/
 ENV/
+node_modules/
+dist/
+.puppeteer_profile*
 
 # Large Raw Dataset Directories (Rail-VIVID raw multimodal data)
 AtoB_*/
@@ -23,8 +26,27 @@ extracted_details.txt
 *.pdf
 data/cached_window_features.csv
 
-# Output logs and checkpoints
+# Large raw sensor array copies and pre-extracted vision features (regenerated via pipeline)
+model_training/artifacts/railvivid_v1/runs/
+model_training/artifacts/railvivid_v1/vision/
+model_training/artifacts/track_ot/**/bags.json
+model_training/artifacts/track_ot_multifold/**/bags.json
+model_training/artifacts/recovery_code_validation_*/
+model_training/artifacts/recovery_preflight_*/
+model_training/artifacts/**/*_trace.json
+*.lock
+*.npy
+*.pt
+*.pth
+
+# Output logs
 outputs/*.pt
 outputs/*.pth
 outputs/*.pkl
+.coverage
+*.egg-info/
+.pytest_cache/
+model_training/research_audit/evidence/*.npz
 
+# PyTorch profiler traces
+*_trace.json

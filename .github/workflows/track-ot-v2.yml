@@ -1,0 +1,34 @@
+name: Track OT V2 synthetic controls
+
+on:
+  push:
+    branches: [research/track-ot-v2, research/track-ot-v2-temporal-repair]
+  pull_request:
+    paths:
+      - 'model_training/rail_care/*v2*'
+      - 'research/track_ot_v2/**'
+      - 'research/track_ot_v2_repair/**'
+      - '.github/workflows/track-ot-v2.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  synthetic-controls:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy pandas scipy scikit-learn
+      - run: python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: python -m unittest discover -s model_training/rail_care -p test_track_ot_v2.py -v
+      - if: hashFiles('model_training/rail_care/test_v2_temporal_repair.py') != ''
+        run: python -m unittest discover -s model_training/rail_care -p test_v2_temporal_repair.py -v
+      - if: hashFiles('research/track_ot_v2/evidence/heldout/heldout.json') != ''
+        run: python research/track_ot_v2/check_evidence.py research/track_ot_v2/evidence
+      - if: hashFiles('research/track_ot_v2_repair/evidence/development/repair_freeze.json') != ''
+        run: python research/track_ot_v2_repair/verify_repair_evidence.py research/track_ot_v2_repair/evidence

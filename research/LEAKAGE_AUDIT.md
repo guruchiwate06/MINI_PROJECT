@@ -1,0 +1,67 @@
+# Leakage audit and test-exposure chronology
+
+The published Rail-VIVID manifests enforce joint run and site separation within each of three folds. Archived metadata establishes separation of window IDs, candidate frame IDs, positive sites and recorded raw-run source digests. The same three test traversals are reused across folds, and the historical test outcomes informed later investigation. The existing corpus supports a guarded retrospective comparison. [Statistical analysis](STATISTICAL_ANALYSIS.md) · [Published spatial provenance](../model_training/rail_care/evidence/spatial_benchmark/protocol.json)
+
+## Rail-VIVID split evidence
+
+The three manifests are linked by fingerprints and SHA-256 to the spatial protocol’s 27 fold/seed/model inputs. The replay verified those manifest hashes and the prepared inventories of sites, frames, runs and reference geometry against their recorded SHA-256 values. The CSVs matched raw checkout bytes. The reference JSON matched after normalizing CRLF to LF. All three splits used nominal camera geometry, with no independent landmark checks recorded. [Audit code](../model_training/rail_care/audit_published_evidence.py) · [Prepared inventory](../model_training/artifacts/railvivid_v1/READY.json) · [Spatial protocol](../model_training/rail_care/evidence/spatial_benchmark/protocol.json)
+
+| Fold | Part | Traversals | Paired windows | Positive / negative / buffered windows | Distinct candidate frame IDs | Positive sites |
+| --- | --- | ---: | ---: | --- | ---: | --- |
+| 1 | Train | 13 | 7,897 | 454 / 6,518 / 925 | 33,033 | 5–9 |
+| 1 | Validation | 3 | 127 | 20 / 65 / 42 | 353 | 4 |
+| 1 | Test | 3 | 680 | 57 / 510 / 113 | 1,981 | 1–3 |
+| 2 | Train | 13 | 5,402 | 454 / 4,032 / 916 | 19,476 | 1–3, 8–9 |
+| 2 | Validation | 3 | 465 | 21 / 404 / 40 | 1,914 | 7 |
+| 2 | Test | 3 | 800 | 56 / 631 / 113 | 2,816 | 4–6 |
+| 3 | Train | 13 | 4,894 | 449 / 3,544 / 901 | 19,569 | 1–5 |
+| 3 | Validation | 3 | 493 | 22 / 430 / 41 | 2,428 | 6 |
+| 3 | Test | 3 | 949 | 59 / 769 / 121 | 3,175 | 7–9 |
+
+The buffered rows have label −1 and are excluded from supervised class counts. Multiple windows may legitimately refer to a frame within the same partition. These are manifest counts and measure candidate availability. [Fold 1 metadata](../model_training/artifacts/railvivid_v1/splits/c66b7fbb67e3fe83bdcf/READY.json) · [Fold 2 metadata](../model_training/artifacts/railvivid_v1/splits/e65a6d0218225393649e/READY.json) · [Fold 3 metadata](../model_training/artifacts/railvivid_v1/splits/0753246cb9b162e1b58e/READY.json)
+
+| Threat | Evidence and status |
+| --- | --- |
+| Temporal overlap and run duplication | **Metadata check passed.** Within each fold there is zero overlap between pairs of partitions in traversal IDs or inventory-recorded source digests. Same-run sample ranges therefore cannot cross partitions. Archived sample embargo is zero, and this audit does not independently hash the raw waveforms or detect partial duplicate recordings. |
+| Spatial support and site reuse | **Metadata check passed within folds.** Reconstructed site-sector boundaries from the held-out assignment and inventoried site positions. Every archived raw support interval and nominal ±30 m camera envelope stays on its assigned side of between-partition boundaries. No extra spatial guard distance was configured. Positive site IDs are disjoint within each fold. |
+| Across-fold dependence | **Present by construction.** The same three test traversals occur in all folds, with zero shared test window IDs, image IDs or positive target IDs between folds. Each fold’s test sectors contain two or three sites used as training positives in other folds on different traversal IDs. Some site IDs also recur in other folds’ validation partitions. Treat the results as comparisons across sectors of one corridor with shared traversals. |
+| Frame identity and near duplication | **ID check passed, content review pending.** Every assigned frame ID exists in the published frame inventory, maps to the correct traversal and has archived offset consistent with nominal chainage. Frame IDs are disjoint between partitions. The vision cache loader checks exact image hashes across partitions when the cache is available. This audit does not reproduce image SHA checks, near-duplicate retrieval or inspection of camera content. |
+| Physical camera alignment | **Unverified.** The envelope encodes an assumed 15 m alignment uncertainty and 15 m footprint. Time matching, nominal offsets and guard compliance do not validate correspondence to independent landmarks or provide calibrated localization uncertainty. |
+| Survey target markers and visual shortcuts | **Open.** The existing lower-frame crop does not establish marker removal. Archived feasibility evidence found survey markings inside the crop and low sensitivity from the tested color heuristic. Independent annotation and masking quality checks are needed before claiming invariant visual performance. |
+| Scaler, calibration and sequence scope | **Code path reviewed.** Standard preparation uses a training traversal for the reference and computes the normalization from training samples only. RF fits training-side vibration statistics, and calibration is a validation operation. TRACK-OT sequence context stays within the same run and partition and recurrence partners are training-only. These are code-path checks. No checkpoints were refitted or cache payloads re-opened in this audit. |
+| Location and site-map knowledge | **Part of the retrospective protocol.** Site centers define spatial sectors and the point-match labels. The reference geometry comes from a training traversal. Chainage enters the inspection aggregation and certain multimodal operations as positional context. Independent evaluation requires route support and scoring rules determined before revealing new surveyed target identities. |
+| Repeated-pass common coverage | **Retrospective.** Common route support is determined from available held-out traversals. This is acceptable for a fixed-pass paired replay. A prospective acquisition decision must set the eligible corridor support independently of future passes and keep stopping and cost accounting fixed. |
+| Test exposure during project development | **Documented.** Early archived test results predate the fixed-referral and local-score studies. Calibration sources within a run cannot undo this aggregate selection exposure. See the chronology below. |
+
+[Split guard construction](../model_training/railvivid/splits.py) · [Normalization](../model_training/railvivid/dataset.py) · [Validation and exact image-content guard](../model_training/railvivid/training.py) · [RF training](../model_training/railvivid/baselines.py) · [TRACK-OT sequence restrictions](../model_training/track_ot/data.py) · [TRACK-OT calibration](../model_training/track_ot/runner.py) · [Visual masking feasibility](../model_training/followup/RTX5070_FOLLOWUP_STATUS.md)
+
+## Test-exposure chronology
+
+Git dates establish when an artifact or protocol appears in repository history. They do not exclude earlier inspection on a workstation. A later freeze constrains subsequent analyses and retains the historical exposure.
+
+| Date | Repository evidence | Consequence |
+| --- | --- | --- |
+| 2026-11-02 | 45-task evaluation and threshold provenance were archived. The combined split metadata records prior test-score inspection. [Benchmark commit](https://github.com/guruchiwate06/MINI_PROJECT/commit/338f1ad) · [Threshold audit](https://github.com/guruchiwate06/MINI_PROJECT/commit/c3dd22d) | Test outcomes were available during the original development campaign. |
+| 2026-11-03 | Guarded TRACK-OT recovery was archived. [Recovery commit](https://github.com/guruchiwate06/MINI_PROJECT/commit/f9165ab) | The architecture and evaluation developed in the already inspected corpus. |
+| 2026-11-20 | The matched site-exposure analysis was archived. [Site-exposure commit](https://github.com/guruchiwate06/MINI_PROJECT/commit/cbd4e6a) | Additional held-out site outcomes were available. |
+| 2026-12-07 | Fixed-referral and bounded robustness outcomes, the raw camera comparison, and a purged DR-Train comparison were archived. [Fixed-referral commit](https://github.com/guruchiwate06/MINI_PROJECT/commit/7e8b742) · [Camera commit](https://github.com/guruchiwate06/MINI_PROJECT/commit/1b2bb9e) · [DR-Train protocol commit](https://github.com/guruchiwate06/MINI_PROJECT/commit/beb9c88) | Early workload and visual outcomes were already known before the later unified replay. The DR-Train comparison belongs to the older feature cohort. |
+| 2026-12-08 | Expanded fixed-pass evidence, 25-arm replay, RAIL-CARE pilot and matched reliability controls were committed. The spatial protocol was then frozen and its sensitivity results published. [Fixed-pass commit](https://github.com/guruchiwate06/MINI_PROJECT/commit/58acf8c) · [25-arm archive](https://github.com/guruchiwate06/MINI_PROJECT/commit/20c58f2) · [Pilot protocol](https://github.com/guruchiwate06/MINI_PROJECT/commit/34e7af8) · [Reliability results](https://github.com/guruchiwate06/MINI_PROJECT/commit/37577ab) · [Spatial freeze](https://github.com/guruchiwate06/MINI_PROJECT/commit/9bdc74a) · [Spatial replay](https://github.com/guruchiwate06/MINI_PROJECT/commit/0d65fa9) | The matched controls exposed the 42/81 locally adjusted result before the spatial sensitivity study. The new grid settings were frozen for an already examined corridor. |
+| 2026-12-09 | Matched spatial referral and physical baseline replays were specified. [Replay specification](https://github.com/guruchiwate06/MINI_PROJECT/commit/49c615d) · [Frozen-artifact path correction](https://github.com/guruchiwate06/MINI_PROJECT/commit/7515dc5) | New methods and competitors can strengthen retrospective comparisons on this corridor. A separate blinded acquisition is needed to confirm a method choice. |
+
+## DR-Train duplicates, split scope and label provenance
+
+The 5070 reconstruction matched 1,998 cross-folder copies to the other canonical vehicle by member name, uncompressed length and ZIP CRC32. The whole publisher archive checksum remained pending at the recorded Dec 9 snapshot, with 7,138,648,580 of 138,788,359,897 bytes present. This is a local organizing or copy discrepancy supported by the publisher directory. The aggregate date-bin and full numeric QC evidence each link back to the same reconstruction, including matching manifest SHA references for numeric QC. [Reconstruction](../model_training/rail_care/evidence/dr_train_reconstruction.json) · [Archive checksum status](../model_training/rail_care/evidence/dr_train_archive_checksum_status.json)
+
+| Reference date range | Duplicate traversals | Layout-backed regions | Region 4 excluded | Provenance candidates | Review |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Frozen training through 2015-05-01 | 0 | 0 | 0 | 0 | 0 |
+| Gap 2015-05-02 to 2015-07-31 | 47 | 43 | 4 | 44 | 3 |
+| Held-out dates from 2015-08-01 | 207 | 206 | 1 | 206 | 1 |
+
+The audited duplicate traversals date from 2015-06-18 through 2016-05-19. Layout coverage and candidate counts are separate marginals. The date bins establish zero identified cross-folder duplicates for the frozen early training dates, and many are present on later evaluation dates. A duplicate-containing training comparison at the same frozen cutoff is degenerate for this identified duplicate class. Test reweighting remains a credible issue for older cohorts, and random row splitting can separate copies. A clean baseline requires canonical deduplicated identities before grouping, route/vehicle/layout validation and locked test membership. [Date bins](../model_training/rail_care/evidence/dr_train_duplicate_date_bins.json) · [Archived cross-vehicle audit](../model_training/rail_care/evidence/dr_train_cross_vehicle_provenance.md)
+
+Numeric QC covered all 1,380 local candidates. It passed for 696 LRV4306 and 638 LRV4313 traversals and flagged 46 LRV4313 traversals for waveform decoding or integrity review. The maintenance crosswalk remains unvalidated. Region 4 lacks layout-backed eligibility. Any external maintenance forecast must define its region/time outcome and preserve the forecast-time boundary for feature construction, records availability and splits. Those outcomes differ in scale from surveyed point-feature recovery. The archive can support a measured forecast task after the crosswalk and eligible rows are locked. [Full numeric QC](../model_training/rail_care/evidence/dr_train_validate_manifest.json) · [External benchmark protocol](INSPECTION_BENCHMARK_PROTOCOL.md#dr-train-manifest-and-matched-benchmark)
+
+## Eligibility for confirmatory claims
+
+A new multimodal corridor, independently surveyed targets and landmark-based alignment checks remain necessary for external confirmation. Before accessing outcomes, freeze the detector and comparator hashes, alignment procedure, sensitivity settings, inspection budget and support, target definition, match tolerance and evaluation analysis. Keep site identities and dates, raw serial identities and image hashes in the restricted inventory during the audit. Verify no test-derived normalization, calibration, baseline selection or endpoint changes via code and run provenance. [Existing preregistration](PREREGISTRATION.md) · [Study planning](STATISTICAL_ANALYSIS.md#interpretation-and-independent-validation)

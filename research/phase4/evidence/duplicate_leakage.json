@@ -1,0 +1,126 @@
+{
+  "chronological_sensitivity": {
+    "pairs_crossing_uncontrolled_chronological_boundary": 0,
+    "rank_sensitivity_on_identical_clean_test": {
+      "isolation_forest": {
+        "median_absolute_training_percentile_change": 0.02772371537773788,
+        "spearman": 0.9692465700697932,
+        "top_decile_soft_overlap": 0.9375
+      },
+      "pca_reconstruction": {
+        "median_absolute_training_percentile_change": 0.0025896812185672857,
+        "spearman": 0.9993058248536897,
+        "top_decile_soft_overlap": 0.9895833333333334
+      },
+      "robust_amplitude": {
+        "median_absolute_training_percentile_change": 0.011155158128645315,
+        "spearman": 0.9999577668801831,
+        "top_decile_soft_overlap": 1.0
+      },
+      "robust_spectral": {
+        "median_absolute_training_percentile_change": 0.025714586840008824,
+        "spearman": 0.9998831481679992,
+        "top_decile_soft_overlap": 1.0
+      },
+      "shrinkage_mahalanobis": {
+        "median_absolute_training_percentile_change": 0.0013107825593295375,
+        "spearman": 0.9998873508784593,
+        "top_decile_soft_overlap": 0.9895833333333334
+      }
+    },
+    "test_clean": 956,
+    "test_dates": 11,
+    "train_clean": 3941,
+    "train_with_duplicates": 4011
+  },
+  "numpy": "2.4.6",
+  "partition_crossing": {
+    "acquisition_and_decoded_component": {
+      "cross_partition_pairs_mean": 0.0,
+      "cross_partition_pairs_min_max": [
+        0,
+        0
+      ],
+      "cross_partition_pairs_p05_p50_p95": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "duplicate_pairs_in_population": 35,
+      "eligible_traversals": 6240,
+      "groups": 688,
+      "test_share_mean": 0.20052339743589745
+    },
+    "calendar_date": {
+      "cross_partition_pairs_mean": 11.22,
+      "cross_partition_pairs_min_max": [
+        0,
+        34
+      ],
+      "cross_partition_pairs_p05_p50_p95": [
+        0.0,
+        0.0,
+        34.0
+      ],
+      "duplicate_pairs_in_population": 35,
+      "eligible_traversals": 6240,
+      "groups": 64,
+      "test_share_mean": 0.2038605769230769
+    },
+    "exclude_implicated": {
+      "cross_partition_pairs_mean": 0.0,
+      "cross_partition_pairs_min_max": [
+        0,
+        0
+      ],
+      "cross_partition_pairs_p05_p50_p95": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "duplicate_pairs_in_population": 0,
+      "eligible_traversals": 6170,
+      "groups": 684,
+      "test_share_mean": 0.2007708265802269
+    },
+    "random_traversal": {
+      "cross_partition_pairs_mean": 11.19,
+      "cross_partition_pairs_min_max": [
+        4,
+        21
+      ],
+      "cross_partition_pairs_p05_p50_p95": [
+        7.0,
+        11.0,
+        16.0
+      ],
+      "duplicate_pairs_in_population": 35,
+      "eligible_traversals": 6240,
+      "groups": 6240,
+      "test_share_mean": 0.2
+    },
+    "vehicle_date_sequence_pair": {
+      "cross_partition_pairs_mean": 11.078,
+      "cross_partition_pairs_min_max": [
+        0,
+        34
+      ],
+      "cross_partition_pairs_p05_p50_p95": [
+        0.0,
+        11.0,
+        23.0
+      ],
+      "duplicate_pairs_in_population": 35,
+      "eligible_traversals": 6240,
+      "groups": 692,
+      "test_share_mean": 0.19935160256410256
+    }
+  },
+  "partition_draws": 500,
+  "phase3_feature_aggregate_sha256": "8e0cb24d19fd3bf93d21c086f59318515f0cde215188dd8d93fc6ca4d93adc6a",
+  "scope": "Duplicate exposure and descriptive rank stability without supervised labels.",
+  "script_sha256": "e9041c40dfc4df9ea91e761b5641cfb2960b6a74a31354856c5789c2d1aae8a9",
+  "seed": 9143,
+  "source_phase3_commit": "4be03cf83b626b8adde3e40354f49c0e1fd1948c",
+  "wall_seconds": 2.8633609999997134
+}

@@ -1,0 +1,15 @@
+{
+  "elapsed_seconds": 87.1542,
+  "frozen_winner": "CPRR-3f_res25_hgb_morph_det",
+  "peak_process_rss_mib": 0.0,
+  "gpu_telemetry": {
+    "gpu_name": "NVIDIA GeForce RTX 5070 Laptop GPU",
+    "vram_used_mib": 168,
+    "vram_free_mib": 7724,
+    "vram_total_mib": 8151,
+    "gpu_util_pct": 0,
+    "gpu_temp_c": 33
+  },
+  "test_exposure_count": 1,
+  "frozen_model_config_sha256": "1d188bc6c63cf64c180233295632dbf864aad4ba546abd3cf2cf6b84d6b728a8"
+}

@@ -1,0 +1,198 @@
+{
+  "publisher_record": "https://zenodo.org/records/5816232",
+  "archive_bytes": 138788359897,
+  "publisher_md5": "4162d8050b97c3b0a9618676d87e2e6e",
+  "prior_verified_inventory_sha256": "ea4df3b5ec543181be4aa82ceba127a3ee67cbaf9236af00742f17ac31da6319",
+  "local_manifest_sha256": "d0eee890b4b88711bedbbf2f51b15ea57551fe5ba0b019a85aabe706f83b176a",
+  "source_script_sha256": "266f2b7e4f7e0acddfd4ef02e6c091fac5d76a24833a56f8f4ca8130f5d99ef7",
+  "identity": "Vehicle, date, two published sequence fields, region and direction. File serial excluded.",
+  "scope": "Central-directory membership only. No numeric validation, physical alignment or labels inferred.",
+  "overall": {
+    "passes": 6873,
+    "eligible_archive_membership": 6318,
+    "blockers": {
+      "ambiguous_channel": 554,
+      "ambiguous_gps": 554,
+      "missing_channel": 1
+    }
+  },
+  "vehicles": {
+    "LRV4306": {
+      "passes": 5474,
+      "eligible_archive_membership": 4976,
+      "blockers": {
+        "ambiguous_channel": 497,
+        "ambiguous_gps": 497,
+        "missing_channel": 1
+      }
+    },
+    "LRV4313": {
+      "passes": 1399,
+      "eligible_archive_membership": 1342,
+      "blockers": {
+        "ambiguous_channel": 57,
+        "ambiguous_gps": 57
+      }
+    }
+  },
+  "regions": [
+    {
+      "vehicle": "LRV4306",
+      "region": 1,
+      "passes": 534,
+      "eligible_archive_membership": 481,
+      "blockers": {
+        "ambiguous_channel": 52,
+        "ambiguous_gps": 52,
+        "missing_channel": 1
+      }
+    },
+    {
+      "vehicle": "LRV4306",
+      "region": 2,
+      "passes": 1027,
+      "eligible_archive_membership": 921,
+      "blockers": {
+        "ambiguous_channel": 106,
+        "ambiguous_gps": 106
+      }
+    },
+    {
+      "vehicle": "LRV4306",
+      "region": 3,
+      "passes": 1025,
+      "eligible_archive_membership": 918,
+      "blockers": {
+        "ambiguous_channel": 107,
+        "ambiguous_gps": 107
+      }
+    },
+    {
+      "vehicle": "LRV4306",
+      "region": 4,
+      "passes": 553,
+      "eligible_archive_membership": 526,
+      "blockers": {
+        "ambiguous_channel": 27,
+        "ambiguous_gps": 27
+      }
+    },
+    {
+      "vehicle": "LRV4306",
+      "region": 5,
+      "passes": 583,
+      "eligible_archive_membership": 537,
+      "blockers": {
+        "ambiguous_channel": 46,
+        "ambiguous_gps": 46
+      }
+    },
+    {
+      "vehicle": "LRV4306",
+      "region": 6,
+      "passes": 773,
+      "eligible_archive_membership": 689,
+      "blockers": {
+        "ambiguous_channel": 84,
+        "ambiguous_gps": 84
+      }
+    },
+    {
+      "vehicle": "LRV4306",
+      "region": 7,
+      "passes": 622,
+      "eligible_archive_membership": 552,
+      "blockers": {
+        "ambiguous_channel": 70,
+        "ambiguous_gps": 70
+      }
+    },
+    {
+      "vehicle": "LRV4306",
+      "region": 8,
+      "passes": 357,
+      "eligible_archive_membership": 352,
+      "blockers": {
+        "ambiguous_channel": 5,
+        "ambiguous_gps": 5
+      }
+    },
+    {
+      "vehicle": "LRV4313",
+      "region": 1,
+      "passes": 127,
+      "eligible_archive_membership": 122,
+      "blockers": {
+        "ambiguous_channel": 5,
+        "ambiguous_gps": 5
+      }
+    },
+    {
+      "vehicle": "LRV4313",
+      "region": 2,
+      "passes": 262,
+      "eligible_archive_membership": 250,
+      "blockers": {
+        "ambiguous_channel": 12,
+        "ambiguous_gps": 12
+      }
+    },
+    {
+      "vehicle": "LRV4313",
+      "region": 3,
+      "passes": 254,
+      "eligible_archive_membership": 242,
+      "blockers": {
+        "ambiguous_channel": 12,
+        "ambiguous_gps": 12
+      }
+    },
+    {
+      "vehicle": "LRV4313",
+      "region": 4,
+      "passes": 67,
+      "eligible_archive_membership": 67,
+      "blockers": {}
+    },
+    {
+      "vehicle": "LRV4313",
+      "region": 5,
+      "passes": 190,
+      "eligible_archive_membership": 182,
+      "blockers": {
+        "ambiguous_channel": 8,
+        "ambiguous_gps": 8
+      }
+    },
+    {
+      "vehicle": "LRV4313",
+      "region": 6,
+      "passes": 216,
+      "eligible_archive_membership": 206,
+      "blockers": {
+        "ambiguous_channel": 10,
+        "ambiguous_gps": 10
+      }
+    },
+    {
+      "vehicle": "LRV4313",
+      "region": 7,
+      "passes": 159,
+      "eligible_archive_membership": 153,
+      "blockers": {
+        "ambiguous_channel": 6,
+        "ambiguous_gps": 6
+      }
+    },
+    {
+      "vehicle": "LRV4313",
+      "region": 8,
+      "passes": 124,
+      "eligible_archive_membership": 120,
+      "blockers": {
+        "ambiguous_channel": 4,
+        "ambiguous_gps": 4
+      }
+    }
+  ]
+}

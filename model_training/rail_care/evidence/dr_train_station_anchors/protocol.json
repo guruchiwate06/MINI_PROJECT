@@ -1,0 +1,40 @@
+{
+  "catalog": "https://data.wprdc.org/en/dataset/gtfs-archive",
+  "period_calendar": "https://data.wprdc.org/datastore/dump/3f789a37-d02b-4f2e-9212-3b824fb06678",
+  "official_feeds": {
+    "1311": {
+      "official_url": "https://data.wprdc.org/dataset/d0175115-c16b-48a0-b2cc-ca967b23bd40/resource/74a9c1be-8ee3-4099-b706-f1a497222b9e/download/gtfs_1311_20131024_hastusclever.zip",
+      "file_sha256": "9c27f2ddf0139d58ba215da6f357356694fec65cd677e365b2de63851cde39a4",
+      "bytes": 6393406,
+      "period": [
+        "2013-11-24",
+        "2014-03-16"
+      ]
+    },
+    "1506": {
+      "official_url": "https://data.wprdc.org/dataset/d0175115-c16b-48a0-b2cc-ca967b23bd40/resource/d95ab8cd-0509-419d-97cb-f43b62fb7e03/download/gtfs_1506_20150518_hastusclever.zip",
+      "file_sha256": "c8f66cdfbedbf2edf892cdd31434da54e4b468c86f195dda4cccb3d64b7ef8a8",
+      "bytes": 6169832,
+      "period": [
+        "2015-06-14",
+        "2015-09-06"
+      ]
+    },
+    "1603": {
+      "official_url": "https://data.wprdc.org/dataset/d0175115-c16b-48a0-b2cc-ca967b23bd40/resource/14fa6900-9c53-44cd-b545-f9b304c4bde5/download/gtfs_1603_20160329_hastusclever.zip",
+      "file_sha256": "3d3e8815ba855890cce3218962fbf7d8ea7cb2c847cc176d24bd2d72f4319a42",
+      "bytes": 6305958,
+      "period": [
+        "2016-03-27",
+        "2016-06-19"
+      ]
+    }
+  },
+  "threshold_scope": "Named station and active scheduled light-rail service",
+  "inputs": "Exact platform stop codes, rail routes, trips, stop times and date calendars.",
+  "limit": "Schedule confirmation only. Track-specific maintenance intervals, region assignments and labels remain outside this audit.",
+  "source_sha256": "7342f397e87a9f324a4d4b42bea3350a36fde8798e00342b2a20d0d70f2e4223",
+  "outputs": {
+    "dated_station_anchors.csv": "99cedb2b08dcd004299dc1a7f3c74c7934ab34fc9f46739f87c916d94fe3e6d1"
+  }
+}

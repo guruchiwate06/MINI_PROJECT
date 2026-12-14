@@ -1,0 +1,68 @@
+{
+  "protocol_version": "ONBOARDEU_TIER_B_FROZEN_V1",
+  "script_sha256": "02ca14e60ef4dd46aa6799cf3599d451be7ed408a7bd574d8384c18dd4aaafea",
+  "frozen_pkl": "indep_val_frozen_models.pkl",
+  "frozen_pkl_sha256": "d834a4600273f9f10a010477604c2439ddcb65e9a5c76259fa3c965e1fa98e40",
+  "n_arm_a1_models": 45,
+  "n_arm_a2_models": 9,
+  "ch4_dev_auc_mean": 0.6567,
+  "dev_stats": [
+    {
+      "fold": 1,
+      "seed": 42,
+      "dev_ch4_window_auc": 0.7031
+    },
+    {
+      "fold": 1,
+      "seed": 43,
+      "dev_ch4_window_auc": 0.6769
+    },
+    {
+      "fold": 1,
+      "seed": 44,
+      "dev_ch4_window_auc": 0.7031
+    },
+    {
+      "fold": 2,
+      "seed": 42,
+      "dev_ch4_window_auc": 0.7435
+    },
+    {
+      "fold": 2,
+      "seed": 43,
+      "dev_ch4_window_auc": 0.7221
+    },
+    {
+      "fold": 2,
+      "seed": 44,
+      "dev_ch4_window_auc": 0.731
+    },
+    {
+      "fold": 3,
+      "seed": 42,
+      "dev_ch4_window_auc": 0.5373
+    },
+    {
+      "fold": 3,
+      "seed": 43,
+      "dev_ch4_window_auc": 0.5449
+    },
+    {
+      "fold": 3,
+      "seed": 44,
+      "dev_ch4_window_auc": 0.548
+    }
+  ],
+  "preprocessing": {
+    "downsample": "resample_poly(1, 2) 4000->2000 Hz",
+    "lpf": "4th-order Butterworth 500 Hz zero-phase sosfiltfilt",
+    "unit_scale": "1 / 9.80665 (m/s^2 -> g)",
+    "dc_removal": "per-window mean subtraction",
+    "win_len": 1000,
+    "step_m": 0.5,
+    "speed_min_mps": 1.5,
+    "edge_guard_m": 5.0,
+    "smooth_radius_m": 2.5,
+    "nms_min_dist_m": 10.0
+  }
+}

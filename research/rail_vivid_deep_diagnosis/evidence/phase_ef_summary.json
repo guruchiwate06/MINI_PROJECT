@@ -1,0 +1,8 @@
+{
+  "elapsed_seconds": 100.9964,
+  "paired_summary_rows": 36,
+  "redundancy_rows": 6,
+  "fusion_dev_rows": 72,
+  "oracle_rows": 9,
+  "policy_dev_rows": 28
+}

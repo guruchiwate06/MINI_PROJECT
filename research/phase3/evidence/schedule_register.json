@@ -1,0 +1,27 @@
+{
+  "distinct_schedule_records": 180,
+  "eligible_completed_work_rows": 0,
+  "eligible_negative_windows": 0,
+  "external_document_disposition": "One corroborated Beechview project with no verified measurement join.",
+  "nonexclusive_additional_blockers": {
+    "call_ahead": 2,
+    "incomplete_clock_fields": 5,
+    "missing_track": 2,
+    "multiple_tracks_same_date_and_location": 4,
+    "nonspecific_or_out_of_scope": 10,
+    "possible_region4_without_layout": 26,
+    "postponed": 1,
+    "review_calendar_dates": 2,
+    "tentative": 2,
+    "track_text_disagrees": 1
+  },
+  "raw_rows": 298,
+  "scope": "Distinct scheduled records. Additional blockers may overlap. No outcomes inferred.",
+  "source_member": "track_maintenance_logs/track_logs.csv",
+  "source_phase2_commit": "b64f0de7080cd267a5e036ad8dd28330a365a0e1",
+  "source_sha256": "78456483bc01e1ae4301acb04c6639fae6a893221015a84d0efd2899df42eb75",
+  "status_counts": {
+    "ambiguous": 47,
+    "unverifiable": 133
+  }
+}

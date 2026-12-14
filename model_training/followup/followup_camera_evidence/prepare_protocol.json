@@ -1,0 +1,15 @@
+{
+  "dataset_revision": "5fbbc49ca795296c7fb3fd6ee55a3cae2bb01410",
+  "weights": "torchvision ResNet18_Weights.IMAGENET1K_V1",
+  "weights_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  "image_source": "local media with recorded per-frame hashes",
+  "inference_device": "cuda",
+  "selection": "Greedy set cover on each published nominal candidate bag, then closest selected candidate by absolute nominal offset",
+  "crop": "normalized x=[0.18, 0.92], y=[0.48, 1.0]; fixed geometry, not an annotated rail mask",
+  "images": 6959,
+  "sha256": {
+    "frame_assignments.csv": "839eb473bf5c28f79e05736e7c5ebfe796175c21ec966ccbf68ed8af9563fc23",
+    "image_hashes.csv": "b491dbc5e42d8a2fc9293598d4e0e05feb5b9cdddd9caa691e73a8e4ea1bc8b3",
+    "embeddings.npz": "7fb0f7d1df7f1a7a8c19b7e900163d14ed90d6d8a3554ef653aeeb4b55e0d744"
+  }
+}

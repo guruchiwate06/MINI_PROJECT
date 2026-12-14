@@ -1,0 +1,16 @@
+{
+  "elapsed_seconds": 332.494,
+  "gpu_telemetry": {
+    "gpu_name": "NVIDIA GeForce RTX 5070 Laptop GPU",
+    "vram_used_mib": 515,
+    "vram_free_mib": 7377,
+    "vram_total_mib": 8151,
+    "gpu_util_pct": 0,
+    "gpu_temp_c": 54
+  },
+  "feature_stability_rows": 84,
+  "ablation_rows": 9,
+  "classical_rows": 7,
+  "weak_label_rows": 6,
+  "loso_rows": 4
+}

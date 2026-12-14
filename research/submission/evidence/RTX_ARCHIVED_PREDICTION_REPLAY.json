@@ -1,0 +1,52 @@
+{
+  "source_commit": "5ae6e45346c4b93ed34f8560e25f1c6d367dade0",
+  "host": "RTX 5070 laptop; CPU replay; isolated detached clean checkout",
+  "runner": "python model_training/rail_care/run_spatial_benchmark.py --artifacts <archived_artifacts_dir> --output <private_output_dir>",
+  "environment": {
+    "python": "3.11.17",
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "scipy": "1.17.1",
+    "OMP_NUM_THREADS": 1,
+    "OPENBLAS_NUM_THREADS": 1,
+    "MKL_NUM_THREADS": 1
+  },
+  "elapsed_seconds": 68.236,
+  "stop_cap_seconds": 120,
+  "exit_code": 0,
+  "prediction_pairs": 27,
+  "checks": [
+    {
+      "path": "summary.csv",
+      "rows": 192,
+      "columns": 10,
+      "bytes": 8196,
+      "sha256": "08ff221257b892b50608cf53abd3befd8cf48269979475a0e00ac15a835731df",
+      "mismatches": 0
+    },
+    {
+      "path": "by_site.csv",
+      "rows": 1728,
+      "columns": 8,
+      "bytes": 55219,
+      "sha256": "baff849b7f67bf0f4f202147b0399330fa5cee2c892c93d9d8cafb4ad880532c",
+      "mismatches": 0
+    },
+    {
+      "path": "speed_direction.csv",
+      "rows": 24,
+      "columns": 9,
+      "bytes": 1060,
+      "sha256": "4d7a9d28c575d429295fddc4bb93761abf82766f70175ecf91f29a2612031c50",
+      "mismatches": 0
+    }
+  ],
+  "protocol": {
+    "historical_sha256_crlf": "d3d45bd966d7544f00d80b4fc217e13544df1774cdbe6609c4cac208ec1fe7e4",
+    "replay_sha256_lf": "bb187ffae164646b441825725709b1f44dc0a79668e2585fefe187d5362cc6e2",
+    "changed_key": "runner_sha256",
+    "runner_sha256_lf": "93c7de7c439adcb5e9664085dc28cd8dde036cc3f061a35fc571967279c7e580",
+    "runner_sha256_crlf": "e5a4344276a0a1d656e1c23bf7201201f0e9d387d9502aedfac986eddc40c478",
+    "interpretation": "Historical runner fingerprint matches Git LF bytes. Replay runner fingerprint matches the same script checked out with CRLF."
+  }
+}

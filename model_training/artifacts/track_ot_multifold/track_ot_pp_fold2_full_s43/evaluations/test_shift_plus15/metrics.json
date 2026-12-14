@@ -1,0 +1,84 @@
+{
+  "observations": 687,
+  "ignored_ambiguous": 113,
+  "positive": 56,
+  "prevalence": 0.08151382823871907,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": 0.0,
+  "roc_auc": 0.7353407290015848,
+  "average_precision": 0.22552999816609004,
+  "threshold": 0.6012372391422595,
+  "confusion_matrix": [
+    [
+      631,
+      0
+    ],
+    [
+      56,
+      0
+    ]
+  ],
+  "brier": 0.24296237095992884,
+  "negative_log_likelihood": 0.6790456898622093,
+  "ece": 0.41459002983797405,
+  "reliability_bins": [
+    {
+      "bin": 3,
+      "count": 3,
+      "mean_probability": 0.38952231445623603,
+      "positive_fraction": 0.0
+    },
+    {
+      "bin": 4,
+      "count": 386,
+      "mean_probability": 0.4603154109207319,
+      "positive_fraction": 0.04404145077720207
+    },
+    {
+      "bin": 5,
+      "count": 298,
+      "mean_probability": 0.5435336742950232,
+      "positive_fraction": 0.13087248322147652
+    }
+  ],
+  "aurc_classification_error": 0.11166928859491328,
+  "events": {
+    "true_positive_events": 0,
+    "false_positive_events": 0,
+    "false_negative_events": 9,
+    "covered_site_traversals": 9,
+    "evaluated_distance_km": 1.5510805166310173,
+    "event_recall": 0.0,
+    "event_precision": 0.0,
+    "false_alarms_per_km": 0.0,
+    "localization_mae_m": null,
+    "localization_p95_m": null,
+    "target_semantics": "nominal documented site proximity, not independently adjudicated frame defects"
+  },
+  "ap_interval": {
+    "lower": 0.11241834067031597,
+    "upper": 0.6051305437977108,
+    "valid_draws": 1000,
+    "run_clusters": 3,
+    "spatial_clusters": 3,
+    "method": "two-way pigeonhole resampling; small-cluster exploratory interval, not independent-defect certainty"
+  },
+  "selective": {
+    "coverage": 1.0,
+    "accepted": 687,
+    "error": 0.08151382823871907,
+    "rule_source": "frozen validation calibration; abstained windows remain in primary event/FA metrics"
+  },
+  "inference": {
+    "seconds_including_loader": 8.740276900003664,
+    "windows": 800,
+    "windows_per_second": 91.53028092275481,
+    "device": "cuda",
+    "peak_cuda_allocated_bytes": 65598976
+  },
+  "physical_alignment_validated": false,
+  "stress": {
+    "alignment_prior_shift_m": 15
+  }
+}

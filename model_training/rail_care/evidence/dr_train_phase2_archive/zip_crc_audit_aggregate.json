@@ -1,0 +1,32 @@
+{
+  "archive_bytes": 138788359897,
+  "expected_md5": "4162d8050b97c3b0a9618676d87e2e6e",
+  "observed_md5": "18e6642d2e30e8d73406a409e105a65e",
+  "md5_match": false,
+  "elapsed_s": 1577.61,
+  "total_members": 49242,
+  "checked_ok": 49241,
+  "failed_count": 1,
+  "failure_types": {
+    "crc32_mismatch": 1
+  },
+  "failed_by_folder": {
+    "LRV4313/accelerometer_data": 1
+  },
+  "coalesced_bad_member_spans": [
+    {
+      "start": 89438264088,
+      "end": 89450048568,
+      "member_count": 1,
+      "span_bytes": 11784480
+    }
+  ],
+  "first_failed_offset_range": {
+    "header_offset": 89438264088,
+    "error": "crc32_mismatch"
+  },
+  "last_failed_offset_range": {
+    "header_offset": 89438264088,
+    "error": "crc32_mismatch"
+  }
+}

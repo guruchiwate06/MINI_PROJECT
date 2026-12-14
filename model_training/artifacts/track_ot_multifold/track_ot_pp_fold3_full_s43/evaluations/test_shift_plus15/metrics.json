@@ -1,0 +1,126 @@
+{
+  "observations": 828,
+  "ignored_ambiguous": 121,
+  "positive": 59,
+  "prevalence": 0.07125603864734299,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": 0.0,
+  "roc_auc": 0.6155914570981464,
+  "average_precision": 0.20585765945836157,
+  "threshold": 1.0000000000000002,
+  "confusion_matrix": [
+    [
+      769,
+      0
+    ],
+    [
+      59,
+      0
+    ]
+  ],
+  "brier": 0.2501284252833351,
+  "negative_log_likelihood": 0.7041948710633209,
+  "ece": 0.31689518410880035,
+  "reliability_bins": [
+    {
+      "bin": 0,
+      "count": 260,
+      "mean_probability": 0.07770081944101745,
+      "positive_fraction": 0.06153846153846154
+    },
+    {
+      "bin": 1,
+      "count": 152,
+      "mean_probability": 0.12165033121309356,
+      "positive_fraction": 0.03289473684210526
+    },
+    {
+      "bin": 2,
+      "count": 6,
+      "mean_probability": 0.2604519803387391,
+      "positive_fraction": 0.0
+    },
+    {
+      "bin": 3,
+      "count": 48,
+      "mean_probability": 0.35429439754802733,
+      "positive_fraction": 0.0
+    },
+    {
+      "bin": 4,
+      "count": 26,
+      "mean_probability": 0.4486056958840716,
+      "positive_fraction": 0.038461538461538464
+    },
+    {
+      "bin": 5,
+      "count": 56,
+      "mean_probability": 0.5482214312942538,
+      "positive_fraction": 0.08928571428571429
+    },
+    {
+      "bin": 6,
+      "count": 44,
+      "mean_probability": 0.6501927852177706,
+      "positive_fraction": 0.18181818181818182
+    },
+    {
+      "bin": 7,
+      "count": 87,
+      "mean_probability": 0.7602811416574262,
+      "positive_fraction": 0.022988505747126436
+    },
+    {
+      "bin": 8,
+      "count": 148,
+      "mean_probability": 0.8507859938403638,
+      "positive_fraction": 0.14189189189189189
+    },
+    {
+      "bin": 9,
+      "count": 1,
+      "mean_probability": 0.9061111289216872,
+      "positive_fraction": 1.0
+    }
+  ],
+  "aurc_classification_error": 0.07637866623599089,
+  "events": {
+    "true_positive_events": 0,
+    "false_positive_events": 0,
+    "false_negative_events": 9,
+    "covered_site_traversals": 9,
+    "evaluated_distance_km": 1.5835945692823914,
+    "event_recall": 0.0,
+    "event_precision": 0.0,
+    "false_alarms_per_km": 0.0,
+    "localization_mae_m": null,
+    "localization_p95_m": null,
+    "target_semantics": "nominal documented site proximity, not independently adjudicated frame defects"
+  },
+  "ap_interval": {
+    "lower": 0.06040612457573832,
+    "upper": 0.7410051867470744,
+    "valid_draws": 1000,
+    "run_clusters": 3,
+    "spatial_clusters": 3,
+    "method": "two-way pigeonhole resampling; small-cluster exploratory interval, not independent-defect certainty"
+  },
+  "selective": {
+    "coverage": 1.0,
+    "accepted": 828,
+    "error": 0.07125603864734299,
+    "rule_source": "frozen validation calibration; abstained windows remain in primary event/FA metrics"
+  },
+  "inference": {
+    "seconds_including_loader": 7.024429299985059,
+    "windows": 949,
+    "windows_per_second": 135.09994327966524,
+    "device": "cuda",
+    "peak_cuda_allocated_bytes": 121305088
+  },
+  "physical_alignment_validated": false,
+  "stress": {
+    "alignment_prior_shift_m": 15
+  }
+}

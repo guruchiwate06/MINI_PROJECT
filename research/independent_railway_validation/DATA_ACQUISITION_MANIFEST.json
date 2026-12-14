@@ -1,0 +1,240 @@
+{
+  "api_raw_hits": 682,
+  "api_unique_records": 518,
+  "rail_domain_screened_hits": 341,
+  "deduplicated_register_rows": 348,
+  "curated_deep_audited_corpora": 14,
+  "tier_counts_curated": {
+    "Tier A": 0,
+    "Tier B": 1,
+    "Tier C": 2,
+    "Tier D": 3,
+    "Tier E": 8
+  },
+  "downloaded_verified_external_files": [
+    {
+      "folder": "onboardeu_16980643",
+      "filename": "dataset_overview.csv",
+      "bytes": 4408,
+      "md5": "5978ff3acef7046d5fda06c78d20a0a9",
+      "sha256": "d7e15ae288dcd6a302b9a9fe2381fa32f652e864937b2ad21d0899b672a0c01d"
+    },
+    {
+      "folder": "onboardeu_16980643",
+      "filename": "general_metadata.toml",
+      "bytes": 881,
+      "md5": "774a2b45322123fcb1c09c7d899ef810",
+      "sha256": "cd19c5795afc331074eba3f0f4ae1c4e2f88ab75d89f01fd5b7bcbb3b613a425"
+    },
+    {
+      "folder": "onboardeu_16980643",
+      "filename": "license.txt",
+      "bytes": 19049,
+      "md5": "8ff88658cb98a717f8e36576bb447977",
+      "sha256": "7d2b4c90f47ccf15081f6ba90538a1005e719a20f370029a51a0296309062df5"
+    },
+    {
+      "folder": "onboardeu_16980643",
+      "filename": "README.md",
+      "bytes": 1879,
+      "md5": "52d4d267395268843e2a7e4eecbe2230",
+      "sha256": "fc4752d7ece411c217510d6031013c08f81b96fc0088c69dc481541ebfce511b"
+    },
+    {
+      "folder": "onboardeu_16980643",
+      "filename": "Y617_3285050.h5",
+      "bytes": 13975463,
+      "md5": "1c318e3c461aeedc0a898699925fb201",
+      "sha256": "8a4fc68849e9384a125e7f3eb6a82e958e521b14fccf49144ab51c818895c538"
+    },
+    {
+      "folder": "onboardeu_georef_16368240",
+      "filename": "braunschweig_port_railway_network.gpkg",
+      "bytes": 131072,
+      "md5": "a28a89232b77fd0caebb2a3a35bb7169",
+      "sha256": "0f2d064b274b902c63e9591af6f693123566c8d6417a539a0cd7c69e765f8009"
+    },
+    {
+      "folder": "onboardeu_georef_16368240",
+      "filename": "figures.zip",
+      "bytes": 29895341,
+      "md5": "c67a32430b9db0d4511b58961eae75b7",
+      "sha256": "f6be2dc170d7a969c17e8c58b6d40a5ab8a30c471db29447aa478c95c12cafd7"
+    },
+    {
+      "folder": "onboardeu_georef_16368240",
+      "filename": "licencse.txt",
+      "bytes": 19049,
+      "md5": "8ff88658cb98a717f8e36576bb447977",
+      "sha256": "7d2b4c90f47ccf15081f6ba90538a1005e719a20f370029a51a0296309062df5"
+    },
+    {
+      "folder": "onboardeu_georef_16368240",
+      "filename": "metadata_gnss.toml",
+      "bytes": 526,
+      "md5": "ecce5dbc0ac4b22e80f9818a6e38201c",
+      "sha256": "8613139fe3a9b494a78cccff982667d2258285a3db97dee1d2dd8ed5cb350fe6"
+    },
+    {
+      "folder": "onboardeu_georef_16368240",
+      "filename": "metadata_imu.toml",
+      "bytes": 512,
+      "md5": "c31b282c6fe20be2b2c6ed0ee317f724",
+      "sha256": "fab0a15ac2ceff7aa2f69d58979f1c9db0a88392232fc821bc566964bbb2c136"
+    },
+    {
+      "folder": "onboardeu_georef_16368240",
+      "filename": "onboardeu_001.h5",
+      "bytes": 13459744,
+      "md5": "fde3cb0b0ce70c574eef0c225897eb88",
+      "sha256": "3ed11194813ed77e0ff1b3cab72dbbcc9a8d2cc35f1701f9d54b326ffde9216b"
+    },
+    {
+      "folder": "onboardeu_georef_16368240",
+      "filename": "onboardeu_001_georef.h5",
+      "bytes": 28449102,
+      "md5": "7f6311bd3a358bf7e10ba34476ca85c3",
+      "sha256": "2ec76e9d0cc7b5599b043cffe7a615aab74a4c67ac1b00f0c23893029c200a2c"
+    },
+    {
+      "folder": "onboardeu_georef_16368240",
+      "filename": "README.md",
+      "bytes": 2752,
+      "md5": "876b9fc54f58968e38407e27cc425f97",
+      "sha256": "b8e374d7628d770e92c2c5ebf65a5fafc52212a9d1eac2869f502eeabc15e6ef"
+    },
+    {
+      "folder": "zenodo_10209428",
+      "filename": "plot_data.py",
+      "bytes": 2419,
+      "md5": "17187712392e0445a6679a2f32652bb7",
+      "sha256": "157c5ddcbf51b40ddf9f6f05d914273ef29f235b9980ec65f289a714675e3ef3"
+    },
+    {
+      "folder": "zenodo_10209428",
+      "filename": "README.md",
+      "bytes": 611,
+      "md5": "dcf886f32642b116d409041a0e8f6aad",
+      "sha256": "63e993508dfd113fa9bd4e588a66d0325e556248c6a1787234b968071e0819cb"
+    },
+    {
+      "folder": "zenodo_13161516",
+      "filename": "zenodo_articulated.xlsx",
+      "bytes": 48159,
+      "md5": "d5ad727bc324fe7bacee56a147c5ba94",
+      "sha256": "9f39f9fcd9b77fc83cdffce9053d52e84bd2d561250c87d05a8f7387deab9528"
+    },
+    {
+      "folder": "zenodo_13161516",
+      "filename": "zenodo_bridges.xlsx",
+      "bytes": 144551,
+      "md5": "7b517f748574586ac672f24ca1239579",
+      "sha256": "76c7ab64447703f5e3a3fe32ac931d46b1d2bc3f4952061a6d591e4dce2b47ae"
+    },
+    {
+      "folder": "zenodo_13161516",
+      "filename": "zenodo_conventional.xlsx",
+      "bytes": 97431,
+      "md5": "353b83e611d8ed206269f5c7801c18e9",
+      "sha256": "11bf014bccb0a265dfbbf611ef400f6adfac545cdca59f1193be71960701d6e2"
+    },
+    {
+      "folder": "zenodo_13161516",
+      "filename": "zenodo_equidistant-axles.xlsx",
+      "bytes": 2036776,
+      "md5": "b0814bbdc61162d7ca951932a5837634",
+      "sha256": "6243e2ec4c0e0fa763892f847bfcb75629828655277c464067e10ee301e87ea8"
+    },
+    {
+      "folder": "zenodo_13161516",
+      "filename": "zenodo_explanation_mbm.pdf",
+      "bytes": 186525,
+      "md5": "f478f86641d8f6ea6604c1cba7eeb309",
+      "sha256": "3b9aee906a1970f34d67e6a4fbbe8df0ad6e21612b48fd9729ae2f52df616c94"
+    },
+    {
+      "folder": "zenodo_17091186",
+      "filename": "indices.txt",
+      "bytes": 221,
+      "md5": "7e2d91e9a039deb68a50ecc99aec59c5",
+      "sha256": "06ee6be3492691c028e7fe5123723ab8ae5288cc52e2bc2147cbaaf069a77450"
+    },
+    {
+      "folder": "zenodo_17091186",
+      "filename": "recordings.txt.zip",
+      "bytes": 72076546,
+      "md5": "0204f3597e299eb99234be4eba5944cf",
+      "sha256": "ed7cf031ed1725e2fe04c9bd813dc5be2b7dbff53bfc5e821877d1a9aeac6a32"
+    },
+    {
+      "folder": "zenodo_17607068",
+      "filename": "vibration_raw.csv",
+      "bytes": 65561577,
+      "md5": "cc24e0419d1bb820abb4bce388350518",
+      "sha256": "fcd58729a7c3bee7e970c3b5a29133d6be39f953fcbb98358f4ea5c187830abd"
+    },
+    {
+      "folder": "zenodo_20715840",
+      "filename": ".gitignore",
+      "bytes": 137,
+      "md5": "30986d4df4ffc461383d6a34d97cb569",
+      "sha256": "d564155149cf5e6f7436ac3f1c62ecc7ce506aafb554da52283f5d31947fb618"
+    },
+    {
+      "folder": "zenodo_20715840",
+      "filename": "extracted_features.csv",
+      "bytes": 274170,
+      "md5": "61c1c6c12c9f5257a5128eb484fba892",
+      "sha256": "24ad17f9dd3dbd2b36137a9c3aece064871e2fbecee7b05664bf3ec7781399ca"
+    },
+    {
+      "folder": "zenodo_20715840",
+      "filename": "LICENSE",
+      "bytes": 1109,
+      "md5": "fa625901294dc815caa16275682bfad6",
+      "sha256": "4daa11f0b7b981c0a9b89e71d434b98ee104005472fee867d5ba77089af4ba1d"
+    },
+    {
+      "folder": "zenodo_20715840",
+      "filename": "pipeline.py",
+      "bytes": 73904,
+      "md5": "c2e95e2aaf2543266946dd7beca25dfa",
+      "sha256": "9483051935c43ff227b10fa59a71b03a548a5aa047ed4a6b61b4b01049f89c75"
+    },
+    {
+      "folder": "zenodo_20715840",
+      "filename": "README.md",
+      "bytes": 4779,
+      "md5": "4a689ff7c0a40ca91e00c128c58fa97d",
+      "sha256": "32a1461c1a4c368205c19669d78e7bda7024f71373e9827c5e27157a89d3415f"
+    },
+    {
+      "folder": "zenodo_20715840",
+      "filename": "reference_results.json",
+      "bytes": 1212929,
+      "md5": "fd0f0a62c71cde09e81fcb8dd57307f2",
+      "sha256": "660e4d904a4b4f8ad180b2ce8028d1ed3533745b8afb41fde1e2e5549cfd77c8"
+    },
+    {
+      "folder": "zenodo_20715840",
+      "filename": "requirements.txt",
+      "bytes": 206,
+      "md5": "44c063806d045446c84743bff7a8fe48",
+      "sha256": "d339607dde91f7bd19605d3b4c1c1a3627381c2b9fc30c202cbf7c326d74837b"
+    },
+    {
+      "folder": "zenodo_23436451",
+      "filename": "Dataset.zip",
+      "bytes": 39584732,
+      "md5": "a89f9a280d9cc51a606abe359538ce9a",
+      "sha256": "9604e9c6090443c6c6634d9204f8509d56b936b8589d5c56cef74a9ef869cbd9"
+    },
+    {
+      "folder": "root",
+      "filename": "OnboardEU_Schlussbericht_v1.0.pdf",
+      "bytes": 6509480,
+      "md5": "e54b1a2b112e22b890a2f83a22c2e3d1",
+      "sha256": "54a21ca7024ad63960a6dedd3b8d012eb69863fa9c54b8da2764514943eaed0c"
+    }
+  ]
+}

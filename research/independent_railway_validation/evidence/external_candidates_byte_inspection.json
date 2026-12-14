@@ -1,0 +1,133 @@
+{
+  "23436451_bonded_irj": {
+    "zip_bytes": 39584732,
+    "n_members": 1260,
+    "sample_headers": {
+      "Dataset/1_Recorded_passages/1.1_Data_CSV/OLC_R1_PASSAGES.csv": [
+        "record_file,timestamp,unit,vehicle_class,speed [km/h],unit_temperature [degC],unit_humidity [%],axle1_index_R1IN [sample],d12_R1IN [ms],d23_R1IN [ms],d34_R1IN [ms],axle_ratio_R1IN [-],record_min_R1IN [count],record_max_R1IN [count],reserve_lower_R1IN [count],reserve_upper_R1IN [count],area_ratio_R1IN [-],consistency_int_R1IN [-],qc_R1IN,used_in_analysis_R1IN [-],axle1_index_R1OUT [sample],d12_R1OUT [ms],d23_R1OUT [ms],d34_R1OUT [ms],axle_ratio_R1OUT [-],record_min_R1OUT [count],record_max_R1OUT [count],reserve_lower_R1OUT [count],reserve_upper_R1OUT [count],area_ratio_R1OUT [-],consistency_int_R1OUT [-],qc_R1OUT,used_in_analysis_R1OUT [-]",
+        "OLC_U02_20260424_141658_RAW.csv,2026-04-24T14:16:58,U02,SiemensVectron,159.4,,,1212.294129,67.49510421,146.8818507,67.09098182,2.1827197,-5455.5,6668.5,233.5,2661.5,0.9848600687,0.991194466,ok,1,1213.765647,68.7194492,143.0937697,69.61391145,2.068825178,-4499,5913,1190,3417,0.9782938127,0.9894595872,ok,1",
+        "OLC_U02_20260424_155717_RAW.csv,2026-04-24T15:57:17,U02,SiemensVectron,160,,,1189.316444,67.90951657,146.3149594,67.24700923,2.16511868,-4683,4969,1006,4361,1.002799648,0.9862178578,ok,1,1191.14364,67.60874219,144.1871855,68.74886841,2.11483884,-4571,5245,1118,4085,1.028618266,0.9856043635,ok,1",
+        "OLC_U02_20260424_180806_RAW.csv,2026-04-24T18:08:06,U02,SiemensVectron,160,,,1261.645255,67.41460918,146.260306,67.30813652,2.17127858,-4929,4981,760,4349,0.9741629715,0.9888498427,ok,1,1257.930007,69.50883085,144.2693779,69.78155259,2.071490857,-4349,6333,1340,2997,0.9916432713,0.9907417244,ok,1",
+        "OLC_U02_20260424_184325_RAW.csv,2026-04-24T18:43:25,U02,SiemensVectron,159.4,,,1329.458567,67.49898329,146.0400886,67.34903372,2.165995346,-5256.5,6230.5,432.5,3099.5,1.004178916,0.9883444514,ok,1,1330.033877,68.11222842,142.7748415,69.73458913,2.071500004,-4457,8467,1232,863,0.9869294314,0.9846554745,ok,1"
+      ],
+      "Dataset/1_Recorded_passages/1.1_Data_CSV/OLC_R2OUT_PASSAGES.csv": [
+        "record_file,timestamp,unit,vehicle_class,speed [km/h],unit_temperature [degC],unit_humidity [%],axle1_index_R2OUT [sample],d12_R2OUT [ms],d23_R2OUT [ms],d34_R2OUT [ms],axle_ratio_R2OUT [-],record_min_R2OUT [count],record_max_R2OUT [count],reserve_lower_R2OUT [count],reserve_upper_R2OUT [count],area_ratio_R2OUT [-],consistency_int_R2OUT [-],qc_R2OUT,used_in_analysis_R2OUT [-]",
+        "OLC_U01_20260424_174959_RAW.csv,2026-04-24T17:49:59,U01,SiemensVectron,160,,,1187.193979,68.59124746,145.8306037,68.7606343,2.123459858,-4787,6340,902,2990,0.9839656758,0.9940482854,ok,1",
+        "OLC_U01_20260424_175552_RAW.csv,2026-04-24T17:55:52,U01,SiemensVectron,160,,,1195.507912,67.79639313,146.8872577,68.69990291,2.152252654,-4839,7007,850,2323,0.9874358817,0.9934268348,ok,1",
+        "OLC_U01_20260425_123050_RAW.csv,2026-04-25T12:30:50,U01,SiemensVectron,157.7,36.99,12,1201.36731,69.4961545,147.3505319,70.05837603,2.111726955,-4768,6921,921,2409,0.9835542569,0.9927123256,ok,1",
+        "OLC_U01_20260425_144424_RAW.csv,2026-04-25T14:44:24,U01,SiemensVectron,160.6,37.86,11,1310.517892,67.92363306,146.9841317,67.81469991,2.1656982,-4709,7031,980,2299,1.00138442,0.9944047658,ok,1"
+      ],
+      "Dataset/1_Recorded_passages/1.1_Data_CSV/OLC_U01_20260424_174959_RAW.csv": [
+        "time [s],R2OUT_volt [count],R2OUT_int [count]",
+        "0.0000,48,6",
+        "0.0005,-2,7",
+        "0.0010,55,1",
+        "0.0015,18,8"
+      ],
+      "Dataset/1_Recorded_passages/1.1_Data_CSV/OLC_U01_20260424_175552_RAW.csv": [
+        "time [s],R2OUT_volt [count],R2OUT_int [count]",
+        "0.0000,36,8",
+        "0.0005,35,7",
+        "0.0010,-50,9",
+        "0.0015,32,9"
+      ],
+      "Dataset/1_Recorded_passages/1.1_Data_CSV/OLC_U01_20260425_123050_RAW.csv": [
+        "time [s],R2OUT_volt [count],R2OUT_int [count]",
+        "0.0000,-8,20",
+        "0.0005,32,25",
+        "0.0010,61,20",
+        "0.0015,12,25"
+      ]
+    },
+    "docs": [
+      "Dataset/1_Recorded_passages/README_Data_description.txt",
+      "Dataset/2_Time_domain_descriptors/README_Data_description.txt",
+      "Dataset/3_Frequency_domain_descriptors/README_Data_description.txt",
+      "Dataset/4_Sensor_ratios/README_Data_description.txt",
+      "Dataset/5_Environmental_analysis/README_Data_description.txt"
+    ]
+  },
+  "17607068_madrid_bcn": {
+    "bytes": 65561577,
+    "rows": 344222,
+    "t_start": "2025-05-14 06:36:14.526000+00:00",
+    "t_end": "2025-05-14 08:58:36.443000+00:00",
+    "duration_min": 142.37,
+    "samples_per_sec_median": 40,
+    "samples_per_sec_mean": 40.37,
+    "lat_min_max": [
+      40.33488,
+      41.69621
+    ],
+    "lon_min_max": [
+      -3.68514,
+      2.14105
+    ],
+    "n_nan_accel": 0,
+    "has_defect_labels": false,
+    "notes": "lat_span=1.361 deg, lon_span=5.826 deg (Madrid->Barcelona partial/route), 40 Hz (~40 samp/s), no track defect GT or chainage"
+  },
+  "17091186_rec_zip": {
+    "zip_bytes": 72076546,
+    "n_members": 1,
+    "members": [
+      "recordings.txt"
+    ],
+    "head_lines": [
+      "1723216570,184444,4.24,8.87,0.25",
+      "1723216570,195717,4.20,8.87,0.25",
+      "1723216570,206710,4.22,8.89,0.23",
+      "1723216570,217705,4.22,8.91,0.35",
+      "1723216570,228710,4.24,8.90,0.26",
+      "1723216570,239705,4.23,8.91,0.22",
+      "1723216570,250710,4.19,8.88,0.26",
+      "1723216570,261705,4.23,8.85,0.29",
+      "1723216570,272710,4.19,8.80,0.24",
+      "1723216570,283705,4.21,8.85,0.21"
+    ]
+  },
+  "16368240_georef": {
+    "gpkg_rows": 89,
+    "gpkg_cols": [
+      "fid",
+      "geom",
+      "track_number",
+      "connected_start",
+      "connected_end"
+    ],
+    "imu_cols": [
+      "times",
+      "acc_x",
+      "acc_y",
+      "acc_z",
+      "gyr_x",
+      "gyr_y",
+      "gyr_z"
+    ],
+    "imu_len_j00": 4830,
+    "gnss_cols": [
+      "times",
+      "lat",
+      "lon",
+      "speed",
+      "accuracy_horizontal",
+      "speedacc",
+      "nsat"
+    ],
+    "gnss_len_j00": 50,
+    "j00_gnss_max_speed_mps": null,
+    "georef_cols": [
+      "time_sec",
+      "velocity",
+      "speed",
+      "distance_on_path",
+      "speed_std",
+      "pos_std",
+      "lon",
+      "lat",
+      "track_id",
+      "track_dist"
+    ],
+    "georef_len_j00": 4901
+  }
+}
